@@ -27,19 +27,48 @@ function previousVerifiedMarket(previous, key, at = new Date()) {
     throw Error("CACHED_MARKET_UNVERIFIED: " + key + " has no independently verified previous dataset");
   }
   const current = date === expected;
+  // A decision day can have different OMXS30 membership from the most recent
+  // completed close (e.g. LIFCO leaves, SOBI enters on 2026-12-01).
+  // Reusing a verified prior close must never republish an ineligible ticker.
+  // Keep the original snapshot untouched for audits; quarantine only the live
+  // watch/entry surfaces. Do not invent a replacement candidate for an entrant.
+  let liveSetups = m.setups;
+  let liveRadar = m.ideaRadar || {long: [], short: [], conflicts: []};
+  let quarantined = [];
+  if (current && key === "SE") {
+    const { tickersForSession, stockholmDecisionDate } = require("./omxs30-universe");
+    const allowed = new Set(tickersForSession(stockholmDecisionDate(at)));
+    const liveSides = ["long", "short"];
+    const allLive = [
+      ...m.setups.map(x => x.ticker),
+      ...liveSides.flatMap(side => (m.ideaRadar?.[side] || []).map(x => x.ticker)),
+    ];
+    quarantined = [...new Set(allLive.filter(ticker => !allowed.has(ticker)))];
+    liveSetups = m.setups.filter(x => allowed.has(x.ticker));
+    liveRadar = {
+      ...liveRadar,
+      long: (liveRadar.long || []).filter(x => allowed.has(x.ticker)),
+      short: (liveRadar.short || []).filter(x => allowed.has(x.ticker)),
+      conflicts: (liveRadar.conflicts || []).filter(x => allowed.has(x)),
+    };
+  }
   return {
     ...m,
-    // Downstream importers may rely on generatedAt instead of dataAsOf.
-    // Historical research statistics can survive, but stale trade proposals
-    // must NEVER be copied into a newly published report.
-    ...(current ? {} : {
+    // Historical research statistics survive, but no stale proposals may be
+    // repeated as new orders. Even fresh cached prices honor TODAY'S members.
+    ...(current ? (key === "SE" ? {
+      setups: liveSetups, ideaRadar: liveRadar,
+      ...(quarantined.length ? { quarantinedOnDecisionDate: quarantined } : {}),
+    } : {}) : {
       historicalSetupCount: m.setups.length,
       setups: [],
       ideaRadar: {long: [], short: [], conflicts: []}
     }),
     dataStatus: current ? "CURRENT_CACHED" : "STALE",
     dataWarning: current
-      ? "Previous verified completed session reused after an upstream refresh failed; no newly fetched quote"
+      ? "Previous verified completed session reused after an upstream refresh failed; no newly fetched quote" +
+        (quarantined.length ? "; removed " + quarantined.length +
+          " ineligible OMXS30 ticker(s) from today's trade watch" : "")
       : "Historical market data only. " + key + " source latest " + date + "; expected " + expected +
         ". All entries require new market data; no stale levels may be sent as a new trade.",
   };
