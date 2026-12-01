@@ -75,3 +75,31 @@ test("GitHub Pages stages only public files and ignores stale-signal promotion",
  assert.match(html,/const EMBEDDED = null;/);
  assert.match(html,/function renderAll\(\) \{[\s\S]*?if \(!DATA \|\| DATA\.demo/);
 });
+
+test("Dec 1 morning cached Nov 30 close quarantines departed OMXS30 constituent without creating new signal",()=>{
+ const at=new Date("2026-12-01T08:30:00Z");
+ const se=market("2026-11-30","SE",{
+   setups:[{ticker:"LIFCO-B.ST",entry:280},{ticker:"ABB.ST",entry:810}],
+   ideaRadar:{long:[{ticker:"LIFCO-B.ST",entry:280},{ticker:"ABB.ST",entry:810}],short:[],conflicts:["LIFCO-B.ST"]},
+ });
+ const snapshot={demo:false,markets:{SE:se}};
+ const before=structuredClone(snapshot);
+ const result=previousVerifiedMarket(snapshot,"SE",at);
+ assert.equal(result.dataStatus,"CURRENT_CACHED");
+ assert.equal(result.dataAsOf,"2026-11-30");
+ assert.deepEqual(result.setups.map(x=>x.ticker),["ABB.ST"]);
+ assert.deepEqual(result.ideaRadar.long.map(x=>x.ticker),["ABB.ST"]);
+ assert.deepEqual(result.quarantinedOnDecisionDate,["LIFCO-B.ST"]);
+ assert.match(result.dataWarning,/removed 1 ineligible/);
+ assert.deepEqual(snapshot,before,"original historical dataset must remain intact");
+ assert.ok(!result.setups.some(x=>x.ticker==="SOBI.ST"),"entrant must not be fabricated");
+});
+test("Nov 30 decision day can still see Lifco; Dec 2 with Nov 30 quotes must be stale",()=>{
+ const se=market("2026-11-27","SE",{setups:[{ticker:"LIFCO-B.ST"}]});
+ const nov30=previousVerifiedMarket({demo:false,markets:{SE:se}},"SE",new Date("2026-11-30T08:30:00Z"));
+ assert.equal(nov30.dataStatus,"CURRENT_CACHED");
+ assert.deepEqual(nov30.setups.map(x=>x.ticker),["LIFCO-B.ST"]);
+ const old=previousVerifiedMarket({demo:false,markets:{SE:market("2026-11-30","SE",{setups:[{ticker:"ABB.ST"}]})}},"SE",new Date("2026-12-02T08:30:00Z"));
+ assert.equal(old.dataStatus,"STALE");
+ assert.deepEqual(old.setups,[]);
+});
