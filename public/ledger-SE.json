@@ -24755,8 +24755,10 @@
     "maxBars": 20,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-01T09:03:28.109Z",
-    "r": null
+    "r": 1.34,
+    "exitReason": "TARGET_GAP_CAPPED",
+    "closedAt": "Wed Nov 25 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   }
 ]
