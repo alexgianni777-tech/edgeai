@@ -3,6 +3,7 @@
 // A recent provider timestamp is not a guarantee of executable market prices.
 const {tickersForSession,stockholmDecisionDate}=require("./omxs30-universe");
 const fs=require("node:fs");
+const {plansFromOmxs}=require("./omxs-quote-plans");
 const positive=x=>typeof x==="number"&&Number.isFinite(x)&&x>0;
 const finite=x=>typeof x==="number"&&Number.isFinite(x);
 const timestamp=x=>x instanceof Date?x:typeof x==="string"&&/T.*(?:Z|[+-]\d\d:\d\d)$/.test(x)?new Date(x):null;
@@ -23,7 +24,7 @@ function normalizeQuote(ticker,q,{now=new Date(),maxAgeSeconds=300}={}){
  return {ticker,status,source:"Yahoo Finance",quoteAt:at.toISOString(),checkedAt:now.toISOString(),quoteDate:day,decisionDate,ageSeconds:Math.floor(age),reportedDelayMinutes:delay,marketState:q.marketState??null,price:q.regularMarketPrice,dayHigh:rangeOK?high:null,dayLow:rangeOK?low:null,previousClose:prev,changePct:prev?100*(q.regularMarketPrice/prev-1):null,tradeAuthorization:false};
 }
 function comparePlan(plan,q,{dataAsOf,decisionDate,publicationCurrent}={}){
- const base={ticker:plan?.ticker,source:plan?.source??null,direction:plan?.direction,reference:plan?.entry,stop:plan?.stop,target:plan?.target,dataAsOf,tradeAuthorization:false};
+ const base={ticker:plan?.ticker,source:plan?.source??null,strategy:plan?.strategy??null,orakletQualified:plan?.orakletQualified===true,direction:plan?.direction,reference:plan?.entry,stop:plan?.stop,target:plan?.target,dataAsOf,tradeAuthorization:false};
  const unavailable=reason=>({...base,status:"REVIEW_REQUIRED",reason,rr:null});
  if(!plan||!q||plan.ticker!==q.ticker||!["LONG","SHORT"].includes(plan.direction)||![plan.entry,plan.stop,plan.target].every(positive))return unavailable("INVALID_PLAN_OR_QUOTE");
  const long=plan.direction==="LONG";
@@ -49,7 +50,7 @@ function plansFromDaily(d,day){
  }
  return {dataAsOf:m.dataAsOf,publicationCurrent:true,plans};
 }
-async function collect({quote,now=()=>new Date(),daily,selectedTickers,maxAgeSeconds=300}={}){
+async function collect({quote,now=()=>new Date(),daily,omxs,selectedTickers,maxAgeSeconds=300}={}){
  if(typeof quote!=="function")throw Error("Quote provider required");
  const day=stockholmDecisionDate(now()),universe=tickersForSession(day);
  const tickers=selectedTickers??universe;
@@ -60,7 +61,9 @@ async function collect({quote,now=()=>new Date(),daily,selectedTickers,maxAgeSec
   catch{rows.push({ticker,status:"UNAVAILABLE",reason:"PROVIDER_ERROR",tradeAuthorization:false});}
  }
  const ctx=plansFromDaily(daily,day);
- return {source:"Yahoo Finance",decisionDate:day,checkedAt:now().toISOString(),dataAsOf:ctx.dataAsOf,publicationCurrent:ctx.publicationCurrent,requested:tickers.length,recent:rows.filter(x=>x.status==="RECENT").length,quotes:rows,comparisons:ctx.plans.filter(p=>tickers.includes(p.ticker)).map(p=>comparePlan(p,rows.find(q=>q.ticker===p.ticker),{...ctx,decisionDate:day})),tradeAuthorization:false};
+ const other=omxs?plansFromOmxs({...omxs,decisionDate:day,expectedDataDate:ctx.publicationCurrent?ctx.dataAsOf:null}):{publicationCurrent:false,plans:[],reason:"OMXS30_INPUT_NOT_SUPPLIED"};
+ const comparisons=[...ctx.plans,...other.plans].filter(p=>tickers.includes(p.ticker)).map(p=>comparePlan(p,rows.find(q=>q.ticker===p.ticker),{...ctx,decisionDate:day}));
+ return {source:"Yahoo Finance",decisionDate:day,checkedAt:now().toISOString(),dataAsOf:ctx.dataAsOf,publicationCurrent:ctx.publicationCurrent,requested:tickers.length,recent:rows.filter(x=>x.status==="RECENT").length,quotes:rows,omxsPublicationCurrent:other.publicationCurrent,omxsReason:other.reason??null,comparisons,tradeAuthorization:false};
 }
 async function main(){
  // Explicit operator opt-in only AFTER confirming provider terms / data entitlement.
@@ -70,7 +73,10 @@ async function main(){
  const yf=typeof YF==="function"?new YF():YF;
  const daily=JSON.parse(fs.readFileSync(require("node:path").join(__dirname,"public/data.json"),"utf8"));
  const selectedTickers=process.argv.length>2?process.argv.slice(2):undefined;
- const result=await collect({quote:async t=>{await new Promise(r=>setTimeout(r,350));return yf.quote(t)},daily,selectedTickers});
+ const paths=["AG_OMXS_REPORT","AG_OMXS_ORAKLET_CSV","AG_OMXS_CANDIDATES_CSV"].map(k=>process.env[k]);
+ if(paths.some(Boolean)&&!paths.every(Boolean))throw Error("Supply all three local OMXS30 source files together");
+ const omxs=paths.every(Boolean)?{report:fs.readFileSync(paths[0],"utf8"),orakletCsv:fs.readFileSync(paths[1],"utf8"),candidatesCsv:fs.readFileSync(paths[2],"utf8")}:undefined;
+ const result=await collect({quote:async t=>{await new Promise(r=>setTimeout(r,350));return yf.quote(t)},daily,omxs,selectedTickers});
  console.log(JSON.stringify(result,null,2));
  if(result.quotes.every(q=>q.status==="UNAVAILABLE"))process.exitCode=2;
 }
