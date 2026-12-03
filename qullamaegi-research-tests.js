@@ -24,6 +24,6 @@ test("uncapped winner and censored open position; trail only active next day",()
  const forward=dates.slice(20,32).map((date,i)=>({date,open:100+i*5,high:106+i*5,low:99+i*5,close:105+i*5,volume:10000}));
  const r=simulateLong({history,forward,initialStop:95,costBpsPerSide:0});
  assert.equal(r.status,"OPEN_CENSORED");assert.equal(r.netR,null);
- const closed=simulateLong({history,forward:[...forward,{date:dates[32],open:140,high:141,low:139,close:140,volume:10000}],initialStop:95,costBpsPerSide:0});
+ const closed=simulateLong({history,forward:[...forward,{date:dates[32],open:135,high:136,low:134,close:135,volume:10000}],initialStop:95,costBpsPerSide:0});
  assert.equal(closed.status,"CLOSED");assert.ok(closed.netR>4);
 });
