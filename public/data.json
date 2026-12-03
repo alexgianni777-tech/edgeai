@@ -1,9 +1,9 @@
 {
   "pipelineVersion": 2,
-  "generatedAt": "2026-12-03T15:18:16.283Z",
+  "generatedAt": "2026-12-03T22:19:29.599Z",
   "demo": false,
   "strategyScope": "OMXS30_ONLY",
-  "scopeAsOf": "2026-12-02",
+  "scopeAsOf": "2026-12-03",
   "scopeDecisionDate": "2026-12-03",
   "temporaryIndexExceptions": [],
   "markets": {
@@ -3031,14 +3031,14 @@
     "SE": {
       "label": "Sweden",
       "currency": "kr",
-      "dataAsOf": "2026-12-02",
+      "dataAsOf": "2026-12-03",
       "indexSnapshot": {
         "symbol": "^OMX",
         "source": "YAHOO_FINANCE",
         "priceType": "COMPLETED_DAILY_CLOSE",
-        "asOf": "2026-12-02",
-        "close": 3335.31,
-        "fetchedAt": "2026-12-03T15:18:16.283Z"
+        "asOf": "2026-12-03",
+        "close": 3362.48,
+        "fetchedAt": "2026-12-03T22:19:29.599Z"
       },
       "edge": {
         "expectancyR": 0,
@@ -4793,12 +4793,12 @@
       "psychology": {
         "source": "PRICE_BREADTH_PROXY",
         "status": "OK",
-        "asOf": "2026-12-02",
-        "score": 70,
+        "asOf": "2026-12-03",
+        "score": 72,
         "label": "GREED",
         "components": {
-          "momentum20": 53,
-          "drawdown63": 95,
+          "momentum20": 57,
+          "drawdown63": 100,
           "volatility": 37,
           "breadth200": 80,
           "breadth20": 57,
@@ -4806,9 +4806,9 @@
         },
         "breadthSample": 30,
         "metrics": {
-          "indexReturn20Pct": 0.71,
-          "indexDrawdown63Pct": -0.74,
-          "volatilityRatio": 1.51,
+          "indexReturn20Pct": 1.86,
+          "indexDrawdown63Pct": 0,
+          "volatilityRatio": 1.53,
           "breadthAbove200Pct": 80,
           "breadthPositive20Pct": 56.7
         },
@@ -4817,37 +4817,12 @@
       "ideaRadar": {
         "long": [
           {
-            "ticker": "AZN.ST",
-            "setup": "Breakout — fresh N-day high",
-            "direction": "long",
-            "entry": 1936.5,
-            "stop": 1877.79,
-            "target": 2112.63,
-            "rr": 3,
-            "barsAgo": 0,
-            "evidenceStatus": "WATCH",
-            "psychologyStatus": "WATCH",
-            "warnings": [
-              "LONG_FOMO_RISK_IN_GREED",
-              "HOLD_EXCEEDS_3_WEEK_MANDATE",
-              "NOT_VALIDATED_TO_80_3"
-            ],
-            "rationale": "Bevaka bekräftad trend/pullback, undvik att jaga.",
-            "marketTrendGate": {
-              "status": "WATCH_PREFERRED",
-              "code": "WITH_MARKET_TREND",
-              "asOf": "2026-12-02",
-              "tradeApproved": false,
-              "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
-            }
-          },
-          {
             "ticker": "SKA-B.ST",
             "setup": "Breakout — fresh N-day high",
             "direction": "long",
-            "entry": 316.9,
-            "stop": 308.79,
-            "target": 341.24,
+            "entry": 319.5,
+            "stop": 311.59,
+            "target": 343.23,
             "rr": 3,
             "barsAgo": 0,
             "evidenceStatus": "WATCH",
@@ -4861,18 +4836,18 @@
             "marketTrendGate": {
               "status": "WATCH_PREFERRED",
               "code": "WITH_MARKET_TREND",
-              "asOf": "2026-12-02",
+              "asOf": "2026-12-03",
               "tradeApproved": false,
               "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
             }
           },
           {
-            "ticker": "SOBI.ST",
+            "ticker": "ASSA-B.ST",
             "setup": "Breakout — fresh N-day high",
             "direction": "long",
-            "entry": 529.5,
-            "stop": 511.12,
-            "target": 584.65,
+            "entry": 406.4,
+            "stop": 396.43,
+            "target": 436.31,
             "rr": 3,
             "barsAgo": 0,
             "evidenceStatus": "WATCH",
@@ -4886,7 +4861,32 @@
             "marketTrendGate": {
               "status": "WATCH_PREFERRED",
               "code": "WITH_MARKET_TREND",
-              "asOf": "2026-12-02",
+              "asOf": "2026-12-03",
+              "tradeApproved": false,
+              "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
+            }
+          },
+          {
+            "ticker": "SHB-A.ST",
+            "setup": "Bollinger reversion in uptrend",
+            "direction": "long",
+            "entry": 159.4,
+            "stop": 154.88,
+            "target": 172.95,
+            "rr": 3,
+            "barsAgo": 0,
+            "evidenceStatus": "WATCH",
+            "psychologyStatus": "WATCH",
+            "warnings": [
+              "LONG_FOMO_RISK_IN_GREED",
+              "HOLD_EXCEEDS_3_WEEK_MANDATE",
+              "NOT_VALIDATED_TO_80_3"
+            ],
+            "rationale": "Bevaka bekräftad trend/pullback, undvik att jaga.",
+            "marketTrendGate": {
+              "status": "WATCH_PREFERRED",
+              "code": "WITH_MARKET_TREND",
+              "asOf": "2026-12-03",
               "tradeApproved": false,
               "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
             }
@@ -4897,9 +4897,9 @@
             "ticker": "SAND.ST",
             "setup": "Burry filter — weak-stock rally short",
             "direction": "short",
-            "entry": 341.7,
-            "stop": 362.02,
-            "target": 290.89,
+            "entry": 345.7,
+            "stop": 365.7,
+            "target": 295.7,
             "rr": 2.5,
             "barsAgo": 0,
             "evidenceStatus": "WATCH",
@@ -4912,31 +4912,7 @@
             "marketTrendGate": {
               "status": "WATCH_CAUTION",
               "code": "COUNTERTREND_REQUIRES_REVIEW",
-              "asOf": "2026-12-02",
-              "tradeApproved": false,
-              "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
-            }
-          },
-          {
-            "ticker": "EPI-A.ST",
-            "setup": "Burry filter — weak-stock rally short",
-            "direction": "short",
-            "entry": 238.9,
-            "stop": 253.1,
-            "target": 203.41,
-            "rr": 2.5,
-            "barsAgo": 0,
-            "evidenceStatus": "WATCH",
-            "psychologyStatus": "WATCH",
-            "warnings": [
-              "SHORT_SQUEEZE_RISK_IN_GREED",
-              "NOT_VALIDATED_TO_80_3"
-            ],
-            "rationale": "Bevaka bekräftad svaghetsrekyl, inte fallande kniv.",
-            "marketTrendGate": {
-              "status": "WATCH_CAUTION",
-              "code": "COUNTERTREND_REQUIRES_REVIEW",
-              "asOf": "2026-12-02",
+              "asOf": "2026-12-03",
               "tradeApproved": false,
               "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
             }
@@ -4945,9 +4921,9 @@
             "ticker": "NDA-SE.ST",
             "setup": "Burry filter — weak-stock rally short",
             "direction": "short",
-            "entry": 183.8,
-            "stop": 190.25,
-            "target": 167.69,
+            "entry": 181.75,
+            "stop": 188.31,
+            "target": 165.36,
             "rr": 2.5,
             "barsAgo": 0,
             "evidenceStatus": "WATCH",
@@ -4960,7 +4936,31 @@
             "marketTrendGate": {
               "status": "WATCH_CAUTION",
               "code": "COUNTERTREND_REQUIRES_REVIEW",
-              "asOf": "2026-12-02",
+              "asOf": "2026-12-03",
+              "tradeApproved": false,
+              "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
+            }
+          },
+          {
+            "ticker": "EPI-A.ST",
+            "setup": "Burry filter — weak-stock rally short",
+            "direction": "short",
+            "entry": 243.6,
+            "stop": 257.63,
+            "target": 208.54,
+            "rr": 2.5,
+            "barsAgo": 0,
+            "evidenceStatus": "WATCH",
+            "psychologyStatus": "WATCH",
+            "warnings": [
+              "SHORT_SQUEEZE_RISK_IN_GREED",
+              "NOT_VALIDATED_TO_80_3"
+            ],
+            "rationale": "Bevaka bekräftad svaghetsrekyl, inte fallande kniv.",
+            "marketTrendGate": {
+              "status": "WATCH_CAUTION",
+              "code": "COUNTERTREND_REQUIRES_REVIEW",
+              "asOf": "2026-12-03",
               "tradeApproved": false,
               "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
             }
@@ -4968,10 +4968,9 @@
         ],
         "basis": "research-watchlist",
         "scoreMeaning": "Heuristisk prioritet, ej sannolikhet eller verifierad alpha",
-        "asOf": "2026-12-02",
+        "asOf": "2026-12-03",
         "conflicts": [
-          "ALFA.ST",
-          "ATCO-A.ST",
+          "ABB.ST",
           "INDU-C.ST",
           "TEL2-B.ST"
         ]
@@ -5073,7 +5072,7 @@
       "marketTrendV2": {
         "version": 1,
         "status": "OK",
-        "asOf": "2026-12-02",
+        "asOf": "2026-12-03",
         "source": "COMPLETED_DAILY_OHLC_BREADTH",
         "indexSymbol": "^OMX",
         "regime": "BULLISH",
@@ -5083,18 +5082,18 @@
           "UPTREND_AND_POSITIVE_BREADTH"
         ],
         "metrics": {
-          "close": 3335.31,
-          "sma20": 3288.43,
-          "sma50": 3270.69,
-          "sma200": 3182.18,
-          "return5Pct": 4.62,
-          "return20Pct": 0.71,
+          "close": 3362.48,
+          "sma20": 3291.5,
+          "sma50": 3272.51,
+          "sma200": 3183.2,
+          "return5Pct": 3.42,
+          "return20Pct": 1.86,
           "breadthAbove50Pct": 63.3,
           "breadthAbove200Pct": 80,
           "breadthSample": 30,
           "breadthExpected": 30,
-          "realizedVol20Pct": 19.7,
-          "realizedVolRatio20v60": 1.44
+          "realizedVol20Pct": 19.8,
+          "realizedVolRatio20v60": 1.45
         },
         "tradeApproved": false,
         "validatedAlpha": false,
@@ -5149,6 +5148,185 @@
       "setups": [
         {
           "dir": "long",
+          "ticker": "ABB.ST",
+          "setup": "Trend pullback to 20EMA · RSI reset",
+          "grade": "WATCH",
+          "evidenceStatus": "WATCH",
+          "baseEvidenceStatus": "PROMISING",
+          "eliteStatus": "RESEARCH_ONLY",
+          "eliteQualified": false,
+          "eliteReasonCodes": [
+            "TRAFFSAKERHET_UNDER_80",
+            "VERKLIG_PAYOFF_UNDER_3",
+            "PLANERAD_RR_UNDER_3",
+            "FOR_FA_POSITIVA_OOS_PERIODER",
+            "OSAKER_POSITIV_FORVANTAN"
+          ],
+          "validatedEdge": false,
+          "regimeAligned": true,
+          "proposalSource": "legacy-vote",
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 0,
+          "typicalDays": 11,
+          "rs": 17,
+          "entry": 872,
+          "stop": 836.23,
+          "target": 961.42,
+          "rr": 2.5,
+          "maxBars": 15,
+          "costRate": 0.003,
+          "ledgerMode": "published-levels",
+          "size": 27,
+          "edge": {
+            "expectancyR": 0.01,
+            "winRate": 46,
+            "sample": 231
+          },
+          "above200": false,
+          "chart": [
+            {
+              "o": 859.6,
+              "h": 870.2,
+              "l": 843.6,
+              "c": 847.6
+            },
+            {
+              "o": 831.2,
+              "h": 841.8,
+              "l": 800.6,
+              "c": 810.8
+            },
+            {
+              "o": 803.2,
+              "h": 816.4,
+              "l": 796.8,
+              "c": 808.2
+            },
+            {
+              "o": 809.8,
+              "h": 828.6,
+              "l": 807.6,
+              "c": 826
+            },
+            {
+              "o": 831.2,
+              "h": 840.2,
+              "l": 821,
+              "c": 827
+            },
+            {
+              "o": 839.6,
+              "h": 851.8,
+              "l": 838,
+              "c": 846.8
+            },
+            {
+              "o": 837.4,
+              "h": 853,
+              "l": 835,
+              "c": 844.6
+            },
+            {
+              "o": 841.8,
+              "h": 850,
+              "l": 838,
+              "c": 842.6
+            },
+            {
+              "o": 838.8,
+              "h": 840.4,
+              "l": 829.2,
+              "c": 832.2
+            },
+            {
+              "o": 825.8,
+              "h": 832.2,
+              "l": 814.4,
+              "c": 818.8
+            },
+            {
+              "o": 827.4,
+              "h": 832.8,
+              "l": 817.6,
+              "c": 823.2
+            },
+            {
+              "o": 833.2,
+              "h": 842.2,
+              "l": 821.8,
+              "c": 826.4
+            },
+            {
+              "o": 801.4,
+              "h": 804,
+              "l": 791,
+              "c": 796
+            },
+            {
+              "o": 807.6,
+              "h": 836.8,
+              "l": 803,
+              "c": 835.2
+            },
+            {
+              "o": 836,
+              "h": 837,
+              "l": 799.6,
+              "c": 803.2
+            },
+            {
+              "o": 800,
+              "h": 810.6,
+              "l": 782.8,
+              "c": 784.2
+            },
+            {
+              "o": 811.6,
+              "h": 814,
+              "l": 794.8,
+              "c": 800
+            },
+            {
+              "o": 816.2,
+              "h": 818.6,
+              "l": 802.4,
+              "c": 808.4
+            },
+            {
+              "o": 826,
+              "h": 833.8,
+              "l": 820,
+              "c": 833
+            },
+            {
+              "o": 835,
+              "h": 847.6,
+              "l": 831,
+              "c": 846.2
+            },
+            {
+              "o": 860,
+              "h": 864.8,
+              "l": 852.6,
+              "c": 858
+            },
+            {
+              "o": 865,
+              "h": 875.8,
+              "l": 862.4,
+              "c": 872
+            }
+          ],
+          "marketTrendGate": {
+            "status": "WATCH_PREFERRED",
+            "code": "WITH_MARKET_TREND",
+            "asOf": "2026-12-03",
+            "tradeApproved": false,
+            "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
+          }
+        },
+        {
+          "dir": "long",
           "ticker": "ADDT-B.ST",
           "setup": "Trend pullback to 20EMA · RSI reset",
           "grade": "WATCH",
@@ -5167,9 +5345,9 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Fri Nov 27 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 3,
+          "barsAgo": 4,
           "typicalDays": 11,
-          "rs": 59,
+          "rs": 55,
           "entry": 331.6,
           "stop": 320.01,
           "target": 360.58,
@@ -5185,12 +5363,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 308.4,
-              "h": 320.2,
-              "l": 307.4,
-              "c": 316.2
-            },
             {
               "o": 316.2,
               "h": 321.6,
@@ -5316,12 +5488,18 @@
               "h": 343.8,
               "l": 339.2,
               "c": 341
+            },
+            {
+              "o": 342,
+              "h": 343.4,
+              "l": 336.2,
+              "c": 340.6
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -5346,9 +5524,9 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Tue Dec 01 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 1,
+          "barsAgo": 2,
           "typicalDays": 11,
-          "rs": 45,
+          "rs": 48,
           "entry": 556.2,
           "stop": 538.14,
           "target": 601.35,
@@ -5364,12 +5542,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 535,
-              "h": 548.4,
-              "l": 533.2,
-              "c": 543.4
-            },
             {
               "o": 543.4,
               "h": 547,
@@ -5495,12 +5667,18 @@
               "h": 561,
               "l": 556.2,
               "c": 556.2
+            },
+            {
+              "o": 557.8,
+              "h": 562.8,
+              "l": 555.2,
+              "c": 562
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -5525,9 +5703,9 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Thu Nov 26 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 4,
+          "barsAgo": 5,
           "typicalDays": 11,
-          "rs": 86,
+          "rs": 83,
           "entry": 390.8,
           "stop": 379.64,
           "target": 418.7,
@@ -5543,12 +5721,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 390,
-              "h": 395.4,
-              "l": 387.6,
-              "c": 392.6
-            },
             {
               "o": 392.2,
               "h": 401.9,
@@ -5674,12 +5846,18 @@
               "h": 403,
               "l": 398.3,
               "c": 401.8
+            },
+            {
+              "o": 403.3,
+              "h": 407.1,
+              "l": 402.9,
+              "c": 406.4
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -5704,7 +5882,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 0,
+          "barsAgo": 1,
           "typicalDays": 11,
           "rs": 28,
           "entry": 194.1,
@@ -5722,12 +5900,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 181.85,
-              "h": 190.15,
-              "l": 181.6,
-              "c": 188.7
-            },
             {
               "o": 187.75,
               "h": 189.15,
@@ -5853,12 +6025,18 @@
               "h": 195.55,
               "l": 192.95,
               "c": 194.1
+            },
+            {
+              "o": 196.7,
+              "h": 199.1,
+              "l": 194.9,
+              "c": 199
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -5882,18 +6060,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Fri Nov 27 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 3,
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 0,
           "typicalDays": 11,
           "rs": 76,
-          "entry": 106.9,
-          "stop": 103.32,
-          "target": 115.86,
+          "entry": 107.85,
+          "stop": 104.5,
+          "target": 116.24,
           "rr": 2.5,
           "maxBars": 15,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 279,
+          "size": 298,
           "edge": {
             "expectancyR": 0.01,
             "winRate": 46,
@@ -5901,12 +6079,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 108.2,
-              "h": 108.4,
-              "l": 107,
-              "c": 107.15
-            },
             {
               "o": 107,
               "h": 109.35,
@@ -6032,12 +6204,18 @@
               "h": 106.65,
               "l": 105.5,
               "c": 106.1
+            },
+            {
+              "o": 106.3,
+              "h": 108.1,
+              "l": 106.05,
+              "c": 107.85
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -6062,7 +6240,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 0,
+          "barsAgo": 1,
           "typicalDays": 11,
           "rs": 72,
           "entry": 291.2,
@@ -6080,12 +6258,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 281,
-              "h": 281.7,
-              "l": 278.5,
-              "c": 280.8
-            },
             {
               "o": 281.6,
               "h": 289.8,
@@ -6211,191 +6383,18 @@
               "h": 291.7,
               "l": 288.6,
               "c": 291.2
+            },
+            {
+              "o": 289.9,
+              "h": 292.2,
+              "l": 289.7,
+              "c": 290.7
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
-            "tradeApproved": false,
-            "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
-          }
-        },
-        {
-          "dir": "long",
-          "ticker": "EVO.ST",
-          "setup": "Trend pullback to 20EMA · RSI reset",
-          "grade": "WATCH",
-          "evidenceStatus": "WATCH",
-          "baseEvidenceStatus": "PROMISING",
-          "eliteStatus": "RESEARCH_ONLY",
-          "eliteQualified": false,
-          "eliteReasonCodes": [
-            "TRAFFSAKERHET_UNDER_80",
-            "VERKLIG_PAYOFF_UNDER_3",
-            "PLANERAD_RR_UNDER_3",
-            "FOR_FA_POSITIVA_OOS_PERIODER",
-            "OSAKER_POSITIV_FORVANTAN"
-          ],
-          "validatedEdge": false,
-          "regimeAligned": true,
-          "proposalSource": "legacy-vote",
-          "signalT": "Tue Nov 24 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 6,
-          "typicalDays": 11,
-          "rs": 55,
-          "entry": 875,
-          "stop": 854.03,
-          "target": 927.42,
-          "rr": 2.5,
-          "maxBars": 15,
-          "costRate": 0.003,
-          "ledgerMode": "published-levels",
-          "size": 47,
-          "edge": {
-            "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
-          },
-          "above200": true,
-          "chart": [
-            {
-              "o": 841.2,
-              "h": 849.6,
-              "l": 836.4,
-              "c": 849
-            },
-            {
-              "o": 850,
-              "h": 858.2,
-              "l": 846.8,
-              "c": 854
-            },
-            {
-              "o": 860,
-              "h": 864.4,
-              "l": 851.4,
-              "c": 859
-            },
-            {
-              "o": 850,
-              "h": 855.8,
-              "l": 846.4,
-              "c": 847.6
-            },
-            {
-              "o": 847.6,
-              "h": 849.2,
-              "l": 842.2,
-              "c": 845
-            },
-            {
-              "o": 840,
-              "h": 856,
-              "l": 840,
-              "c": 855
-            },
-            {
-              "o": 852.4,
-              "h": 862.2,
-              "l": 848.4,
-              "c": 862.2
-            },
-            {
-              "o": 860,
-              "h": 875.2,
-              "l": 858.6,
-              "c": 865.6
-            },
-            {
-              "o": 870,
-              "h": 871.4,
-              "l": 865.4,
-              "c": 871
-            },
-            {
-              "o": 873.4,
-              "h": 878,
-              "l": 872,
-              "c": 873
-            },
-            {
-              "o": 872,
-              "h": 872,
-              "l": 861.8,
-              "c": 861.8
-            },
-            {
-              "o": 862,
-              "h": 864,
-              "l": 856.2,
-              "c": 859.8
-            },
-            {
-              "o": 860,
-              "h": 867.6,
-              "l": 859.8,
-              "c": 861.8
-            },
-            {
-              "o": 861.2,
-              "h": 863.4,
-              "l": 854,
-              "c": 854
-            },
-            {
-              "o": 854,
-              "h": 861.2,
-              "l": 848.6,
-              "c": 853.8
-            },
-            {
-              "o": 853,
-              "h": 875,
-              "l": 850.2,
-              "c": 875
-            },
-            {
-              "o": 876.8,
-              "h": 881.8,
-              "l": 872,
-              "c": 877.4
-            },
-            {
-              "o": 874.8,
-              "h": 893,
-              "l": 874.8,
-              "c": 893
-            },
-            {
-              "o": 888.6,
-              "h": 902,
-              "l": 888.6,
-              "c": 895.4
-            },
-            {
-              "o": 893,
-              "h": 900.8,
-              "l": 890.4,
-              "c": 898.8
-            },
-            {
-              "o": 899.2,
-              "h": 907.2,
-              "l": 881.2,
-              "c": 881.2
-            },
-            {
-              "o": 881,
-              "h": 881.2,
-              "l": 866.8,
-              "c": 869
-            }
-          ],
-          "marketTrendGate": {
-            "status": "WATCH_PREFERRED",
-            "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -6420,9 +6419,9 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Tue Dec 01 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 1,
+          "barsAgo": 2,
           "typicalDays": 11,
-          "rs": 62,
+          "rs": 69,
           "entry": 181.35,
           "stop": 176.29,
           "target": 194.01,
@@ -6438,12 +6437,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 177.6,
-              "h": 178.65,
-              "l": 176.65,
-              "c": 177.4
-            },
             {
               "o": 173.85,
               "h": 181.05,
@@ -6569,12 +6562,18 @@
               "h": 184.8,
               "l": 180.35,
               "c": 182.35
+            },
+            {
+              "o": 181.85,
+              "h": 185.25,
+              "l": 181.55,
+              "c": 183.7
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -6599,9 +6598,9 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 0,
+          "barsAgo": 1,
           "typicalDays": 11,
-          "rs": 83,
+          "rs": 90,
           "entry": 109.15,
           "stop": 105.45,
           "target": 118.4,
@@ -6617,12 +6616,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 108.55,
-              "h": 109.5,
-              "l": 107.6,
-              "c": 109.3
-            },
             {
               "o": 108.7,
               "h": 110.95,
@@ -6748,191 +6741,18 @@
               "h": 109.3,
               "l": 106.5,
               "c": 109.15
+            },
+            {
+              "o": 109.65,
+              "h": 111.3,
+              "l": 109.05,
+              "c": 111.3
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
-            "tradeApproved": false,
-            "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
-          }
-        },
-        {
-          "dir": "long",
-          "ticker": "SOBI.ST",
-          "setup": "Trend pullback to 20EMA · RSI reset",
-          "grade": "WATCH",
-          "evidenceStatus": "WATCH",
-          "baseEvidenceStatus": "PROMISING",
-          "eliteStatus": "RESEARCH_ONLY",
-          "eliteQualified": false,
-          "eliteReasonCodes": [
-            "TRAFFSAKERHET_UNDER_80",
-            "VERKLIG_PAYOFF_UNDER_3",
-            "PLANERAD_RR_UNDER_3",
-            "FOR_FA_POSITIVA_OOS_PERIODER",
-            "OSAKER_POSITIV_FORVANTAN"
-          ],
-          "validatedEdge": false,
-          "regimeAligned": true,
-          "proposalSource": "legacy-vote",
-          "signalT": "Tue Nov 24 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 6,
-          "typicalDays": 11,
-          "rs": 93,
-          "entry": 486.8,
-          "stop": 468.05,
-          "target": 533.69,
-          "rr": 2.5,
-          "maxBars": 15,
-          "costRate": 0.003,
-          "ledgerMode": "published-levels",
-          "size": 53,
-          "edge": {
-            "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
-          },
-          "above200": true,
-          "chart": [
-            {
-              "o": 479.2,
-              "h": 482.2,
-              "l": 476.8,
-              "c": 477.4
-            },
-            {
-              "o": 478.4,
-              "h": 482.6,
-              "l": 474.2,
-              "c": 482.6
-            },
-            {
-              "o": 486,
-              "h": 496,
-              "l": 484.2,
-              "c": 493.6
-            },
-            {
-              "o": 483,
-              "h": 498.2,
-              "l": 479,
-              "c": 498.2
-            },
-            {
-              "o": 498.4,
-              "h": 507,
-              "l": 487.6,
-              "c": 496.6
-            },
-            {
-              "o": 485,
-              "h": 493.4,
-              "l": 476.8,
-              "c": 480.2
-            },
-            {
-              "o": 483.6,
-              "h": 487,
-              "l": 479.4,
-              "c": 485.6
-            },
-            {
-              "o": 488,
-              "h": 490,
-              "l": 482.6,
-              "c": 487
-            },
-            {
-              "o": 487.2,
-              "h": 490.8,
-              "l": 474.2,
-              "c": 474.2
-            },
-            {
-              "o": 475.8,
-              "h": 484.4,
-              "l": 473.4,
-              "c": 480.2
-            },
-            {
-              "o": 476,
-              "h": 482.6,
-              "l": 469.6,
-              "c": 472.8
-            },
-            {
-              "o": 475.8,
-              "h": 478.8,
-              "l": 472.4,
-              "c": 474.2
-            },
-            {
-              "o": 475,
-              "h": 477.8,
-              "l": 464.4,
-              "c": 467.8
-            },
-            {
-              "o": 470.8,
-              "h": 470.8,
-              "l": 460,
-              "c": 464
-            },
-            {
-              "o": 464,
-              "h": 476.8,
-              "l": 462.6,
-              "c": 474.2
-            },
-            {
-              "o": 476.4,
-              "h": 487.4,
-              "l": 473.6,
-              "c": 486.8
-            },
-            {
-              "o": 491.6,
-              "h": 501.5,
-              "l": 490.2,
-              "c": 494.4
-            },
-            {
-              "o": 496.2,
-              "h": 505.5,
-              "l": 496.2,
-              "c": 505
-            },
-            {
-              "o": 504,
-              "h": 509.5,
-              "l": 502.5,
-              "c": 507
-            },
-            {
-              "o": 507,
-              "h": 509.5,
-              "l": 502.5,
-              "c": 502.5
-            },
-            {
-              "o": 507,
-              "h": 512,
-              "l": 502.5,
-              "c": 509
-            },
-            {
-              "o": 509,
-              "h": 529.5,
-              "l": 509,
-              "c": 529.5
-            }
-          ],
-          "marketTrendGate": {
-            "status": "WATCH_PREFERRED",
-            "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -6957,9 +6777,9 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Tue Dec 01 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 1,
+          "barsAgo": 2,
           "typicalDays": 11,
-          "rs": 48,
+          "rs": 52,
           "entry": 45.9,
           "stop": 44.27,
           "target": 49.99,
@@ -6975,12 +6795,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 45.41,
-              "h": 46.36,
-              "l": 44.97,
-              "c": 46
-            },
             {
               "o": 45.92,
               "h": 46.47,
@@ -7106,12 +6920,18 @@
               "h": 45.34,
               "l": 44.26,
               "c": 44.27
+            },
+            {
+              "o": 44.44,
+              "h": 44.74,
+              "l": 44.16,
+              "c": 44.6
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -7136,9 +6956,9 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Fri Nov 27 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 3,
+          "barsAgo": 4,
           "typicalDays": 11,
-          "rs": 79,
+          "rs": 86,
           "entry": 643.1,
           "stop": 613.13,
           "target": 718.03,
@@ -7154,12 +6974,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 654.3,
-              "h": 659.2,
-              "l": 642.6,
-              "c": 657.9
-            },
             {
               "o": 650,
               "h": 650.3,
@@ -7285,12 +7099,18 @@
               "h": 664.8,
               "l": 639,
               "c": 662.7
+            },
+            {
+              "o": 666,
+              "h": 683.8,
+              "l": 664,
+              "c": 676.4
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -7315,7 +7135,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Fri Nov 27 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 3,
+          "barsAgo": 4,
           "typicalDays": 11,
           "rs": 66,
           "entry": 161.65,
@@ -7333,12 +7153,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 155.35,
-              "h": 157,
-              "l": 154.8,
-              "c": 155.95
-            },
             {
               "o": 156.85,
               "h": 160.3,
@@ -7464,12 +7278,18 @@
               "h": 160.95,
               "l": 159.6,
               "c": 159.8
+            },
+            {
+              "o": 159.8,
+              "h": 159.8,
+              "l": 157.65,
+              "c": 159.4
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -7494,7 +7314,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Thu Nov 26 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 4,
+          "barsAgo": 5,
           "typicalDays": 11,
           "rs": 34,
           "entry": 325.7,
@@ -7512,12 +7332,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 306.2,
-              "h": 312.4,
-              "l": 304.7,
-              "c": 308.1
-            },
             {
               "o": 305.6,
               "h": 314.1,
@@ -7643,12 +7457,18 @@
               "h": 342.6,
               "l": 331.6,
               "c": 336
+            },
+            {
+              "o": 343.1,
+              "h": 347.5,
+              "l": 342.4,
+              "c": 343.5
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -7673,7 +7493,7 @@
           "regimeAligned": true,
           "proposalSource": "market-wf",
           "signalT": "Fri Nov 27 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 3,
+          "barsAgo": 4,
           "typicalDays": 11,
           "rs": 38,
           "entry": 308.5,
@@ -7691,12 +7511,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 315.5,
-              "h": 316.3,
-              "l": 310.6,
-              "c": 313.8
-            },
             {
               "o": 314.6,
               "h": 321.7,
@@ -7822,12 +7636,18 @@
               "h": 310.6,
               "l": 304,
               "c": 308.3
+            },
+            {
+              "o": 309.9,
+              "h": 310.1,
+              "l": 305.3,
+              "c": 307.6
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -7852,7 +7672,7 @@
           "regimeAligned": true,
           "proposalSource": "market-wf",
           "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 0,
+          "barsAgo": 1,
           "typicalDays": 11,
           "rs": 41,
           "entry": 525.8,
@@ -7870,12 +7690,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 515,
-              "h": 528,
-              "l": 512.6,
-              "c": 523.6
-            },
             {
               "o": 525,
               "h": 534.8,
@@ -8001,12 +7815,18 @@
               "h": 529,
               "l": 520.4,
               "c": 525.8
+            },
+            {
+              "o": 525.4,
+              "h": 531,
+              "l": 525.2,
+              "c": 530.8
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -8031,9 +7851,9 @@
           "regimeAligned": true,
           "proposalSource": "market-wf",
           "signalT": "Fri Nov 27 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 3,
+          "barsAgo": 4,
           "typicalDays": 11,
-          "rs": 52,
+          "rs": 59,
           "entry": 422,
           "stop": 411.8,
           "target": 442.4,
@@ -8049,12 +7869,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 423.1,
-              "h": 429,
-              "l": 420.8,
-              "c": 428.5
-            },
             {
               "o": 428.5,
               "h": 436.85,
@@ -8180,12 +7994,18 @@
               "h": 419.15,
               "l": 413.6,
               "c": 417.65
+            },
+            {
+              "o": 418.25,
+              "h": 418.7,
+              "l": 415.2,
+              "c": 418.35
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -8210,9 +8030,9 @@
           "regimeAligned": true,
           "proposalSource": "market-wf",
           "signalT": "Fri Nov 27 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 3,
+          "barsAgo": 4,
           "typicalDays": 11,
-          "rs": 69,
+          "rs": 62,
           "entry": 410.1,
           "stop": 398.94,
           "target": 432.43,
@@ -8228,12 +8048,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 386.9,
-              "h": 393.3,
-              "l": 385.1,
-              "c": 392
-            },
             {
               "o": 393.3,
               "h": 402.9,
@@ -8359,12 +8173,18 @@
               "h": 413.1,
               "l": 408.9,
               "c": 410.4
+            },
+            {
+              "o": 411.3,
+              "h": 411.5,
+              "l": 403.8,
+              "c": 410.4
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -8389,9 +8209,9 @@
           "regimeAligned": true,
           "proposalSource": "market-wf",
           "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 0,
+          "barsAgo": 1,
           "typicalDays": 11,
-          "rs": 31,
+          "rs": 21,
           "entry": 162.55,
           "stop": 158.57,
           "target": 170.5,
@@ -8407,12 +8227,6 @@
           },
           "above200": false,
           "chart": [
-            {
-              "o": 159.65,
-              "h": 160.25,
-              "l": 158.2,
-              "c": 159
-            },
             {
               "o": 159.25,
               "h": 161.35,
@@ -8538,12 +8352,198 @@
               "h": 163.65,
               "l": 160.8,
               "c": 162.55
+            },
+            {
+              "o": 162.55,
+              "h": 163.25,
+              "l": 159.75,
+              "c": 159.75
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
+            "tradeApproved": false,
+            "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
+          }
+        },
+        {
+          "dir": "long",
+          "ticker": "ASSA-B.ST",
+          "setup": "Breakout — fresh N-day high",
+          "grade": "WATCH",
+          "evidenceStatus": "WATCH",
+          "baseEvidenceStatus": "WATCH",
+          "eliteStatus": "RESEARCH_ONLY",
+          "eliteQualified": false,
+          "eliteReasonCodes": [
+            "TRAFFSAKERHET_UNDER_80",
+            "VERKLIG_PAYOFF_UNDER_3",
+            "PLANERAD_RR_UNDER_3",
+            "HALLTID_OVER_3_VECKOR",
+            "FOR_FA_POSITIVA_OOS_PERIODER",
+            "OSAKER_POSITIV_FORVANTAN"
+          ],
+          "validatedEdge": false,
+          "regimeAligned": true,
+          "proposalSource": "legacy-vote",
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 0,
+          "typicalDays": 18,
+          "rs": 83,
+          "entry": 406.4,
+          "stop": 396.43,
+          "target": 436.31,
+          "rr": 3,
+          "maxBars": 20,
+          "costRate": 0.003,
+          "ledgerMode": "published-levels",
+          "size": 100,
+          "edge": {
+            "expectancyR": 0,
+            "winRate": 44,
+            "sample": 150
+          },
+          "above200": true,
+          "chart": [
+            {
+              "o": 392.2,
+              "h": 401.9,
+              "l": 389.9,
+              "c": 398.7
+            },
+            {
+              "o": 400.7,
+              "h": 403.9,
+              "l": 399.5,
+              "c": 401.8
+            },
+            {
+              "o": 395,
+              "h": 395.5,
+              "l": 385.5,
+              "c": 394.6
+            },
+            {
+              "o": 392.6,
+              "h": 396.1,
+              "l": 391.9,
+              "c": 393
+            },
+            {
+              "o": 394.3,
+              "h": 394.6,
+              "l": 385.8,
+              "c": 388.7
+            },
+            {
+              "o": 389,
+              "h": 392.5,
+              "l": 387.1,
+              "c": 392.5
+            },
+            {
+              "o": 394.3,
+              "h": 397.8,
+              "l": 389,
+              "c": 394.8
+            },
+            {
+              "o": 394.4,
+              "h": 396.5,
+              "l": 393.1,
+              "c": 395.7
+            },
+            {
+              "o": 396.6,
+              "h": 398,
+              "l": 394.4,
+              "c": 396.5
+            },
+            {
+              "o": 395.1,
+              "h": 395.1,
+              "l": 387.2,
+              "c": 389.9
+            },
+            {
+              "o": 389.5,
+              "h": 390.4,
+              "l": 386.9,
+              "c": 387.4
+            },
+            {
+              "o": 390.4,
+              "h": 391.6,
+              "l": 386,
+              "c": 387.4
+            },
+            {
+              "o": 384.7,
+              "h": 385.2,
+              "l": 377.8,
+              "c": 380.2
+            },
+            {
+              "o": 379.9,
+              "h": 391.9,
+              "l": 379.9,
+              "c": 390.9
+            },
+            {
+              "o": 392.2,
+              "h": 392.2,
+              "l": 384.4,
+              "c": 385
+            },
+            {
+              "o": 387.4,
+              "h": 390.9,
+              "l": 385.8,
+              "c": 385.8
+            },
+            {
+              "o": 388.4,
+              "h": 393.4,
+              "l": 387.7,
+              "c": 390.8
+            },
+            {
+              "o": 392,
+              "h": 395.7,
+              "l": 391.9,
+              "c": 395.7
+            },
+            {
+              "o": 398.5,
+              "h": 399.8,
+              "l": 395.5,
+              "c": 396.7
+            },
+            {
+              "o": 398,
+              "h": 398.9,
+              "l": 393.8,
+              "c": 398.5
+            },
+            {
+              "o": 399.8,
+              "h": 403,
+              "l": 398.3,
+              "c": 401.8
+            },
+            {
+              "o": 403.3,
+              "h": 407.1,
+              "l": 402.9,
+              "c": 406.4
+            }
+          ],
+          "marketTrendGate": {
+            "status": "WATCH_PREFERRED",
+            "code": "WITH_MARKET_TREND",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -8569,7 +8569,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 0,
+          "barsAgo": 1,
           "typicalDays": 18,
           "rs": 100,
           "entry": 1936.5,
@@ -8587,12 +8587,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 1821.5,
-              "h": 1836,
-              "l": 1811,
-              "c": 1811
-            },
             {
               "o": 1813.5,
               "h": 1849,
@@ -8718,12 +8712,18 @@
               "h": 1936.5,
               "l": 1882.5,
               "c": 1936.5
+            },
+            {
+              "o": 1923,
+              "h": 1953.5,
+              "l": 1922,
+              "c": 1930.5
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -8749,9 +8749,9 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Thu Nov 26 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 4,
+          "barsAgo": 5,
           "typicalDays": 18,
-          "rs": 55,
+          "rs": 45,
           "entry": 893,
           "stop": 872,
           "target": 956.01,
@@ -8767,12 +8767,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 841.2,
-              "h": 849.6,
-              "l": 836.4,
-              "c": 849
-            },
             {
               "o": 850,
               "h": 858.2,
@@ -8898,12 +8892,18 @@
               "h": 881.2,
               "l": 866.8,
               "c": 869
+            },
+            {
+              "o": 867,
+              "h": 867,
+              "l": 851.8,
+              "c": 856
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -8929,9 +8929,9 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 0,
+          "barsAgo": 1,
           "typicalDays": 18,
-          "rs": 93,
+          "rs": 97,
           "entry": 529.5,
           "stop": 511.12,
           "target": 584.65,
@@ -8947,12 +8947,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 479.2,
-              "h": 482.2,
-              "l": 476.8,
-              "c": 477.4
-            },
             {
               "o": 478.4,
               "h": 482.6,
@@ -9078,12 +9072,18 @@
               "h": 529.5,
               "l": 509,
               "c": 529.5
+            },
+            {
+              "o": 528.5,
+              "h": 539,
+              "l": 528.5,
+              "c": 533
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -9108,18 +9108,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
           "barsAgo": 0,
           "typicalDays": 18,
-          "rs": 97,
-          "entry": 316.9,
-          "stop": 308.79,
-          "target": 341.24,
+          "rs": 93,
+          "entry": 319.5,
+          "stop": 311.59,
+          "target": 343.23,
           "rr": 3,
           "maxBars": 20,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 123,
+          "size": 126,
           "edge": {
             "expectancyR": 0,
             "winRate": 44,
@@ -9127,12 +9127,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 281.3,
-              "h": 287.5,
-              "l": 281,
-              "c": 284.6
-            },
             {
               "o": 284.6,
               "h": 290.8,
@@ -9258,12 +9252,18 @@
               "h": 317.4,
               "l": 312.1,
               "c": 316.9
+            },
+            {
+              "o": 317,
+              "h": 319.5,
+              "l": 316,
+              "c": 319.5
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -9289,9 +9289,9 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Fri Nov 27 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 3,
+          "barsAgo": 4,
           "typicalDays": 18,
-          "rs": 90,
+          "rs": 79,
           "entry": 50.98,
           "stop": 49.76,
           "target": 54.65,
@@ -9307,12 +9307,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 49.3,
-              "h": 49.52,
-              "l": 48.76,
-              "c": 49.03
-            },
             {
               "o": 49.11,
               "h": 49.78,
@@ -9438,12 +9432,18 @@
               "h": 51.56,
               "l": 50.78,
               "c": 51.32
+            },
+            {
+              "o": 51.32,
+              "h": 51.32,
+              "l": 50.24,
+              "c": 50.42
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -9468,18 +9468,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Fri Nov 27 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 3,
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 0,
           "typicalDays": 18,
           "rs": 34,
-          "entry": 333,
-          "stop": 322.11,
-          "target": 365.66,
+          "entry": 343.5,
+          "stop": 331.92,
+          "target": 378.23,
           "rr": 3,
           "maxBars": 20,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 91,
+          "size": 86,
           "edge": {
             "expectancyR": 0,
             "winRate": 44,
@@ -9487,12 +9487,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 306.2,
-              "h": 312.4,
-              "l": 304.7,
-              "c": 308.1
-            },
             {
               "o": 305.6,
               "h": 314.1,
@@ -9618,12 +9612,197 @@
               "h": 342.6,
               "l": 331.6,
               "c": 336
+            },
+            {
+              "o": 343.1,
+              "h": 347.5,
+              "l": 342.4,
+              "c": 343.5
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
+            "tradeApproved": false,
+            "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
+          }
+        },
+        {
+          "dir": "long",
+          "ticker": "SHB-A.ST",
+          "setup": "Bollinger reversion in uptrend",
+          "grade": "WATCH",
+          "evidenceStatus": "WATCH",
+          "baseEvidenceStatus": "PROMISING",
+          "eliteStatus": "RESEARCH_ONLY",
+          "eliteQualified": false,
+          "eliteReasonCodes": [
+            "TRAFFSAKERHET_UNDER_80",
+            "VERKLIG_PAYOFF_UNDER_3",
+            "HALLTID_OVER_3_VECKOR",
+            "FOR_FA_POSITIVA_OOS_PERIODER",
+            "OSAKER_POSITIV_FORVANTAN"
+          ],
+          "validatedEdge": false,
+          "regimeAligned": true,
+          "proposalSource": "market-wf",
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 0,
+          "typicalDays": 21,
+          "rs": 66,
+          "entry": 159.4,
+          "stop": 154.88,
+          "target": 172.95,
+          "rr": 3,
+          "maxBars": 20,
+          "costRate": 0.003,
+          "ledgerMode": "published-levels",
+          "size": 221,
+          "edge": {
+            "expectancyR": 0.09,
+            "winRate": 46,
+            "sample": 128
+          },
+          "above200": true,
+          "chart": [
+            {
+              "o": 156.85,
+              "h": 160.3,
+              "l": 156.3,
+              "c": 160
+            },
+            {
+              "o": 160.5,
+              "h": 162.5,
+              "l": 160.1,
+              "c": 161.2
+            },
+            {
+              "o": 159.1,
+              "h": 160.6,
+              "l": 158.7,
+              "c": 159.8
+            },
+            {
+              "o": 160.3,
+              "h": 163.5,
+              "l": 160,
+              "c": 163.35
+            },
+            {
+              "o": 164.6,
+              "h": 164.9,
+              "l": 163.45,
+              "c": 164.4
+            },
+            {
+              "o": 165.05,
+              "h": 165.3,
+              "l": 162.85,
+              "c": 162.95
+            },
+            {
+              "o": 163.5,
+              "h": 164.75,
+              "l": 163.4,
+              "c": 164.45
+            },
+            {
+              "o": 164.6,
+              "h": 165.3,
+              "l": 164.05,
+              "c": 165.15
+            },
+            {
+              "o": 165.05,
+              "h": 165.05,
+              "l": 162.9,
+              "c": 162.95
+            },
+            {
+              "o": 162.5,
+              "h": 162.85,
+              "l": 160.45,
+              "c": 161.35
+            },
+            {
+              "o": 161.3,
+              "h": 162.2,
+              "l": 160.25,
+              "c": 160.25
+            },
+            {
+              "o": 161.2,
+              "h": 162,
+              "l": 160.45,
+              "c": 161
+            },
+            {
+              "o": 160.2,
+              "h": 161.35,
+              "l": 157.8,
+              "c": 158.3
+            },
+            {
+              "o": 159,
+              "h": 160.75,
+              "l": 158.9,
+              "c": 160.15
+            },
+            {
+              "o": 160.85,
+              "h": 161.35,
+              "l": 159.5,
+              "c": 159.55
+            },
+            {
+              "o": 160,
+              "h": 160.2,
+              "l": 157.4,
+              "c": 157.55
+            },
+            {
+              "o": 159.9,
+              "h": 161.2,
+              "l": 159.45,
+              "c": 160.25
+            },
+            {
+              "o": 161.05,
+              "h": 161.9,
+              "l": 160.85,
+              "c": 161.65
+            },
+            {
+              "o": 162.6,
+              "h": 162.9,
+              "l": 160.9,
+              "c": 160.9
+            },
+            {
+              "o": 162,
+              "h": 162.25,
+              "l": 160.65,
+              "c": 160.65
+            },
+            {
+              "o": 160.65,
+              "h": 160.95,
+              "l": 159.6,
+              "c": 159.8
+            },
+            {
+              "o": 159.8,
+              "h": 159.8,
+              "l": 157.65,
+              "c": 159.4
+            }
+          ],
+          "marketTrendGate": {
+            "status": "WATCH_PREFERRED",
+            "code": "WITH_MARKET_TREND",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -9650,7 +9829,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 0,
+          "barsAgo": 1,
           "typicalDays": 24,
           "rs": 100,
           "entry": 1936.5,
@@ -9668,12 +9847,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 1821.5,
-              "h": 1836,
-              "l": 1811,
-              "c": 1811
-            },
             {
               "o": 1813.5,
               "h": 1849,
@@ -9799,12 +9972,18 @@
               "h": 1936.5,
               "l": 1882.5,
               "c": 1936.5
+            },
+            {
+              "o": 1923,
+              "h": 1953.5,
+              "l": 1922,
+              "c": 1930.5
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_PREFERRED",
             "code": "WITH_MARKET_TREND",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -9830,7 +10009,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 0,
+          "barsAgo": 1,
           "typicalDays": 11,
           "rs": 17,
           "entry": 858,
@@ -9848,12 +10027,6 @@
           },
           "above200": false,
           "chart": [
-            {
-              "o": 836.2,
-              "h": 871.8,
-              "l": 835,
-              "c": 866.2
-            },
             {
               "o": 859.6,
               "h": 870.2,
@@ -9979,12 +10152,18 @@
               "h": 864.8,
               "l": 852.6,
               "c": 858
+            },
+            {
+              "o": 865,
+              "h": 875.8,
+              "l": 862.4,
+              "c": 872
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -10010,7 +10189,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Mon Nov 30 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 2,
+          "barsAgo": 3,
           "typicalDays": 11,
           "rs": 28,
           "entry": 190.15,
@@ -10028,12 +10207,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 181.85,
-              "h": 190.15,
-              "l": 181.6,
-              "c": 188.7
-            },
             {
               "o": 187.75,
               "h": 189.15,
@@ -10159,12 +10332,18 @@
               "h": 195.55,
               "l": 192.95,
               "c": 194.1
+            },
+            {
+              "o": 196.7,
+              "h": 199.1,
+              "l": 194.9,
+              "c": 199
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -10190,7 +10369,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Tue Dec 01 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 1,
+          "barsAgo": 2,
           "typicalDays": 11,
           "rs": 7,
           "entry": 494.4,
@@ -10208,12 +10387,6 @@
           },
           "above200": false,
           "chart": [
-            {
-              "o": 500,
-              "h": 515.2,
-              "l": 497.4,
-              "c": 498.8
-            },
             {
               "o": 503.8,
               "h": 521,
@@ -10339,12 +10512,18 @@
               "h": 509.4,
               "l": 499.5,
               "c": 501
+            },
+            {
+              "o": 508.2,
+              "h": 508.2,
+              "l": 497.1,
+              "c": 503
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -10369,18 +10548,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
           "barsAgo": 0,
           "typicalDays": 11,
-          "rs": 3,
-          "entry": 238.9,
-          "stop": 253.1,
-          "target": 203.41,
+          "rs": 10,
+          "entry": 243.6,
+          "stop": 257.63,
+          "target": 208.54,
           "rr": 2.5,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 70,
+          "size": 71,
           "edge": {
             "expectancyR": -0.34,
             "winRate": 32,
@@ -10388,12 +10567,6 @@
           },
           "above200": false,
           "chart": [
-            {
-              "o": 242,
-              "h": 248.2,
-              "l": 241,
-              "c": 245.6
-            },
             {
               "o": 245,
               "h": 248.9,
@@ -10519,12 +10692,18 @@
               "h": 242.6,
               "l": 238.9,
               "c": 238.9
+            },
+            {
+              "o": 240.7,
+              "h": 244.8,
+              "l": 240.2,
+              "c": 243.6
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -10549,18 +10728,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
           "barsAgo": 0,
           "typicalDays": 11,
-          "rs": 10,
-          "entry": 183.8,
-          "stop": 190.25,
-          "target": 167.69,
+          "rs": 3,
+          "entry": 181.75,
+          "stop": 188.31,
+          "target": 165.36,
           "rr": 2.5,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 155,
+          "size": 152,
           "edge": {
             "expectancyR": -0.34,
             "winRate": 32,
@@ -10568,12 +10747,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 171.8,
-              "h": 174.6,
-              "l": 171.15,
-              "c": 173.7
-            },
             {
               "o": 174.25,
               "h": 179.95,
@@ -10699,12 +10872,18 @@
               "h": 184.5,
               "l": 182,
               "c": 183.8
+            },
+            {
+              "o": 184.25,
+              "h": 184.4,
+              "l": 180.4,
+              "c": 181.75
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -10729,18 +10908,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
           "barsAgo": 0,
           "typicalDays": 11,
           "rs": 0,
-          "entry": 341.7,
-          "stop": 362.02,
-          "target": 290.89,
+          "entry": 345.7,
+          "stop": 365.7,
+          "target": 295.7,
           "rr": 2.5,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 49,
+          "size": 50,
           "edge": {
             "expectancyR": -0.34,
             "winRate": 32,
@@ -10748,12 +10927,6 @@
           },
           "above200": false,
           "chart": [
-            {
-              "o": 356.1,
-              "h": 366.3,
-              "l": 355,
-              "c": 361.3
-            },
             {
               "o": 360.1,
               "h": 366.2,
@@ -10879,12 +11052,18 @@
               "h": 347,
               "l": 341.7,
               "c": 341.7
+            },
+            {
+              "o": 341.7,
+              "h": 348.6,
+              "l": 340.7,
+              "c": 345.7
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -10910,7 +11089,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Mon Nov 30 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 2,
+          "barsAgo": 3,
           "typicalDays": 11,
           "rs": 14,
           "entry": 212.7,
@@ -10928,12 +11107,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 207.8,
-              "h": 211.1,
-              "l": 207,
-              "c": 209
-            },
             {
               "o": 210.8,
               "h": 215.5,
@@ -11059,12 +11232,18 @@
               "h": 212.7,
               "l": 210.8,
               "c": 211.2
+            },
+            {
+              "o": 211.7,
+              "h": 212,
+              "l": 208.1,
+              "c": 211
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -11089,18 +11268,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Tue Dec 01 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 1,
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 0,
           "typicalDays": 11,
-          "rs": 21,
-          "entry": 263.4,
-          "stop": 278.04,
-          "target": 226.81,
+          "rs": 31,
+          "entry": 265.6,
+          "stop": 279.75,
+          "target": 230.23,
           "rr": 2.5,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 68,
+          "size": 70,
           "edge": {
             "expectancyR": -0.34,
             "winRate": 32,
@@ -11108,12 +11287,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 275,
-              "h": 279.4,
-              "l": 273.8,
-              "c": 275.5
-            },
             {
               "o": 275,
               "h": 280.5,
@@ -11239,12 +11412,18 @@
               "h": 264.4,
               "l": 260.1,
               "c": 260.1
+            },
+            {
+              "o": 262.6,
+              "h": 266.8,
+              "l": 261.2,
+              "c": 265.6
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -11269,18 +11448,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Tue Dec 01 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 1,
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 0,
           "typicalDays": 11,
-          "rs": 31,
-          "entry": 160.6,
-          "stop": 165.84,
-          "target": 147.5,
+          "rs": 21,
+          "entry": 159.75,
+          "stop": 165.17,
+          "target": 146.19,
           "rr": 2.5,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 190,
+          "size": 184,
           "edge": {
             "expectancyR": -0.34,
             "winRate": 32,
@@ -11288,12 +11467,6 @@
           },
           "above200": false,
           "chart": [
-            {
-              "o": 159.65,
-              "h": 160.25,
-              "l": 158.2,
-              "c": 159
-            },
             {
               "o": 159.25,
               "h": 161.35,
@@ -11419,12 +11592,18 @@
               "h": 163.65,
               "l": 160.8,
               "c": 162.55
+            },
+            {
+              "o": 162.55,
+              "h": 163.25,
+              "l": 159.75,
+              "c": 159.75
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -11450,7 +11629,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Wed Nov 25 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 5,
+          "barsAgo": 6,
           "typicalDays": 11,
           "rs": 34,
           "entry": 315.6,
@@ -11468,12 +11647,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 306.2,
-              "h": 312.4,
-              "l": 304.7,
-              "c": 308.1
-            },
             {
               "o": 305.6,
               "h": 314.1,
@@ -11599,12 +11772,18 @@
               "h": 342.6,
               "l": 331.6,
               "c": 336
+            },
+            {
+              "o": 343.1,
+              "h": 347.5,
+              "l": 342.4,
+              "c": 343.5
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -11629,7 +11808,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 0,
+          "barsAgo": 1,
           "typicalDays": 11,
           "rs": 17,
           "entry": 858,
@@ -11647,12 +11826,6 @@
           },
           "above200": false,
           "chart": [
-            {
-              "o": 836.2,
-              "h": 871.8,
-              "l": 835,
-              "c": 866.2
-            },
             {
               "o": 859.6,
               "h": 870.2,
@@ -11778,12 +11951,18 @@
               "h": 864.8,
               "l": 852.6,
               "c": 858
+            },
+            {
+              "o": 865,
+              "h": 875.8,
+              "l": 862.4,
+              "c": 872
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -11808,9 +11987,9 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Wed Nov 25 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 5,
+          "barsAgo": 6,
           "typicalDays": 11,
-          "rs": 59,
+          "rs": 55,
           "entry": 317.2,
           "stop": 332.66,
           "target": 286.27,
@@ -11826,12 +12005,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 308.4,
-              "h": 320.2,
-              "l": 307.4,
-              "c": 316.2
-            },
             {
               "o": 316.2,
               "h": 321.6,
@@ -11957,12 +12130,18 @@
               "h": 343.8,
               "l": 339.2,
               "c": 341
+            },
+            {
+              "o": 342,
+              "h": 343.4,
+              "l": 336.2,
+              "c": 340.6
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -11987,9 +12166,9 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Mon Nov 30 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 2,
+          "barsAgo": 3,
           "typicalDays": 11,
-          "rs": 45,
+          "rs": 48,
           "entry": 544.4,
           "stop": 568.24,
           "target": 496.72,
@@ -12005,12 +12184,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 535,
-              "h": 548.4,
-              "l": 533.2,
-              "c": 543.4
-            },
             {
               "o": 543.4,
               "h": 547,
@@ -12136,12 +12309,18 @@
               "h": 561,
               "l": 556.2,
               "c": 556.2
+            },
+            {
+              "o": 557.8,
+              "h": 562.8,
+              "l": 555.2,
+              "c": 562
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -12166,7 +12345,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Mon Nov 30 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 2,
+          "barsAgo": 3,
           "typicalDays": 11,
           "rs": 28,
           "entry": 190.15,
@@ -12184,12 +12363,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 181.85,
-              "h": 190.15,
-              "l": 181.6,
-              "c": 188.7
-            },
             {
               "o": 187.75,
               "h": 189.15,
@@ -12315,12 +12488,18 @@
               "h": 195.55,
               "l": 192.95,
               "c": 194.1
+            },
+            {
+              "o": 196.7,
+              "h": 199.1,
+              "l": 194.9,
+              "c": 199
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -12345,7 +12524,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Tue Dec 01 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 1,
+          "barsAgo": 2,
           "typicalDays": 11,
           "rs": 7,
           "entry": 494.4,
@@ -12363,12 +12542,6 @@
           },
           "above200": false,
           "chart": [
-            {
-              "o": 500,
-              "h": 515.2,
-              "l": 497.4,
-              "c": 498.8
-            },
             {
               "o": 503.8,
               "h": 521,
@@ -12494,12 +12667,18 @@
               "h": 509.4,
               "l": 499.5,
               "c": 501
+            },
+            {
+              "o": 508.2,
+              "h": 508.2,
+              "l": 497.1,
+              "c": 503
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -12523,18 +12702,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
           "barsAgo": 0,
           "typicalDays": 11,
-          "rs": 3,
-          "entry": 238.9,
-          "stop": 253.1,
-          "target": 210.51,
+          "rs": 10,
+          "entry": 243.6,
+          "stop": 257.63,
+          "target": 215.55,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 70,
+          "size": 71,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
@@ -12542,12 +12721,6 @@
           },
           "above200": false,
           "chart": [
-            {
-              "o": 242,
-              "h": 248.2,
-              "l": 241,
-              "c": 245.6
-            },
             {
               "o": 245,
               "h": 248.9,
@@ -12673,12 +12846,18 @@
               "h": 242.6,
               "l": 238.9,
               "c": 238.9
+            },
+            {
+              "o": 240.7,
+              "h": 244.8,
+              "l": 240.2,
+              "c": 243.6
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -12703,7 +12882,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Thu Nov 26 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 4,
+          "barsAgo": 5,
           "typicalDays": 11,
           "rs": 38,
           "entry": 301,
@@ -12721,12 +12900,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 315.5,
-              "h": 316.3,
-              "l": 310.6,
-              "c": 313.8
-            },
             {
               "o": 314.6,
               "h": 321.7,
@@ -12852,12 +13025,18 @@
               "h": 310.6,
               "l": 304,
               "c": 308.3
+            },
+            {
+              "o": 309.9,
+              "h": 310.1,
+              "l": 305.3,
+              "c": 307.6
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -12882,7 +13061,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Tue Dec 01 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 1,
+          "barsAgo": 2,
           "typicalDays": 11,
           "rs": 41,
           "entry": 520.6,
@@ -12900,12 +13079,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 515,
-              "h": 528,
-              "l": 512.6,
-              "c": 523.6
-            },
             {
               "o": 525,
               "h": 534.8,
@@ -13031,12 +13204,18 @@
               "h": 529,
               "l": 520.4,
               "c": 525.8
+            },
+            {
+              "o": 525.4,
+              "h": 531,
+              "l": 525.2,
+              "c": 530.8
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -13060,18 +13239,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
           "barsAgo": 0,
           "typicalDays": 11,
-          "rs": 10,
-          "entry": 183.8,
-          "stop": 190.25,
-          "target": 170.91,
+          "rs": 3,
+          "entry": 181.75,
+          "stop": 188.31,
+          "target": 168.64,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 155,
+          "size": 152,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
@@ -13079,12 +13258,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 171.8,
-              "h": 174.6,
-              "l": 171.15,
-              "c": 173.7
-            },
             {
               "o": 174.25,
               "h": 179.95,
@@ -13210,12 +13383,18 @@
               "h": 184.5,
               "l": 182,
               "c": 183.8
+            },
+            {
+              "o": 184.25,
+              "h": 184.4,
+              "l": 180.4,
+              "c": 181.75
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -13239,18 +13418,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
           "barsAgo": 0,
           "typicalDays": 11,
           "rs": 0,
-          "entry": 341.7,
-          "stop": 362.02,
-          "target": 301.05,
+          "entry": 345.7,
+          "stop": 365.7,
+          "target": 305.7,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 49,
+          "size": 50,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
@@ -13258,12 +13437,6 @@
           },
           "above200": false,
           "chart": [
-            {
-              "o": 356.1,
-              "h": 366.3,
-              "l": 355,
-              "c": 361.3
-            },
             {
               "o": 360.1,
               "h": 366.2,
@@ -13389,12 +13562,18 @@
               "h": 347,
               "l": 341.7,
               "c": 341.7
+            },
+            {
+              "o": 341.7,
+              "h": 348.6,
+              "l": 340.7,
+              "c": 345.7
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -13419,7 +13598,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Mon Nov 30 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 2,
+          "barsAgo": 3,
           "typicalDays": 11,
           "rs": 14,
           "entry": 212.7,
@@ -13437,12 +13616,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 207.8,
-              "h": 211.1,
-              "l": 207,
-              "c": 209
-            },
             {
               "o": 210.8,
               "h": 215.5,
@@ -13568,12 +13741,18 @@
               "h": 212.7,
               "l": 210.8,
               "c": 211.2
+            },
+            {
+              "o": 211.7,
+              "h": 212,
+              "l": 208.1,
+              "c": 211
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -13597,18 +13776,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Tue Dec 01 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 1,
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 0,
           "typicalDays": 11,
-          "rs": 21,
-          "entry": 263.4,
-          "stop": 278.04,
-          "target": 234.13,
+          "rs": 31,
+          "entry": 265.6,
+          "stop": 279.75,
+          "target": 237.3,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 68,
+          "size": 70,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
@@ -13616,12 +13795,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 275,
-              "h": 279.4,
-              "l": 273.8,
-              "c": 275.5
-            },
             {
               "o": 275,
               "h": 280.5,
@@ -13747,12 +13920,18 @@
               "h": 264.4,
               "l": 260.1,
               "c": 260.1
+            },
+            {
+              "o": 262.6,
+              "h": 266.8,
+              "l": 261.2,
+              "c": 265.6
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -13776,18 +13955,18 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Tue Dec 01 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 1,
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 0,
           "typicalDays": 11,
-          "rs": 31,
-          "entry": 160.6,
-          "stop": 165.84,
-          "target": 150.12,
+          "rs": 21,
+          "entry": 159.75,
+          "stop": 165.17,
+          "target": 148.9,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 190,
+          "size": 184,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
@@ -13795,12 +13974,6 @@
           },
           "above200": false,
           "chart": [
-            {
-              "o": 159.65,
-              "h": 160.25,
-              "l": 158.2,
-              "c": 159
-            },
             {
               "o": 159.25,
               "h": 161.35,
@@ -13926,12 +14099,18 @@
               "h": 163.65,
               "l": 160.8,
               "c": 162.55
+            },
+            {
+              "o": 162.55,
+              "h": 163.25,
+              "l": 159.75,
+              "c": 159.75
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -13956,7 +14135,7 @@
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
           "signalT": "Wed Nov 25 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 5,
+          "barsAgo": 6,
           "typicalDays": 11,
           "rs": 34,
           "entry": 315.6,
@@ -13974,12 +14153,6 @@
           },
           "above200": true,
           "chart": [
-            {
-              "o": 306.2,
-              "h": 312.4,
-              "l": 304.7,
-              "c": 308.1
-            },
             {
               "o": 305.6,
               "h": 314.1,
@@ -14105,12 +14278,18 @@
               "h": 342.6,
               "l": 331.6,
               "c": 336
+            },
+            {
+              "o": 343.1,
+              "h": 347.5,
+              "l": 342.4,
+              "c": 343.5
             }
           ],
           "marketTrendGate": {
             "status": "WATCH_CAUTION",
             "code": "COUNTERTREND_REQUIRES_REVIEW",
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-03",
             "tradeApproved": false,
             "note": "Trend alignment is not proof of edge, entry or acceptable portfolio/instrument risk."
           }
@@ -14120,50 +14299,50 @@
         {
           "ticker": "ATCO-A.ST",
           "setup": "Burry filter — weak-stock rally short",
-          "r": -0.68
+          "r": -1.03
+        },
+        {
+          "ticker": "TEL2-B.ST",
+          "setup": "Burry filter — weak-stock rally short",
+          "r": 0.11
         },
         {
           "ticker": "ATCO-A.ST",
           "setup": "The Big Short — broader weak-stock rally short",
-          "r": -0.68
+          "r": -1.03
         },
         {
           "ticker": "SEB-A.ST",
           "setup": "The Big Short — broader weak-stock rally short",
-          "r": 0.43
+          "r": 0.54
+        },
+        {
+          "ticker": "TEL2-B.ST",
+          "setup": "The Big Short — broader weak-stock rally short",
+          "r": 0.11
         },
         {
           "ticker": "NDA-SE.ST",
           "setup": "The Big Short — broader weak-stock rally short",
-          "r": 0.14
+          "r": 0.58
         },
         {
-          "ticker": "TEL2-B.ST",
-          "setup": "The Big Short — broader weak-stock rally short",
-          "r": -0.02
-        },
-        {
-          "ticker": "TEL2-B.ST",
+          "ticker": "HM-B.ST",
           "setup": "Trend pullback to 20EMA · RSI reset",
-          "r": -0.3
+          "r": 1.01
         },
         {
-          "ticker": "ATCO-A.ST",
-          "setup": "Burry filter — weak-stock rally short",
-          "r": -1.1
-        },
-        {
-          "ticker": "NDA-SE.ST",
-          "setup": "Burry filter — weak-stock rally short",
-          "r": -1.16
+          "ticker": "SAAB-B.ST",
+          "setup": "Trend pullback to 20EMA · RSI reset",
+          "r": 1.87
         }
       ],
       "trackRecordSummary": {
-        "closed": 75,
-        "wins": 23,
-        "losses": 52,
-        "winRate": 30.7,
-        "netR": -37.27,
+        "closed": 89,
+        "wins": 32,
+        "losses": 57,
+        "winRate": 36,
+        "netR": -34.03,
         "costAdjusted": true,
         "basis": "gap-aware-v1: displayed proposal levels, future OHLC gap-aware exit, round-trip costs; historical legacy outcomes excluded"
       },
@@ -14180,8 +14359,8 @@
       "status": "STALE"
     },
     "SE": {
-      "dataAsOf": "2026-12-02",
-      "expected": "2026-12-02",
+      "dataAsOf": "2026-12-03",
+      "expected": "2026-12-03",
       "current": true,
       "status": "CURRENT"
     }
