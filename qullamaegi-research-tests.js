@@ -4,14 +4,35 @@ const {rank,simulateLong}=require("./qullamaegi-research");
 function days(n){const a=[];let d=new Date("2026-01-02T12:00Z");while(a.length<n){if(d.getUTCDay()!==0&&d.getUTCDay()!==6)a.push(d.toISOString().slice(0,10));d.setUTCDate(d.getUTCDate()+1)}return a;}
 const sessions=days(150),asOf=sessions.at(-1);
 function asset(ticker,segment,drift=0.3){return {ticker,segment,membershipAsOf:asOf,membershipSource:"SYNTHETIC_TEST_ONLY",currency:"SEK",priceBasis:"SPLIT_ADJUSTED_OHLCV",bars:sessions.map((date,i)=>{const c=100+i*drift;return {date,open:c,high:c+1,low:c-1,close:c,volume:100000}})}}
-test("both segments ranked, no order authority, liquidity and missing sessions excluded",()=>{
- const a=asset("AAA.ST","LARGE"),b=asset("BBB.ST","MID",0.6),c=asset("CCC.ST","MID"),d=asset("DDD.ST","LARGE");
- c.bars.pop();d.bars.forEach(x=>x.volume=1);
- const r=rank({asOf,sessions,assets:[a,b,c,d]});
- assert.deepEqual(r.ranking.map(x=>x.ticker),["BBB.ST","AAA.ST"]);assert.equal(r.tradeAuthorization,false);
- assert.deepEqual(r.excluded.map(x=>x.reason),["MISSING_OR_INVALID_SESSIONS","ILLIQUID"]);
+function input(assets,members=assets.map(({ticker,segment})=>({ticker,segment}))){
+ return {asOf,sessions,calendarVerified:true,membership:{asOf,source:"SYNTHETIC_TEST_ONLY",verified:true,members},assets};
+}
+test("complete verified universe ranked; liquidity exclusion is not missing coverage",()=>{
+ const a=asset("AAA.ST","LARGE"),b=asset("BBB.ST","MID",0.6),d=asset("DDD.ST","LARGE");
+ d.bars.forEach(x=>x.volume=1);
+ const r=rank(input([a,b,d]));
+ assert.deepEqual(r.ranking.map(x=>x.ticker),["BBB.ST","AAA.ST"]);
+ assert.equal(r.tradeAuthorization,false);assert.equal(r.validMemberCount,3);
+ assert.equal(r.rankingEligible,true);assert.equal(r.excluded[0].reason,"ILLIQUID");
 });
-test("no invented results, stale membership excluded",()=>{const a=asset("AAA.ST","LARGE");a.membershipAsOf=sessions.at(-2);assert.equal(rank({asOf,sessions,assets:[a]}).status,"NO_VERIFIED_INPUT");assert.throws(()=>rank({asOf:sessions.at(-2),sessions,assets:[]}));});
+test("missing or duplicate member series block top three, retain diagnostics",()=>{
+ const a=asset("AAA.ST","LARGE"),b=asset("BBB.ST","MID"),c=asset("CCC.ST","MID");
+ const members=[a,b,c].map(({ticker,segment})=>({ticker,segment}));
+ for(const supplied of [[a,b],[a,b,c,c],[a,b,{...c,bars:c.bars.slice(1)}]]){
+  const r=rank(input(supplied,members));assert.equal(r.status,"PARTIAL");
+  assert.deepEqual(r.ranking,[]);assert.deepEqual(r.watchCandidates,[]);
+  assert.equal(r.rankingEligible,false);assert.equal(r.validMemberCount,2);
+ }
+});
+test("unverified calendar, stale membership and wrong segment never produce official ranking",()=>{
+ const a=asset("AAA.ST","LARGE"),b=asset("BBB.ST","MID"),x=input([a,b]);
+ assert.equal(rank({...x,calendarVerified:false}).status,"UNAVAILABLE");
+ assert.equal(rank({...x,membership:{...x.membership,verified:false}}).status,"UNAVAILABLE");
+ assert.equal(rank({...x,membership:{...x.membership,asOf:sessions.at(-2)}}).status,"UNAVAILABLE");
+ assert.equal(rank({...x,membership:{...x.membership,members:[x.membership.members[0]]}}).status,"UNAVAILABLE");
+ a.membershipAsOf=sessions.at(-2);assert.equal(rank(x).status,"PARTIAL");
+ assert.throws(()=>rank({...x,asOf:sessions.at(-2)}));
+});
 test("gap below stop skips entry, later gap loss is not clipped to 1R",()=>{
  const dates=days(23),history=dates.slice(0,20).map(date=>({date,open:100,high:101,low:99,close:100,volume:10000}));
  const bar=(i,o,l,c)=>({date:dates[i],open:o,high:Math.max(o,c)+1,low:l,close:c,volume:10000});
