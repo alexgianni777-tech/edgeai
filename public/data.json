@@ -1,6 +1,6 @@
 {
   "pipelineVersion": 2,
-  "generatedAt": "2026-12-04T11:41:27.864Z",
+  "generatedAt": "2026-12-04T14:46:19.339Z",
   "demo": false,
   "strategyScope": "OMXS30_ONLY",
   "scopeAsOf": "2026-12-03",
@@ -3038,7 +3038,7 @@
         "priceType": "COMPLETED_DAILY_CLOSE",
         "asOf": "2026-12-03",
         "close": 3362.48,
-        "fetchedAt": "2026-12-04T11:41:27.864Z"
+        "fetchedAt": "2026-12-04T14:46:19.339Z"
       },
       "edge": {
         "expectancyR": 0,
