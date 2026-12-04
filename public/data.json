@@ -1,10 +1,10 @@
 {
   "pipelineVersion": 2,
-  "generatedAt": "2026-12-03T22:19:29.599Z",
+  "generatedAt": "2026-12-04T11:41:27.864Z",
   "demo": false,
   "strategyScope": "OMXS30_ONLY",
   "scopeAsOf": "2026-12-03",
-  "scopeDecisionDate": "2026-12-03",
+  "scopeDecisionDate": "2026-12-04",
   "temporaryIndexExceptions": [],
   "markets": {
     "US": {
@@ -3038,7 +3038,7 @@
         "priceType": "COMPLETED_DAILY_CLOSE",
         "asOf": "2026-12-03",
         "close": 3362.48,
-        "fetchedAt": "2026-12-03T22:19:29.599Z"
+        "fetchedAt": "2026-12-04T11:41:27.864Z"
       },
       "edge": {
         "expectancyR": 0,
@@ -3051,23 +3051,23 @@
         "oosLabel": "market-level calendar-aligned walk-forward (OOS)",
         "holds": false,
         "validatedStrategies": 0,
-        "promisingStrategies": 2
+        "promisingStrategies": 3
       },
       "strategies": [
         {
           "name": "Trend pullback to 20EMA · RSI reset",
           "expectancyR": 0.01,
-          "winRate": 46,
-          "profitFactor": 1.01,
-          "n": 231,
+          "winRate": 47,
+          "profitFactor": 1.02,
+          "n": 234,
           "holds": false,
           "evidenceStatus": "PROMISING",
-          "expectancyLow95": -0.17,
-          "expectancyHigh95": 0.18,
+          "expectancyLow95": -0.16,
+          "expectancyHigh95": 0.19,
           "positiveWindowRate": 50,
           "walkForwardWindows": 2,
           "executionDrift": {
-            "n": 231,
+            "n": 234,
             "medianGapPct": 0.06,
             "medianAbsGapPct": 0.34,
             "p90AbsGapPct": 1.37
@@ -3096,10 +3096,10 @@
               "minPositiveWindowRate": 0.6666666666666666
             },
             "observed": {
-              "n": 231,
+              "n": 234,
               "windows": 2,
-              "winRate": 0.46320346320346323,
-              "realizedPayoff": 1.1731993955454976,
+              "winRate": 0.4658119658119658,
+              "realizedPayoff": 1.1733473461933184,
               "plannedRR": 2,
               "maxHoldingBars": 15,
               "positiveWindowRate": 0.5
@@ -3117,19 +3117,19 @@
             "policy": "Do not short when price/breadth proxy is FEAR or EXTREME_FEAR; do not open new longs in GREED or EXTREME_GREED; no optimization was performed.",
             "validatedAlpha": false,
             "featureSelection": "ex-post hypothesis on prior OOS strategy trades; requires future holdout",
-            "totalTrades": 231,
+            "totalTrades": 234,
             "unknownSentiment": 0,
             "bySide": {
               "long": {
-                "sourceN": 231,
-                "datedN": 231,
-                "blockedN": 199,
+                "sourceN": 234,
+                "datedN": 234,
+                "blockedN": 202,
                 "withoutFilter": {
-                  "n": 231,
-                  "winRatePct": 46.3,
-                  "avgR": 0.008,
-                  "totalR": 1.8,
-                  "profitFactor": 1.012
+                  "n": 234,
+                  "winRatePct": 46.6,
+                  "avgR": 0.015,
+                  "totalR": 3.39,
+                  "profitFactor": 1.023
                 },
                 "withFilter": {
                   "n": 32,
@@ -3139,11 +3139,11 @@
                   "profitFactor": 1.704
                 },
                 "blocked": {
-                  "n": 199,
-                  "winRatePct": 45.2,
-                  "avgR": -0.046,
-                  "totalR": -9.15,
-                  "profitFactor": 0.93
+                  "n": 202,
+                  "winRatePct": 45.5,
+                  "avgR": -0.037,
+                  "totalR": -7.55,
+                  "profitFactor": 0.942
                 },
                 "held2to4": {
                   "withoutFilter": {
@@ -3437,26 +3437,29 @@
             -0.62,
             1.21,
             2.94,
-            1.8
+            1.8,
+            0.7,
+            2.54,
+            3.39
           ]
         },
         {
           "name": "Breakout — fresh N-day high",
-          "expectancyR": 0,
+          "expectancyR": 0.01,
           "winRate": 44,
-          "profitFactor": 1,
-          "n": 150,
+          "profitFactor": 1.01,
+          "n": 151,
           "holds": false,
-          "evidenceStatus": "WATCH",
-          "expectancyLow95": -0.21,
-          "expectancyHigh95": 0.21,
+          "evidenceStatus": "PROMISING",
+          "expectancyLow95": -0.2,
+          "expectancyHigh95": 0.22,
           "positiveWindowRate": 50,
           "walkForwardWindows": 2,
           "executionDrift": {
-            "n": 150,
+            "n": 151,
             "medianGapPct": 0.05,
             "medianAbsGapPct": 0.37,
-            "p90AbsGapPct": 1.95
+            "p90AbsGapPct": 1.94
           },
           "params": {
             "rrTarget": 1.5,
@@ -3482,10 +3485,10 @@
               "minPositiveWindowRate": 0.6666666666666666
             },
             "observed": {
-              "n": 150,
+              "n": 151,
               "windows": 2,
-              "winRate": 0.44,
-              "realizedPayoff": 1.269700767536853,
+              "winRate": 0.44370860927152317,
+              "realizedPayoff": 1.2698119176250973,
               "plannedRR": 1.5,
               "maxHoldingBars": 20,
               "positiveWindowRate": 0.5
@@ -3504,19 +3507,19 @@
             "policy": "Do not short when price/breadth proxy is FEAR or EXTREME_FEAR; do not open new longs in GREED or EXTREME_GREED; no optimization was performed.",
             "validatedAlpha": false,
             "featureSelection": "ex-post hypothesis on prior OOS strategy trades; requires future holdout",
-            "totalTrades": 150,
+            "totalTrades": 151,
             "unknownSentiment": 0,
             "bySide": {
               "long": {
-                "sourceN": 150,
-                "datedN": 150,
-                "blockedN": 146,
+                "sourceN": 151,
+                "datedN": 151,
+                "blockedN": 147,
                 "withoutFilter": {
-                  "n": 150,
-                  "winRatePct": 44,
-                  "avgR": -0.001,
-                  "totalR": -0.21,
-                  "profitFactor": 0.998
+                  "n": 151,
+                  "winRatePct": 44.4,
+                  "avgR": 0.008,
+                  "totalR": 1.14,
+                  "profitFactor": 1.013
                 },
                 "withFilter": {
                   "n": 4,
@@ -3526,11 +3529,11 @@
                   "profitFactor": 0.006
                 },
                 "blocked": {
-                  "n": 146,
-                  "winRatePct": 44.5,
-                  "avgR": 0.022,
-                  "totalR": 3.28,
-                  "profitFactor": 1.038
+                  "n": 147,
+                  "winRatePct": 44.9,
+                  "avgR": 0.032,
+                  "totalR": 4.64,
+                  "profitFactor": 1.054
                 },
                 "held2to4": {
                   "withoutFilter": {
@@ -3743,7 +3746,8 @@
             1.86,
             1.98,
             0.92,
-            -0.21
+            -0.21,
+            1.14
           ]
         },
         {
@@ -3771,8 +3775,8 @@
           },
           "proposalParams": {
             "rrTarget": 1.5,
-            "bbMult": 1.8,
-            "atrMult": 1.5
+            "bbMult": 1.5,
+            "atrMult": 2
           },
           "elite": {
             "qualified": false,
@@ -3791,7 +3795,7 @@
               "n": 128,
               "windows": 2,
               "winRate": 0.4609375,
-              "realizedPayoff": 1.3493074232677844,
+              "realizedPayoff": 1.3493074231891282,
               "plannedRR": 3,
               "maxHoldingBars": 20,
               "positiveWindowRate": 0.5
@@ -4242,7 +4246,7 @@
           "name": "Burry filter — weak-stock rally short",
           "expectancyR": -0.34,
           "winRate": 32,
-          "profitFactor": 0.44,
+          "profitFactor": 0.43,
           "n": 82,
           "holds": false,
           "evidenceStatus": "WATCH",
@@ -4283,7 +4287,7 @@
               "n": 82,
               "windows": 2,
               "winRate": 0.3170731707317073,
-              "realizedPayoff": 0.9379296298218407,
+              "realizedPayoff": 0.934469239160899,
               "plannedRR": 2.5,
               "maxHoldingBars": 10,
               "positiveWindowRate": 0
@@ -4354,16 +4358,16 @@
                 "withoutFilter": {
                   "n": 82,
                   "winRatePct": 31.7,
-                  "avgR": -0.339,
-                  "totalR": -27.77,
-                  "profitFactor": 0.435
+                  "avgR": -0.341,
+                  "totalR": -27.96,
+                  "profitFactor": 0.434
                 },
                 "withFilter": {
                   "n": 78,
                   "winRatePct": 33.3,
-                  "avgR": -0.306,
-                  "totalR": -23.88,
-                  "profitFactor": 0.473
+                  "avgR": -0.308,
+                  "totalR": -24.06,
+                  "profitFactor": 0.471
                 },
                 "blocked": {
                   "n": 4,
@@ -4392,88 +4396,88 @@
             }
           },
           "equityCurve": [
-            -0.13,
-            -1.28,
-            -2.38,
-            -3.52,
-            -3.86,
-            -5.15,
-            -5.56,
-            -6.08,
-            -6.71,
-            -7.89,
-            -9.05,
-            -8.54,
-            -9.65,
-            -7.37,
-            -8.57,
-            -9.72,
-            -9.75,
-            -10.95,
-            -11.27,
-            -12.52,
-            -13.65,
-            -14.12,
-            -15.26,
-            -15.67,
-            -15.52,
-            -16.7,
-            -14.44,
-            -14.15,
-            -14.41,
-            -15.54,
-            -14.88,
-            -16.13,
-            -17.35,
-            -18.52,
-            -18.08,
-            -19.61,
-            -19.31,
-            -16.92,
-            -18.07,
-            -19.16,
-            -20.3,
-            -21.44,
-            -20.96,
-            -21.75,
-            -21.56,
-            -21.35,
-            -22.08,
-            -23.26,
-            -24.5,
-            -25.62,
-            -26.8,
-            -25.17,
-            -23.99,
-            -25.11,
-            -26.23,
-            -26.4,
-            -27.51,
-            -25.72,
-            -26.83,
+            -1.14,
+            -2.25,
+            -3.39,
+            -3.73,
+            -5.02,
+            -5.43,
+            -5.95,
+            -6.58,
+            -7.76,
+            -8.92,
+            -8.4,
+            -9.52,
+            -7.24,
+            -8.44,
+            -9.59,
+            -9.62,
+            -10.82,
+            -11.13,
+            -12.39,
+            -13.51,
+            -13.99,
+            -15.13,
+            -15.53,
+            -15.39,
+            -16.57,
+            -14.31,
+            -14.02,
+            -14.28,
+            -15.41,
+            -14.75,
+            -15.99,
+            -17.21,
+            -18.38,
+            -17.94,
+            -19.48,
+            -19.18,
+            -16.78,
+            -17.94,
+            -19.03,
+            -20.17,
+            -21.3,
+            -20.83,
+            -21.62,
+            -21.42,
+            -21.22,
+            -21.95,
+            -23.12,
+            -24.36,
+            -25.49,
+            -26.67,
+            -25.03,
+            -23.86,
+            -24.98,
+            -26.1,
+            -26.26,
             -27.38,
-            -28.48,
-            -28.88,
-            -29.98,
-            -31.07,
-            -31.18,
-            -30.99,
-            -30.89,
-            -29.8,
-            -29.56,
+            -25.59,
+            -26.69,
+            -27.25,
+            -28.35,
+            -28.74,
+            -29.85,
+            -30.94,
+            -31.05,
+            -30.86,
+            -30.76,
+            -29.67,
             -29.43,
-            -29.52,
-            -28.39,
-            -28.28,
-            -29.43,
-            -29.91,
-            -30.14,
-            -28.93,
-            -28.37,
-            -26.94,
-            -28.08,
-            -28.25,
-            -27.77
+            -29.3,
+            -29.38,
+            -28.26,
+            -28.15,
+            -29.29,
+            -29.78,
+            -30,
+            -28.8,
+            -28.24,
+            -26.81,
+            -27.94,
+            -28.12,
+            -27.64,
+            -27.96
           ]
         },
         {
@@ -4481,18 +4485,18 @@
           "expectancyR": -0.42,
           "winRate": 30,
           "profitFactor": 0.33,
-          "n": 154,
+          "n": 156,
           "holds": false,
           "evidenceStatus": "WATCH",
-          "expectancyLow95": -0.56,
+          "expectancyLow95": -0.55,
           "expectancyHigh95": -0.28,
           "positiveWindowRate": 0,
           "walkForwardWindows": 2,
           "executionDrift": {
-            "n": 154,
+            "n": 156,
             "medianGapPct": 0,
-            "medianAbsGapPct": 0.37,
-            "p90AbsGapPct": 1.39
+            "medianAbsGapPct": 0.35,
+            "p90AbsGapPct": 1.38
           },
           "params": {
             "rrTarget": 2,
@@ -4503,10 +4507,10 @@
           },
           "proposalParams": {
             "rrTarget": 2,
-            "atrMult": 2,
+            "atrMult": 1.5,
             "rsiUp": 45,
             "rallyTolerance": 0,
-            "nearSlowPct": 0
+            "nearSlowPct": 0.02
           },
           "elite": {
             "qualified": false,
@@ -4522,10 +4526,10 @@
               "minPositiveWindowRate": 0.6666666666666666
             },
             "observed": {
-              "n": 154,
+              "n": 156,
               "windows": 2,
-              "winRate": 0.2987012987012987,
-              "realizedPayoff": 0.7716665497258834,
+              "winRate": 0.30128205128205127,
+              "realizedPayoff": 0.7672758517357549,
               "plannedRR": 2,
               "maxHoldingBars": 10,
               "positiveWindowRate": 0
@@ -4543,7 +4547,7 @@
             "policy": "Do not short when price/breadth proxy is FEAR or EXTREME_FEAR; do not open new longs in GREED or EXTREME_GREED; no optimization was performed.",
             "validatedAlpha": false,
             "featureSelection": "ex-post hypothesis on prior OOS strategy trades; requires future holdout",
-            "totalTrades": 154,
+            "totalTrades": 156,
             "unknownSentiment": 0,
             "bySide": {
               "long": {
@@ -4589,22 +4593,22 @@
                 }
               },
               "short": {
-                "sourceN": 154,
-                "datedN": 154,
+                "sourceN": 156,
+                "datedN": 156,
                 "blockedN": 4,
                 "withoutFilter": {
-                  "n": 154,
-                  "winRatePct": 29.9,
-                  "avgR": -0.421,
-                  "totalR": -64.81,
-                  "profitFactor": 0.329
+                  "n": 156,
+                  "winRatePct": 30.1,
+                  "avgR": -0.419,
+                  "totalR": -65.35,
+                  "profitFactor": 0.331
                 },
                 "withFilter": {
-                  "n": 150,
-                  "winRatePct": 30,
-                  "avgR": -0.416,
-                  "totalR": -62.36,
-                  "profitFactor": 0.331
+                  "n": 152,
+                  "winRatePct": 30.3,
+                  "avgR": -0.414,
+                  "totalR": -62.9,
+                  "profitFactor": 0.333
                 },
                 "blocked": {
                   "n": 4,
@@ -4615,178 +4619,180 @@
                 },
                 "held2to4": {
                   "withoutFilter": {
-                    "n": 22,
-                    "winRatePct": 4.5,
-                    "avgR": -1.103,
-                    "totalR": -24.27,
-                    "profitFactor": 0.072
-                  },
-                  "withFilter": {
                     "n": 21,
                     "winRatePct": 4.8,
-                    "avgR": -1.105,
-                    "totalR": -23.2,
+                    "avgR": -1.101,
+                    "totalR": -23.13,
                     "profitFactor": 0.075
+                  },
+                  "withFilter": {
+                    "n": 20,
+                    "winRatePct": 5,
+                    "avgR": -1.103,
+                    "totalR": -22.06,
+                    "profitFactor": 0.079
                   }
                 }
               }
             }
           },
           "equityCurve": [
-            -1.14,
-            -2.27,
-            -1.33,
-            -2.5,
-            -3.76,
-            -4.1,
-            -4.51,
-            -5.03,
-            -5.12,
-            -5.33,
-            -4.54,
-            -5.7,
-            -6.82,
-            -7.99,
-            -8.75,
-            -11.15,
+            -1.12,
+            -0.19,
+            -1.36,
+            -2.62,
+            -2.96,
+            -3.37,
+            -3.89,
+            -3.97,
+            -4.19,
+            -3.4,
+            -4.56,
+            -5.67,
+            -6.84,
+            -7.61,
+            -10,
+            -11.2,
             -12.34,
             -13.49,
-            -14.63,
-            -15.83,
-            -16.98,
+            -14.69,
+            -15.84,
+            -15.13,
             -16.27,
-            -17.41,
-            -18.6,
-            -19.77,
-            -20.92,
-            -20.01,
-            -20.28,
-            -19.68,
-            -20.87,
-            -22,
-            -23.15,
-            -24.27,
-            -24.53,
-            -24.83,
-            -26.07,
-            -25.37,
-            -26.17,
-            -26.64,
-            -26.45,
-            -27.6,
-            -27.43,
-            -25.68,
-            -24.72,
-            -23.92,
-            -25.11,
-            -25.28,
-            -26.4,
-            -27.6,
-            -28.83,
-            -28.25,
-            -28.08,
-            -27.73,
-            -28.9,
-            -30.14,
-            -31.35,
-            -32.61,
-            -33.72,
-            -34.89,
-            -36.43,
-            -36.46,
-            -36.77,
-            -36.89,
-            -37.47,
-            -38.12,
-            -37.45,
-            -38.55,
-            -36.66,
-            -36.62,
-            -37.79,
-            -38.91,
+            -17.46,
+            -18.63,
+            -19.78,
+            -18.87,
+            -19.14,
+            -18.54,
+            -19.73,
+            -20.85,
+            -22.01,
+            -23.13,
+            -23.39,
+            -23.69,
+            -24.93,
+            -24.22,
+            -25.03,
+            -25.5,
+            -25.31,
+            -26.46,
+            -26.29,
+            -24.54,
+            -23.58,
+            -22.78,
+            -23.97,
+            -24.13,
+            -25.26,
+            -26.46,
+            -27.69,
+            -27.11,
+            -26.93,
+            -26.58,
+            -27.76,
+            -29,
+            -30.21,
+            -31.47,
+            -32.58,
+            -33.75,
+            -35.29,
+            -35.32,
+            -35.62,
+            -35.75,
+            -36.33,
+            -36.98,
+            -36.31,
+            -37.4,
+            -35.52,
+            -35.48,
+            -36.65,
+            -37.77,
+            -39.43,
             -40.57,
-            -41.71,
-            -41.38,
-            -41.64,
-            -41.59,
-            -42.24,
-            -41.58,
+            -40.24,
+            -40.49,
+            -40.45,
+            -41.1,
+            -40.44,
+            -40.93,
             -42.07,
-            -43.21,
-            -44.33,
-            -43.45,
-            -44.07,
-            -45.25,
-            -44.85,
-            -46.09,
-            -47.2,
-            -48.38,
-            -49.61,
-            -49.33,
-            -48.36,
-            -49.49,
-            -50.62,
-            -51.45,
-            -51.03,
-            -50.96,
-            -52.07,
-            -51.07,
-            -51.03,
-            -51.35,
-            -49.49,
-            -51.09,
-            -52.16,
-            -53.23,
-            -53.28,
-            -54.43,
-            -55.78,
-            -56.9,
-            -58,
-            -58.53,
-            -59.78,
-            -60.86,
-            -61.96,
-            -63.05,
-            -62.46,
-            -62.57,
-            -62.84,
-            -62.92,
-            -64.09,
-            -62.85,
-            -62.75,
-            -62.63,
-            -62.39,
-            -60.94,
-            -60.05,
-            -59.82,
-            -60.92,
-            -62.05,
-            -62.08,
-            -63.23,
-            -63.75,
-            -63.94,
-            -63.83,
-            -61.9,
-            -63.05,
-            -63.23,
-            -63.83,
-            -65,
-            -66.17,
-            -65.21,
-            -65.34,
-            -65.84,
-            -66.92,
-            -65.71,
-            -66.32,
-            -65.61,
-            -64.7,
-            -63.9,
+            -43.19,
+            -42.31,
+            -42.93,
+            -44.1,
+            -43.71,
+            -44.95,
+            -46.06,
+            -47.23,
+            -48.47,
+            -48.19,
+            -47.22,
+            -48.34,
+            -49.48,
+            -50.31,
+            -49.89,
+            -49.82,
+            -50.93,
+            -49.93,
+            -49.89,
+            -50.21,
+            -48.35,
+            -49.95,
+            -51.01,
+            -52.09,
+            -52.14,
+            -53.29,
+            -54.64,
+            -55.76,
+            -56.86,
+            -57.38,
+            -58.64,
+            -59.72,
+            -60.82,
+            -61.91,
+            -61.32,
+            -61.43,
+            -61.7,
+            -61.77,
+            -62.95,
+            -61.71,
+            -61.61,
+            -61.49,
+            -61.25,
+            -59.8,
+            -58.91,
+            -58.68,
+            -59.77,
+            -60.91,
+            -60.93,
+            -62.09,
+            -62.61,
+            -62.8,
+            -62.69,
+            -60.76,
+            -61.91,
+            -62.09,
+            -62.69,
+            -63.86,
+            -65.03,
             -64.07,
+            -64.2,
+            -64.69,
+            -65.78,
+            -64.57,
+            -65.18,
+            -64.47,
+            -63.56,
+            -62.75,
+            -62.93,
+            -62.45,
             -63.59,
-            -64.74,
-            -64.92,
-            -64.31,
-            -64.81
+            -63.78,
+            -63.17,
+            -63.67,
+            -64.79,
+            -64.21,
+            -65.35
           ]
         }
       ],
@@ -4867,14 +4873,14 @@
             }
           },
           {
-            "ticker": "SHB-A.ST",
-            "setup": "Bollinger reversion in uptrend",
+            "ticker": "AZN.ST",
+            "setup": "Breakout — fresh N-day high",
             "direction": "long",
-            "entry": 159.4,
-            "stop": 154.88,
-            "target": 172.95,
+            "entry": 1936.5,
+            "stop": 1877.79,
+            "target": 2112.63,
             "rr": 3,
-            "barsAgo": 0,
+            "barsAgo": 1,
             "evidenceStatus": "WATCH",
             "psychologyStatus": "WATCH",
             "warnings": [
@@ -4971,6 +4977,8 @@
         "asOf": "2026-12-03",
         "conflicts": [
           "ABB.ST",
+          "ALFA.ST",
+          "ATCO-A.ST",
           "INDU-C.ST",
           "TEL2-B.ST"
         ]
@@ -4980,19 +4988,19 @@
         "policy": "Do not short when price/breadth proxy is FEAR or EXTREME_FEAR; do not open new longs in GREED or EXTREME_GREED; no optimization was performed.",
         "validatedAlpha": false,
         "featureSelection": "ex-post hypothesis on prior OOS strategy trades; requires future holdout",
-        "totalTrades": 797,
+        "totalTrades": 803,
         "unknownSentiment": 0,
         "bySide": {
           "long": {
-            "sourceN": 561,
-            "datedN": 561,
-            "blockedN": 484,
+            "sourceN": 565,
+            "datedN": 565,
+            "blockedN": 488,
             "withoutFilter": {
-              "n": 561,
-              "winRatePct": 43.7,
-              "avgR": 0.016,
-              "totalR": 9.05,
-              "profitFactor": 1.027
+              "n": 565,
+              "winRatePct": 43.9,
+              "avgR": 0.021,
+              "totalR": 12,
+              "profitFactor": 1.036
             },
             "withFilter": {
               "n": 77,
@@ -5002,11 +5010,11 @@
               "profitFactor": 1.227
             },
             "blocked": {
-              "n": 484,
-              "winRatePct": 43.4,
-              "avgR": -0.001,
-              "totalR": -0.36,
-              "profitFactor": 0.999
+              "n": 488,
+              "winRatePct": 43.6,
+              "avgR": 0.005,
+              "totalR": 2.59,
+              "profitFactor": 1.009
             },
             "held2to4": {
               "withoutFilter": {
@@ -5026,22 +5034,22 @@
             }
           },
           "short": {
-            "sourceN": 236,
-            "datedN": 236,
+            "sourceN": 238,
+            "datedN": 238,
             "blockedN": 8,
             "withoutFilter": {
-              "n": 236,
-              "winRatePct": 30.5,
+              "n": 238,
+              "winRatePct": 30.7,
               "avgR": -0.392,
-              "totalR": -92.59,
+              "totalR": -93.31,
               "profitFactor": 0.365
             },
             "withFilter": {
-              "n": 228,
-              "winRatePct": 31.1,
+              "n": 230,
+              "winRatePct": 31.3,
               "avgR": -0.378,
-              "totalR": -86.24,
-              "profitFactor": 0.377
+              "totalR": -86.95,
+              "profitFactor": 0.378
             },
             "blocked": {
               "n": 8,
@@ -5052,18 +5060,18 @@
             },
             "held2to4": {
               "withoutFilter": {
-                "n": 31,
-                "winRatePct": 3.2,
-                "avgR": -1.13,
-                "totalR": -35.04,
-                "profitFactor": 0.051
-              },
-              "withFilter": {
                 "n": 30,
                 "winRatePct": 3.3,
-                "avgR": -1.132,
-                "totalR": -33.97,
+                "avgR": -1.13,
+                "totalR": -33.89,
                 "profitFactor": 0.053
+              },
+              "withFilter": {
+                "n": 29,
+                "winRatePct": 3.4,
+                "avgR": -1.132,
+                "totalR": -32.83,
+                "profitFactor": 0.054
               }
             }
           }
@@ -5179,8 +5187,8 @@
           "size": 27,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": false,
           "chart": [
@@ -5358,8 +5366,8 @@
           "size": 86,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -5537,8 +5545,8 @@
           "size": 55,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -5716,8 +5724,8 @@
           "size": 89,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -5895,8 +5903,8 @@
           "size": 126,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -6074,8 +6082,8 @@
           "size": 298,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -6253,8 +6261,8 @@
           "size": 153,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -6432,8 +6440,8 @@
           "size": 197,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -6611,8 +6619,8 @@
           "size": 270,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -6790,8 +6798,8 @@
           "size": 613,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -6969,8 +6977,8 @@
           "size": 33,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -7148,8 +7156,8 @@
           "size": 274,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -7327,8 +7335,8 @@
           "size": 92,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -7506,8 +7514,8 @@
           "size": 77,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -7685,8 +7693,8 @@
           "size": 68,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -7864,8 +7872,8 @@
           "size": 98,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -8043,8 +8051,8 @@
           "size": 89,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": true,
           "chart": [
@@ -8222,8 +8230,8 @@
           "size": 251,
           "edge": {
             "expectancyR": 0.01,
-            "winRate": 46,
-            "sample": 231
+            "winRate": 47,
+            "sample": 234
           },
           "above200": false,
           "chart": [
@@ -8374,7 +8382,7 @@
           "setup": "Breakout — fresh N-day high",
           "grade": "WATCH",
           "evidenceStatus": "WATCH",
-          "baseEvidenceStatus": "WATCH",
+          "baseEvidenceStatus": "PROMISING",
           "eliteStatus": "RESEARCH_ONLY",
           "eliteQualified": false,
           "eliteReasonCodes": [
@@ -8401,9 +8409,9 @@
           "ledgerMode": "published-levels",
           "size": 100,
           "edge": {
-            "expectancyR": 0,
+            "expectancyR": 0.01,
             "winRate": 44,
-            "sample": 150
+            "sample": 151
           },
           "above200": true,
           "chart": [
@@ -8554,7 +8562,7 @@
           "setup": "Breakout — fresh N-day high",
           "grade": "WATCH",
           "evidenceStatus": "WATCH",
-          "baseEvidenceStatus": "WATCH",
+          "baseEvidenceStatus": "PROMISING",
           "eliteStatus": "RESEARCH_ONLY",
           "eliteQualified": false,
           "eliteReasonCodes": [
@@ -8581,9 +8589,9 @@
           "ledgerMode": "published-levels",
           "size": 17,
           "edge": {
-            "expectancyR": 0,
+            "expectancyR": 0.01,
             "winRate": 44,
-            "sample": 150
+            "sample": 151
           },
           "above200": true,
           "chart": [
@@ -8734,7 +8742,7 @@
           "setup": "Breakout — fresh N-day high",
           "grade": "WATCH",
           "evidenceStatus": "WATCH",
-          "baseEvidenceStatus": "WATCH",
+          "baseEvidenceStatus": "PROMISING",
           "eliteStatus": "RESEARCH_ONLY",
           "eliteQualified": false,
           "eliteReasonCodes": [
@@ -8761,9 +8769,9 @@
           "ledgerMode": "published-levels",
           "size": 47,
           "edge": {
-            "expectancyR": 0,
+            "expectancyR": 0.01,
             "winRate": 44,
-            "sample": 150
+            "sample": 151
           },
           "above200": true,
           "chart": [
@@ -8896,7 +8904,7 @@
             {
               "o": 867,
               "h": 867,
-              "l": 851.8,
+              "l": 851.6,
               "c": 856
             }
           ],
@@ -8914,7 +8922,7 @@
           "setup": "Breakout — fresh N-day high",
           "grade": "WATCH",
           "evidenceStatus": "WATCH",
-          "baseEvidenceStatus": "WATCH",
+          "baseEvidenceStatus": "PROMISING",
           "eliteStatus": "RESEARCH_ONLY",
           "eliteQualified": false,
           "eliteReasonCodes": [
@@ -8941,9 +8949,9 @@
           "ledgerMode": "published-levels",
           "size": 54,
           "edge": {
-            "expectancyR": 0,
+            "expectancyR": 0.01,
             "winRate": 44,
-            "sample": 150
+            "sample": 151
           },
           "above200": true,
           "chart": [
@@ -9094,7 +9102,7 @@
           "setup": "Breakout — fresh N-day high",
           "grade": "WATCH",
           "evidenceStatus": "WATCH",
-          "baseEvidenceStatus": "WATCH",
+          "baseEvidenceStatus": "PROMISING",
           "eliteStatus": "RESEARCH_ONLY",
           "eliteQualified": false,
           "eliteReasonCodes": [
@@ -9121,9 +9129,9 @@
           "ledgerMode": "published-levels",
           "size": 126,
           "edge": {
-            "expectancyR": 0,
+            "expectancyR": 0.01,
             "winRate": 44,
-            "sample": 150
+            "sample": 151
           },
           "above200": true,
           "chart": [
@@ -9274,7 +9282,7 @@
           "setup": "Breakout — fresh N-day high",
           "grade": "WATCH",
           "evidenceStatus": "WATCH",
-          "baseEvidenceStatus": "WATCH",
+          "baseEvidenceStatus": "PROMISING",
           "eliteStatus": "RESEARCH_ONLY",
           "eliteQualified": false,
           "eliteReasonCodes": [
@@ -9301,9 +9309,9 @@
           "ledgerMode": "published-levels",
           "size": 819,
           "edge": {
-            "expectancyR": 0,
+            "expectancyR": 0.01,
             "winRate": 44,
-            "sample": 150
+            "sample": 151
           },
           "above200": true,
           "chart": [
@@ -9454,7 +9462,7 @@
           "setup": "Breakout — fresh N-day high",
           "grade": "WATCH",
           "evidenceStatus": "WATCH",
-          "baseEvidenceStatus": "WATCH",
+          "baseEvidenceStatus": "PROMISING",
           "eliteStatus": "RESEARCH_ONLY",
           "eliteQualified": false,
           "eliteReasonCodes": [
@@ -9481,9 +9489,9 @@
           "ledgerMode": "published-levels",
           "size": 86,
           "edge": {
-            "expectancyR": 0,
+            "expectancyR": 0.01,
             "winRate": 44,
-            "sample": 150
+            "sample": 151
           },
           "above200": true,
           "chart": [
@@ -9646,15 +9654,15 @@
           ],
           "validatedEdge": false,
           "regimeAligned": true,
-          "proposalSource": "market-wf",
+          "proposalSource": "legacy-vote",
           "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
           "barsAgo": 0,
           "typicalDays": 21,
           "rs": 66,
           "entry": 159.4,
           "stop": 154.88,
-          "target": 172.95,
-          "rr": 3,
+          "target": 166.17,
+          "rr": 1.5,
           "maxBars": 20,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
@@ -11807,22 +11815,22 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 1,
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 0,
           "typicalDays": 11,
           "rs": 17,
-          "entry": 858,
-          "stop": 906.62,
-          "target": 760.76,
+          "entry": 872,
+          "stop": 907.77,
+          "target": 800.46,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 20,
+          "size": 27,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": false,
           "chart": [
@@ -11986,22 +11994,22 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Wed Nov 25 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 6,
+          "signalT": "Fri Nov 27 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 4,
           "typicalDays": 11,
           "rs": 55,
-          "entry": 317.2,
-          "stop": 332.66,
-          "target": 286.27,
+          "entry": 331.6,
+          "stop": 343.19,
+          "target": 308.41,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 64,
+          "size": 86,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": true,
           "chart": [
@@ -12165,22 +12173,22 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Mon Nov 30 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 3,
+          "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 1,
           "typicalDays": 11,
           "rs": 48,
-          "entry": 544.4,
-          "stop": 568.24,
-          "target": 496.72,
+          "entry": 556.2,
+          "stop": 573.48,
+          "target": 521.63,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 41,
+          "size": 57,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": true,
           "chart": [
@@ -12344,22 +12352,22 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Mon Nov 30 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 3,
+          "signalT": "Wed Dec 02 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 1,
           "typicalDays": 11,
           "rs": 28,
-          "entry": 190.15,
-          "stop": 201.41,
-          "target": 167.64,
+          "entry": 194.1,
+          "stop": 202.01,
+          "target": 178.27,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 88,
+          "size": 126,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": true,
           "chart": [
@@ -12523,22 +12531,22 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Tue Dec 01 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 2,
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 0,
           "typicalDays": 11,
           "rs": 7,
-          "entry": 494.4,
-          "stop": 530.06,
-          "target": 423.09,
+          "entry": 503,
+          "stop": 528.74,
+          "target": 451.52,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 28,
+          "size": 38,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": false,
           "chart": [
@@ -12707,17 +12715,17 @@
           "typicalDays": 11,
           "rs": 10,
           "entry": 243.6,
-          "stop": 257.63,
-          "target": 215.55,
+          "stop": 254.12,
+          "target": 222.56,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 71,
+          "size": 95,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": false,
           "chart": [
@@ -12881,22 +12889,22 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Thu Nov 26 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 5,
+          "signalT": "Mon Nov 30 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 3,
           "typicalDays": 11,
           "rs": 38,
-          "entry": 301,
-          "stop": 318.13,
-          "target": 266.74,
+          "entry": 307,
+          "stop": 319.63,
+          "target": 281.74,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 58,
+          "size": 79,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": true,
           "chart": [
@@ -13060,22 +13068,22 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Tue Dec 01 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 2,
+          "signalT": "Thu Dec 03 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 0,
           "typicalDays": 11,
           "rs": 41,
-          "entry": 520.6,
-          "stop": 540.21,
-          "target": 481.37,
+          "entry": 530.8,
+          "stop": 544.96,
+          "target": 502.48,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 50,
+          "size": 70,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": true,
           "chart": [
@@ -13244,17 +13252,17 @@
           "typicalDays": 11,
           "rs": 3,
           "entry": 181.75,
-          "stop": 188.31,
-          "target": 168.64,
+          "stop": 186.67,
+          "target": 171.92,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 152,
+          "size": 203,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": true,
           "chart": [
@@ -13423,17 +13431,17 @@
           "typicalDays": 11,
           "rs": 0,
           "entry": 345.7,
-          "stop": 365.7,
-          "target": 305.7,
+          "stop": 360.7,
+          "target": 315.7,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 50,
+          "size": 66,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": false,
           "chart": [
@@ -13602,17 +13610,17 @@
           "typicalDays": 11,
           "rs": 14,
           "entry": 212.7,
-          "stop": 220.32,
-          "target": 197.46,
+          "stop": 218.41,
+          "target": 201.27,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 131,
+          "size": 175,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": true,
           "chart": [
@@ -13781,17 +13789,17 @@
           "typicalDays": 11,
           "rs": 31,
           "entry": 265.6,
-          "stop": 279.75,
-          "target": 237.3,
+          "stop": 276.21,
+          "target": 244.38,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 70,
+          "size": 94,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": true,
           "chart": [
@@ -13960,17 +13968,17 @@
           "typicalDays": 11,
           "rs": 21,
           "entry": 159.75,
-          "stop": 165.17,
-          "target": 148.9,
+          "stop": 163.82,
+          "target": 151.62,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 184,
+          "size": 245,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": false,
           "chart": [
@@ -14134,22 +14142,22 @@
           "validatedEdge": false,
           "regimeAligned": true,
           "proposalSource": "legacy-vote",
-          "signalT": "Wed Nov 25 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
-          "barsAgo": 6,
+          "signalT": "Thu Nov 26 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+          "barsAgo": 5,
           "typicalDays": 11,
           "rs": 34,
-          "entry": 315.6,
-          "stop": 329.43,
-          "target": 287.94,
+          "entry": 325.7,
+          "stop": 336.48,
+          "target": 304.15,
           "rr": 2,
           "maxBars": 10,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 72,
+          "size": 92,
           "edge": {
             "expectancyR": -0.42,
             "winRate": 30,
-            "sample": 154
+            "sample": 156
           },
           "above200": true,
           "chart": [
@@ -14354,7 +14362,7 @@
   "publication": {
     "US": {
       "dataAsOf": "2026-11-20",
-      "expected": "2026-12-02",
+      "expected": "2026-12-03",
       "current": false,
       "status": "STALE"
     },
