@@ -1,6 +1,6 @@
 {
   "pipelineVersion": 2,
-  "generatedAt": "2026-12-04T18:18:37.893Z",
+  "generatedAt": "2026-12-04T21:10:57.696Z",
   "demo": false,
   "strategyScope": "OMXS30_ONLY",
   "scopeAsOf": "2026-12-04",
@@ -3038,7 +3038,7 @@
         "priceType": "COMPLETED_DAILY_CLOSE",
         "asOf": "2026-12-04",
         "close": 3359.21,
-        "fetchedAt": "2026-12-04T18:18:37.892Z"
+        "fetchedAt": "2026-12-04T21:10:57.696Z"
       },
       "edge": {
         "expectancyR": 0,
@@ -6967,13 +6967,13 @@
           "typicalDays": 11,
           "rs": 38,
           "entry": 532.8,
-          "stop": 518.51,
-          "target": 568.51,
+          "stop": 518.54,
+          "target": 568.46,
           "rr": 2.5,
           "maxBars": 15,
           "costRate": 0.003,
           "ledgerMode": "published-levels",
-          "size": 69,
+          "size": 70,
           "edge": {
             "expectancyR": 0.01,
             "winRate": 47,
@@ -7109,7 +7109,7 @@
             },
             {
               "o": 525.8,
-              "h": 534.6,
+              "h": 534.4,
               "l": 524,
               "c": 532.8
             }
@@ -10881,7 +10881,7 @@
             },
             {
               "o": 482.2,
-              "h": 502,
+              "h": 501.8,
               "l": 482,
               "c": 499.7
             }
@@ -13036,7 +13036,7 @@
             },
             {
               "o": 482.2,
-              "h": 502,
+              "h": 501.8,
               "l": 482,
               "c": 499.7
             }
@@ -13573,7 +13573,7 @@
             },
             {
               "o": 525.8,
-              "h": 534.6,
+              "h": 534.4,
               "l": 524,
               "c": 532.8
             }
