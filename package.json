@@ -11,7 +11,7 @@
     "validate": "node build-data.js",
     "notify": "node notify.js",
     "daily": "node build-data.js && node notify.js",
-    "test": "node tests.js",
+    "test": "node tests.js && node cross-asset-research-tests.js",
     "verify:data": "node validate-output.js",
     "research:cross-asset": "node cross-asset-research.js",
     "test:cross-asset": "node cross-asset-research-tests.js"
