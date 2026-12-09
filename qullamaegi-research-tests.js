@@ -5,10 +5,10 @@ function days(n){const a=[];let d=new Date("2026-01-02T12:00Z");while(a.length<n
 const sessions=days(150),asOf=sessions.at(-1);
 function asset(ticker,segment,drift=0.3){return {ticker,segment,membershipAsOf:asOf,membershipSource:"SYNTHETIC_TEST_ONLY",currency:"SEK",priceBasis:"SPLIT_ADJUSTED_OHLCV",bars:sessions.map((date,i)=>{const c=100+i*drift;return {date,open:c,high:c+1,low:c-1,close:c,volume:100000}})}}
 function input(assets,members=assets.map(({ticker,segment})=>({ticker,segment}))){
- return {asOf,sessions,calendarVerified:true,membership:{asOf,source:"SYNTHETIC_TEST_ONLY",verified:true,members},assets};
+ return {asOf,sessions,calendarVerified:true,membership:{asOf,source:"SYNTHETIC_TEST_ONLY",verified:true,scope:"NASDAQ_STOCKHOLM_LARGE_CAP",expectedCount:members.length,members},assets};
 }
 test("complete verified universe ranked; liquidity exclusion is not missing coverage",()=>{
- const a=asset("AAA.ST","LARGE"),b=asset("BBB.ST","MID",0.6),d=asset("DDD.ST","LARGE");
+ const a=asset("AAA.ST","LARGE"),b=asset("BBB.ST","LARGE",0.6),d=asset("DDD.ST","LARGE");
  d.bars.forEach(x=>x.volume=1);
  const r=rank(input([a,b,d]));
  assert.deepEqual(r.ranking.map(x=>x.ticker),["BBB.ST","AAA.ST"]);
@@ -16,7 +16,7 @@ test("complete verified universe ranked; liquidity exclusion is not missing cove
  assert.equal(r.rankingEligible,true);assert.equal(r.excluded[0].reason,"ILLIQUID");
 });
 test("missing or duplicate member series block top three, retain diagnostics",()=>{
- const a=asset("AAA.ST","LARGE"),b=asset("BBB.ST","MID"),c=asset("CCC.ST","MID");
+ const a=asset("AAA.ST","LARGE"),b=asset("BBB.ST","LARGE"),c=asset("CCC.ST","LARGE");
  const members=[a,b,c].map(({ticker,segment})=>({ticker,segment}));
  for(const supplied of [[a,b],[a,b,c,c],[a,b,{...c,bars:c.bars.slice(1)}]]){
   const r=rank(input(supplied,members));assert.equal(r.status,"PARTIAL");
@@ -25,11 +25,14 @@ test("missing or duplicate member series block top three, retain diagnostics",()
  }
 });
 test("unverified calendar, stale membership and wrong segment never produce official ranking",()=>{
- const a=asset("AAA.ST","LARGE"),b=asset("BBB.ST","MID"),x=input([a,b]);
+ const a=asset("AAA.ST","LARGE"),b=asset("BBB.ST","LARGE"),x=input([a,b]);
  assert.equal(rank({...x,calendarVerified:false}).status,"UNAVAILABLE");
  assert.equal(rank({...x,membership:{...x.membership,verified:false}}).status,"UNAVAILABLE");
  assert.equal(rank({...x,membership:{...x.membership,asOf:sessions.at(-2)}}).status,"UNAVAILABLE");
  assert.equal(rank({...x,membership:{...x.membership,members:[x.membership.members[0]]}}).status,"UNAVAILABLE");
+ assert.equal(rank({...x,membership:{...x.membership,scope:"LARGE_MID"}}).status,"UNAVAILABLE");
+ assert.equal(rank({...x,membership:{...x.membership,members:[x.membership.members[0],{...x.membership.members[1],segment:"MID"}]}}).status,"UNAVAILABLE");
+ const extra=asset("MID.ST","MID");const withExtra=rank({...x,assets:[...x.assets,extra]});assert.equal(withExtra.rankingEligible,true);assert.ok(!withExtra.ranking.some(r=>r.ticker==="MID.ST"));assert.ok(withExtra.excluded.some(r=>r.ticker==="MID.ST"&&r.reason==="OUTSIDE_VERIFIED_UNIVERSE"));
  a.membershipAsOf=sessions.at(-2);assert.equal(rank(x).status,"PARTIAL");
  assert.throws(()=>rank({...x,asOf:sessions.at(-2)}));
 });
