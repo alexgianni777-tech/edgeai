@@ -1,0 +1,18 @@
+const assert=require("node:assert/strict");
+const {ASSETS,analyze,scan}=require("./cross-asset-research");
+const now=new Date("2026-12-09T12:00:00Z");
+const bars=Array.from({length:140},(_,i)=>({t:new Date(Date.UTC(2026,11,8)-(139-i)*86400000),open:100+i,high:101+i,low:99+i,close:100+i}));
+const a=analyze(ASSETS[0],bars,now);
+assert.equal(ASSETS.length,7);
+assert.equal(a.status,"WATCH");
+assert.equal(a.dataDate,"2026-12-08");
+assert.equal(a.rsi14,100);
+assert.equal(a.atr14,2);
+assert.equal(a.structure,"WITHIN_PRIOR_20_RANGE");
+assert.equal(a.sessionVerified,false);
+assert.ok(a.momentumPct.sessions126>0);
+assert.deepEqual(analyze(ASSETS[0],[...bars,{t:now,open:1000,high:1001,low:999,close:1000}],now),a);
+assert.equal(analyze(ASSETS[0],bars.slice(0,100),now).status,"INSUFFICIENT_DATA");
+assert.equal(analyze(ASSETS[0],bars,new Date("2026-12-20")).status,"STALE");
+assert.equal(analyze(ASSETS[0],bars.map(b=>({...b,open:100,high:101,low:99,close:100})),now).rsi14,50);
+scan(async()=>{throw Error("offline")},now).then(r=>{assert.equal(r.assets.length,7);assert.ok(r.assets.every(x=>x.status==="UNAVAILABLE"));console.log("cross-asset tests passed");}).catch(e=>{console.error(e);process.exitCode=1;});
