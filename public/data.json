@@ -1,6 +1,6 @@
 {
   "pipelineVersion": 2,
-  "generatedAt": "2026-12-08T23:46:01.216Z",
+  "generatedAt": "2026-12-09T07:56:55.405Z",
   "demo": false,
   "strategyScope": "OMXS30_ONLY",
   "scopeAsOf": "2026-12-08",
@@ -12909,7 +12909,7 @@
   "sourceIssues": [
     {
       "market": "SE",
-      "reason": "[DATA_NOT_READY] SE senaste verifierade session 2026-12-07; förväntar senaste avslutade handelsdag kring 2026-12-08. Publicering stoppad tills färsk data finns."
+      "reason": "[DATA_NOT_READY] SE kräver samma avslutade session som index (2026-12-08), men 30 symboler avviker: ABB.ST=2026-12-07, ADDT-B.ST=2026-12-07, ALFA.ST=2026-12-07, ASSA-B.ST=2026-12-07, AZN.ST=2026-12-07, ATCO-A.ST=2026-12-07, BOL.ST=2026-12-07, EPI-A.ST=2026-12-07, EQT.ST=2026-12-07, ERIC-B.ST=2026-12-07, ESSITY-B.ST=2026-12-07, EVO.ST=2026-12-07"
     }
   ]
 }
