@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test research/edge-lab.test.js
+      - run: node --test research/edge-lab.test.js research/dart-benchmark.test.js
       - name: Missing data must fail closed
         run: |
           set +e
