@@ -11,9 +11,9 @@ function rank({asOf,sessions,calendarVerified=false,membership,assets,minTurnove
  const validTicker=t=>typeof t==="string"&&/^[A-Z0-9-]+\.ST$/.test(t);
  const sourceOK=s=>typeof s==="string"&&s.trim().length>0;
  const unavailable=reason=>({asOf,status:"UNAVAILABLE",reason,rankingEligible:false,ranking:[],watchCandidates:[],diagnosticRows:[],excluded:[],expectedMemberCount:null,validMemberCount:0,tradeAuthorization:false});
- if(calendarVerified!==true||membership?.verified!==true||membership.asOf!==asOf||!sourceOK(membership.source)||!Array.isArray(membership.members)||!membership.members.length||membership.members.some(x=>!validTicker(x?.ticker)||!["LARGE","MID"].includes(x.segment)))return unavailable("UNVERIFIED_UNIVERSE_OR_CALENDAR");
+ if(calendarVerified!==true||membership?.verified!==true||membership.scope!=="NASDAQ_STOCKHOLM_LARGE_CAP"||membership.asOf!==asOf||!sourceOK(membership.source)||!Array.isArray(membership.members)||!membership.members.length||membership.expectedCount!==membership.members.length||membership.members.some(x=>!validTicker(x?.ticker)||x.segment!=="LARGE"))return unavailable("UNVERIFIED_UNIVERSE_OR_CALENDAR");
  const expected=new Map(membership.members.map(x=>[x.ticker,x.segment]));
- if(expected.size!==membership.members.length||new Set(expected.values()).size!==2)return unavailable("INVALID_OR_INCOMPLETE_SEGMENTS");
+ if(expected.size!==membership.members.length)return unavailable("DUPLICATE_MEMBERS");
  const rows=[],excluded=[],seen=new Set(),covered=new Set();
  const counts=new Map();for(const a of assets)counts.set(a?.ticker,(counts.get(a?.ticker)||0)+1);
  for(const a of assets){
@@ -22,7 +22,7 @@ function rank({asOf,sessions,calendarVerified=false,membership,assets,minTurnove
   if(!validTicker(ticker)||seen.has(ticker)||counts.get(ticker)!==1){reject("INVALID_OR_DUPLICATE_TICKER");continue;}
   if(!expected.has(ticker)||expected.get(ticker)!==a.segment){reject("OUTSIDE_VERIFIED_UNIVERSE");continue;}
   seen.add(ticker);
-  if(!["LARGE","MID"].includes(a.segment)||a.membershipAsOf!==asOf||a.membershipSource!==membership.source||a.currency!=="SEK"||a.priceBasis!=="SPLIT_ADJUSTED_OHLCV"){reject("UNVERIFIED_MEMBERSHIP_OR_PRICE_BASIS");continue;}
+  if(a.segment!=="LARGE"||a.membershipAsOf!==asOf||a.membershipSource!==membership.source||a.currency!=="SEK"||a.priceBasis!=="SPLIT_ADJUSTED_OHLCV"){reject("UNVERIFIED_MEMBERSHIP_OR_PRICE_BASIS");continue;}
   const b=a.bars;
   if(!Array.isArray(b)||b.length!==sessions.length||!b.every((v,i)=>validBar(v)&&v.date===sessions[i])){reject("MISSING_OR_INVALID_SESSIONS");continue;}
   covered.add(ticker);
