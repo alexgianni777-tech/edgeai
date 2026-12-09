@@ -1,6 +1,8 @@
 # AG Invest – styrning och historisk rapportjournal
 
-**Aktuellt styrdokument:** [Core v2.7 – OMXS30, 8× / −20 % / +40 %](./CORE-DOCUMENT-v2.7-2026-11-25-8X-20SL-40TP.md). Ägarbeslut 25 november 2026. Det ursprungliga materialet nedan beskriver endast historiska rapportjournaler; inga nya rapporttrades tillåts innan kapitalgränsen och separat styrelsebeslut. Core v2.7 och senare uttryckliga ägarbeslut har företräde.
+**Nytt marknadsmandat (9 december 2026):** [Core v2.8 – OMXS30, Nasdaq 100 och råvaror](./CORE-DOCUMENT-v2.8-2026-12-09-MULTI-ASSET.md) ersätter OMXS30-only. Separat forskningsmodul: `npm run research:cross-asset`. Befintlig riskpolicy kvarstår; ingen automatisk order.
+
+**Tidigare riskstyrdokument:** [Core v2.7 – OMXS30, 8× / −20 % / +40 %](./CORE-DOCUMENT-v2.7-2026-11-25-8X-20SL-40TP.md). Ägarbeslut 25 november 2026. Det ursprungliga materialet nedan beskriver endast historiska rapportjournaler; inga nya rapporttrades tillåts innan kapitalgränsen och separat styrelsebeslut. Core v2.7 och senare uttryckliga ägarbeslut har företräde.
 
 **Tillfälligt mandat:** 8× som eftersträvad ingångshävstång för godkända mini futures; planerad instrumentstop −20 %, mål +40 %, 4 % maximal planerad kontorisk inklusive uppskattad spread/slippage/avgifter. Gäller till juni 2027 eller till kontot första gången når 1 Mkr, det som inträffar först. Ingen autoorder. Handelsstopp 23–27 november 2026 kvarstår.
 
