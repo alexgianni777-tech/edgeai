@@ -19,6 +19,8 @@ jobs:
       - name: Install pinned dependencies without market-network calls
         run: npm install --no-package-lock --ignore-scripts
       - name: Pure regression and browser-script syntax tests
-        run: npm test
+        run: |
+          npm test
+          node cross-asset-backtest-tests.js
       - name: Check last published snapshot schema (not freshness)
         run: npm run verify:data
