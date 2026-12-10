@@ -1,10 +1,10 @@
 {
   "pipelineVersion": 2,
-  "generatedAt": "2026-12-09T20:50:11.150Z",
+  "generatedAt": "2026-12-10T00:19:14.521Z",
   "demo": false,
   "strategyScope": "OMXS30_ONLY",
   "scopeAsOf": "2026-12-09",
-  "scopeDecisionDate": "2026-12-09",
+  "scopeDecisionDate": "2026-12-10",
   "temporaryIndexExceptions": [],
   "markets": {
     "US": {
@@ -13069,14 +13069,14 @@
         "basis": "gap-aware-v1: displayed proposal levels, future OHLC gap-aware exit, round-trip costs; historical legacy outcomes excluded"
       },
       "trackRecordSource": "proposal-ledger-v3-quoted-ohlc",
-      "dataStatus": "CURRENT",
-      "dataWarning": null
+      "dataStatus": "CURRENT_CACHED",
+      "dataWarning": "Previous verified completed session reused after an upstream refresh failed; no newly fetched quote"
     }
   },
   "publication": {
     "US": {
       "dataAsOf": "2026-11-20",
-      "expected": "2026-12-08",
+      "expected": "2026-12-09",
       "current": false,
       "status": "STALE"
     },
@@ -13087,5 +13087,10 @@
       "status": "CURRENT"
     }
   },
-  "sourceIssues": []
+  "sourceIssues": [
+    {
+      "market": "SE",
+      "reason": "[DATA_NOT_READY] SE senaste verifierade session 2026-12-08; förväntar senaste avslutade handelsdag kring 2026-12-09. Publicering stoppad tills färsk data finns."
+    }
+  ]
 }
