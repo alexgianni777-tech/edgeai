@@ -1,0 +1,67 @@
+name: AG Invest cross-asset research
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cross-asset-*.js'
+      - '.github/workflows/cross-asset.yml'
+  schedule:
+    - cron: '35 6 * * 1-5'
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: cross-asset-research
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-package-lock --ignore-scripts
+      - name: Offline regression tests
+        run: |
+          node cross-asset-research-tests.js
+          node cross-asset-backtest-tests.js
+      - name: Daily research and exploratory historical test
+        shell: bash
+        run: |
+          mkdir -p cross-asset-output
+          node cross-asset-research.js > cross-asset-output/daily.json
+          node cross-asset-backtest.js > cross-asset-output/nasdaq-holdout.json
+      - name: Publish research summary (not a trading signal)
+        if: always()
+        shell: bash
+        run: |
+          node - <<'NODE' >> "$GITHUB_STEP_SUMMARY"
+          const fs=require('fs');
+          console.log('## Cross-asset research — WATCH only');
+          for(const [file,label] of [['daily.json','Daily market scan'],['nasdaq-holdout.json','Nasdaq 100 historical holdout']]){
+            try {
+              const r=JSON.parse(fs.readFileSync('cross-asset-output/'+file,'utf8'));
+              console.log('### '+label);
+              if(r.assets){
+                console.log('| Market | Data date | Status | Close |');
+                console.log('|---|---|---|---:|');
+                for(const a of r.assets)console.log('| '+[a.name,a.dataDate??'—',a.status,a.close??'—'].join(' | ')+' |');
+              }else{
+                console.log('Historical proxy only; no verified live edge.');
+                console.log('| Round-trip bps | Holdout trades | Mean net/trade |');
+                console.log('|---:|---:|---:|');
+                for(const m of r.holdout.metrics)console.log('| '+[m.costBps,m.trades,m.meanNet===null?'—':(100*m.meanNet).toFixed(3)+'%'].join(' | ')+' |');
+              }
+            }catch{console.log(label+': UNAVAILABLE — do not reuse old output.');}
+          }
+          NODE
+      - name: Keep dated run artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cross-asset-research
+          path: cross-asset-output/*.json
+          if-no-files-found: warn
+          retention-days: 30
