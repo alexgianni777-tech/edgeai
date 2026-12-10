@@ -1,0 +1,27 @@
+name: Five-session Swing Study
+on:
+  push:
+    branches: [research/equity-edge-20261210]
+    paths: ['research/swing-five-v1.js', '.github/workflows/swing-five-study.yml']
+permissions:
+  contents: read
+jobs:
+  retrospective:
+    if: github.ref == 'refs/heads/research/equity-edge-20261210'
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-package-lock
+      - run: node research/swing-five-v1.js --test
+      - run: node research/swing-five-v1.js > swing-results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: five-session-retrospective
+          path: swing-results.json
+          retention-days: 30
