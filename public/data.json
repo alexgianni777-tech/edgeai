@@ -1,6 +1,6 @@
 {
   "pipelineVersion": 2,
-  "generatedAt": "2026-12-10T03:36:59.456Z",
+  "generatedAt": "2026-12-10T11:34:40.372Z",
   "demo": false,
   "strategyScope": "OMXS30_ONLY",
   "scopeAsOf": "2026-12-09",
@@ -3037,8 +3037,8 @@
         "source": "YAHOO_FINANCE",
         "priceType": "COMPLETED_DAILY_CLOSE",
         "asOf": "2026-12-09",
-        "close": 3362.28,
-        "fetchedAt": "2026-12-09T20:50:11.149Z"
+        "close": 3362.29,
+        "fetchedAt": "2026-12-10T11:34:40.372Z"
       },
       "edge": {
         "expectancyR": 0,
@@ -5057,7 +5057,7 @@
           "UPTREND_AND_POSITIVE_BREADTH"
         ],
         "metrics": {
-          "close": 3362.28,
+          "close": 3362.29,
           "sma20": 3299.81,
           "sma50": 3278.54,
           "sma200": 3186.69,
@@ -7436,7 +7436,7 @@
             {
               "o": 163.9,
               "h": 164.85,
-              "l": 162.2,
+              "l": 162.15,
               "c": 163.8
             }
           ],
@@ -11035,7 +11035,7 @@
             {
               "o": 163.9,
               "h": 164.85,
-              "l": 162.2,
+              "l": 162.15,
               "c": 163.8
             }
           ],
@@ -12825,7 +12825,7 @@
             {
               "o": 163.9,
               "h": 164.85,
-              "l": 162.2,
+              "l": 162.15,
               "c": 163.8
             }
           ],
@@ -13069,8 +13069,8 @@
         "basis": "gap-aware-v1: displayed proposal levels, future OHLC gap-aware exit, round-trip costs; historical legacy outcomes excluded"
       },
       "trackRecordSource": "proposal-ledger-v3-quoted-ohlc",
-      "dataStatus": "CURRENT_CACHED",
-      "dataWarning": "Previous verified completed session reused after an upstream refresh failed; no newly fetched quote"
+      "dataStatus": "CURRENT",
+      "dataWarning": null
     }
   },
   "publication": {
@@ -13087,10 +13087,5 @@
       "status": "CURRENT"
     }
   },
-  "sourceIssues": [
-    {
-      "market": "SE",
-      "reason": "[DATA_NOT_READY] SE kräver samma avslutade session som index (2026-12-09), men 30 symboler avviker: ABB.ST=2026-12-08, ADDT-B.ST=2026-12-08, ALFA.ST=2026-12-08, ASSA-B.ST=2026-12-08, AZN.ST=2026-12-08, ATCO-A.ST=2026-12-08, BOL.ST=2026-12-08, EPI-A.ST=2026-12-08, EQT.ST=2026-12-08, ERIC-B.ST=2026-12-08, ESSITY-B.ST=2026-12-08, EVO.ST=2026-12-08"
-    }
-  ]
+  "sourceIssues": []
 }
