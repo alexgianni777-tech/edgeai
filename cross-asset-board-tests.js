@@ -1,0 +1,20 @@
+const assert=require("node:assert/strict");
+const {scanBoard,emptyBoard,validateBoard}=require("./cross-asset-board");
+(async()=>{
+  const now=new Date("2026-12-10T12:00Z");
+  const bars=Array.from({length:140},(_,i)=>({t:new Date(Date.UTC(2026,11,9)-(139-i)*86400000),open:100+i,high:101+i,low:99+i,close:100+i}));
+  const calls=[];
+  const data=await scanBoard(async ticker=>{calls.push(ticker);if(ticker==="NVDA") throw Error("provider");return bars;},now,async()=>{});
+  assert.equal(calls.length,108);
+  assert.equal(data.assets.filter(a=>a.kind==="ndx-equity").length,101);
+  assert.equal(data.assets.filter(a=>a.kind==="futures-proxy").length,6);
+  assert.equal(data.assets.find(a=>a.ticker==="NVDA").status,"UNAVAILABLE");
+  assert.equal(data.assets.find(a=>a.ticker==="^NDX").dataDate,"2026-12-09");
+  assert(validateBoard(data));
+  assert(validateBoard(emptyBoard(now)));
+  assert(!validateBoard({...data,assets:[...data.assets.slice(1),data.assets[1]]}));
+  const expired=await scanBoard(async()=>bars,new Date("2026-12-21T00:00Z"),async()=>{});
+  assert.equal(expired.assets.filter(a=>a.status==="MEMBERSHIP_REVIEW").length,101);
+  assert(validateBoard(expired));
+  console.log("cross-asset coverage/publication tests passed");
+})().catch(e=>{console.error(e);process.exitCode=1;});

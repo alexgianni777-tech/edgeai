@@ -9,6 +9,7 @@ on:
     branches: ["main"]
     paths:
       - "edgeai.html"
+      - "cross-asset.html"
       - "index.html"
       - "tracker.html"
       - "manifest.json"

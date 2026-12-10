@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AG Invest · Nasdaq 100 och råvaror</title>
+<style>
+:root{color-scheme:light dark;font:16px/1.5 system-ui}body{max-width:76rem;margin:auto;padding:1rem}a{color:inherit}header,p{max-width:66ch}table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #8886;padding:.55rem;white-space:nowrap}th:first-child,td:first-child{text-align:left}th:nth-child(2),td:nth-child(2){text-align:left}section{margin:2rem 0}.scroll{overflow:auto}label{display:inline-block;margin:.35rem 1rem .5rem 0}input,select{font:inherit;padding:.25rem;max-width:90vw}caption{text-align:left;margin-bottom:.5rem}header strong{letter-spacing:.08em}h1{line-height:1.15}</style>
+<header><a href="edgeai.html">← OMXS30 · EdgeAI</a><p><strong>AG INVEST · WATCH</strong></p><h1>Nasdaq 100 och råvaror</h1><p>Separat research på dagsdata. Inga köp- eller säljsignaler. Nasdaq 100-indexet visas i indexpunkter, aktierna i USD och råvarorna som terminsproxy, inte spotpris eller en specifik kontraktsmånad. Rullningar kan påverka råvarornas momentum.</p></header>
+<p id="status" role="status">Laddar marknadsunderlag …</p>
+<section><h2>Index och råvaror</h2><div id="markets" class="scroll" tabindex="0" aria-label="Index och råvaror"></div></section>
+<section><h2>Aktier i Nasdaq 100</h2>
+<p id="membership"></p>
+<label>Sök ticker <input id="query" type="search" placeholder="t.ex. NVDA"></label>
+<label>Sortera <select id="sort"><option value="ticker">Ticker</option><option value="sessions21">1 mån momentum</option><option value="sessions63">3 mån momentum</option><option value="sessions126">6 mån momentum</option></select></label>
+<div id="stocks" class="scroll" tabindex="0" aria-label="Nasdaq 100-aktier"></div></section>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const sv={Silver:"Silver",Gold:"Guld",Copper:"Koppar",Brent:"Brentolja",WTI:"WTI-olja","Natural gas":"Naturgas"};
+const state={WATCH:"WATCH",STALE:"Gammal data",INSUFFICIENT_DATA:"Kort historik",UNAVAILABLE:"Data saknas",MEMBERSHIP_REVIEW:"Medlemskap behöver verifieras"};
+const columns=["Tillgång","Status","Datadag","Stängning","1 mån %","3 mån %","6 mån %","RSI","ATR %"];
+const fmt=new Intl.NumberFormat("sv-SE",{maximumFractionDigits:2});
+const n=v=>Number.isFinite(v)?fmt.format(v):"—";
+function grid(id,rows){
+ const t=document.createElement("table");
+ t.createCaption().textContent=rows.length+" värdepapper eller prisserier";
+ const h=t.createTHead().insertRow();
+ columns.forEach(x=>{const th=document.createElement("th");th.scope="col";th.textContent=x;h.append(th);});
+ const body=t.createTBody();
+ for(const a of rows){
+   const label=a.kind==="ndx-equity"?a.ticker:(sv[a.name]||a.name)+" · "+a.unit;
+   const values=[label,state[a.status]||"Data saknas",a.dataDate||"—",n(a.close),n(a.momentumPct?.sessions21),n(a.momentumPct?.sessions63),n(a.momentumPct?.sessions126),n(a.rsi14),n(a.atrPct)];
+   const tr=body.insertRow();values.forEach(v=>tr.insertCell().textContent=v);
+ }
+ $(id).replaceChildren(t);
+}
+const utcDate=new Date().toISOString().slice(0,10);
+const expire=day=>(Date.parse(utcDate)-Date.parse(day))/86400000>4;
+function render(data){
+ const m=data.membership;
+ const review=utcDate>=m.reviewBefore;
+ const rows=data.assets.map(a=>{
+   const status=a.kind==="ndx-equity"&&review?"MEMBERSHIP_REVIEW":(a.status==="WATCH"&&(!a.dataDate||expire(a.dataDate))?"STALE":a.status);
+   return status==="WATCH"?a:{ticker:a.ticker,name:a.name,unit:a.unit,kind:a.kind,status,dataDate:a.dataDate};
+ });
+ const quotes=rows.filter(a=>a.status==="WATCH").length;
+ $("status").textContent=quotes
+   ? quotes+" av "+rows.length+" serier med visningsbar dagsdata. Källa: Yahoo Finance. Inte verifierad realtid."
+   : "Ingen aktuell dagsdata tillgänglig. Universumet visas utan priser eller indikatorer.";
+ $("membership").textContent="Nasdaq:s daterade medlemslista: "+m.asOf+". "+(review?"Listan passerade granskningsdatum "+m.reviewBefore+"; aktiedata visas inte.":"Medlemslistan ska kontrolleras inför "+m.reviewBefore+".");
+ if(m.source==="https://www.nasdaq.com/docs/global-indexes/NDX"){
+   const a=document.createElement("a");a.href=m.source;a.textContent=" Nasdaq:s källdokument";$("membership").append(a);
+ }
+ grid("markets",rows.filter(a=>a.kind!=="ndx-equity"));
+ const draw=()=>{
+   const q=$("query").value.trim().toUpperCase(),key=$("sort").value;
+   const stocks=rows.filter(a=>a.kind==="ndx-equity"&&a.ticker.includes(q));
+   stocks.sort((a,b)=>(key==="ticker"?0:(b.momentumPct?.[key]??-Infinity)-(a.momentumPct?.[key]??-Infinity))||a.ticker.localeCompare(b.ticker));
+   grid("stocks",stocks);
+ };
+ $("query").addEventListener("input",draw);$("sort").addEventListener("change",draw);draw();
+}
+fetch("cross-asset.json",{cache:"no-cache",signal:AbortSignal.timeout(10000)}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();})
+.then(data=>{if(data.version!==1||!Array.isArray(data.assets)||!data.membership)throw Error("format");render(data);})
+.catch(()=>{$("status").textContent="Kunde inte läsa marknadsunderlaget. Ladda om sidan för att försöka igen.";});
+</script></html>
