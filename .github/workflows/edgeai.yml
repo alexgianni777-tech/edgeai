@@ -22,8 +22,6 @@ on:
       - "notify.js"
       - "telegram-health.js"
       - "publication-policy.js"
-      - "cross-asset-*.js"
-      - "cross-asset-ndx.json"
       - "prepare-pages.js"
       - "report-market-status.js"
       - "safe-publish-data.sh"
@@ -77,16 +75,6 @@ jobs:
         run: npm run verify:data
       - name: Write per-market delivery status
         run: node report-market-status.js
-      - name: Refresh independent Nasdaq 100 and commodity WATCH snapshot
-        shell: bash
-        run: |
-          tmp="$(mktemp)"
-          if timeout 4m node cross-asset-board.js > "$tmp"; then
-            mv "$tmp" public/cross-asset.json
-          else
-            rm -f "$tmp" public/cross-asset.json
-            echo "::warning::Cross-asset provider unavailable; OMXS30 publication continues separately."
-          fi
       - name: Commit validated public dataset without overwriting newer sources
         run: bash safe-publish-data.sh
 

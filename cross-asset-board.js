@@ -34,6 +34,11 @@ async function scanBoard(loadBars, now = new Date(), wait=ms=>new Promise(r=>set
     }));
     if(i+4<universe.length) await wait(400);
   }
+  const benchmark=board.assets.find(a=>a.ticker==="^NDX"&&a.status==="WATCH");
+  board.assets=board.assets.map(a=>{
+    if(a.kind!=="ndx-equity"||a.status!=="WATCH"||a.dataDate===benchmark?.dataDate) return a;
+    return {...unavailable(ndxStocks.find(x=>x.ticker===a.ticker),"DATE_MISMATCH"),dataDate:a.dataDate};
+  });
   return board;
 }
 function validateBoard(board){
@@ -45,7 +50,7 @@ function validateBoard(board){
   return board.assets.every(a=>{
     if(!a||!expected.has(a.ticker)||expected.get(a.ticker)!==a.kind) return false;
     expected.delete(a.ticker);
-    if(!["WATCH","STALE","INSUFFICIENT_DATA","UNAVAILABLE","MEMBERSHIP_REVIEW"].includes(a.status)) return false;
+    if(!["WATCH","STALE","INSUFFICIENT_DATA","UNAVAILABLE","MEMBERSHIP_REVIEW","DATE_MISMATCH"].includes(a.status)) return false;
     if(a.status!=="WATCH") return a.close==null;
     return /^\d{4}-\d{2}-\d{2}$/.test(a.dataDate) && a.dataDate < board.generatedAt.slice(0,10) &&
       Number.isFinite(a.close) && a.close>0 && a.sessionVerified===false &&

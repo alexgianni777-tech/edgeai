@@ -1,0 +1,53 @@
+name: Refresh Nasdaq 100 and commodity research
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cross-asset-board*.js'
+      - 'cross-asset-ndx.json'
+      - 'cross-asset-research.js'
+      - 'data-live.js'
+      - '.github/workflows/market-board.yml'
+  schedule:
+    - cron: '25 7 * * 1-5'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  research:
+    if: github.ref == 'refs/heads/main'
+    concurrency:
+      group: edgeai-pages
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --no-package-lock --ignore-scripts
+      - run: node cross-asset-board-tests.js
+      - name: Validate provider snapshot before replacing published research
+        shell: bash
+        run: |
+          tmp="$(mktemp)"
+          trap 'rm -f -- "$tmp"' EXIT
+          timeout 5m node cross-asset-board.js > "$tmp"
+          mv "$tmp" public/cross-asset.json
+      - name: Commit research only; leave core OMXS30 JSON untouched
+        run: bash safe-publish-data.sh
+      - run: node prepare-pages.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v5
+        id: deployment

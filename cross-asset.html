@@ -15,7 +15,7 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const sv={Silver:"Silver",Gold:"Guld",Copper:"Koppar",Brent:"Brentolja",WTI:"WTI-olja","Natural gas":"Naturgas"};
-const state={WATCH:"WATCH",STALE:"Gammal data",INSUFFICIENT_DATA:"Kort historik",UNAVAILABLE:"Data saknas",MEMBERSHIP_REVIEW:"Medlemskap behöver verifieras"};
+const state={WATCH:"WATCH",STALE:"Gammal data",INSUFFICIENT_DATA:"Kort historik",UNAVAILABLE:"Data saknas",DATE_MISMATCH:"Annan datadag än NDX",MEMBERSHIP_REVIEW:"Medlemskap behöver verifieras"};
 const columns=["Tillgång","Status","Datadag","Stängning","1 mån %","3 mån %","6 mån %","RSI","ATR %"];
 const fmt=new Intl.NumberFormat("sv-SE",{maximumFractionDigits:2});
 const n=v=>Number.isFinite(v)?fmt.format(v):"—";

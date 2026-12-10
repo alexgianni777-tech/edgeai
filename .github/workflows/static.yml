@@ -10,6 +10,7 @@ on:
     paths:
       - "edgeai.html"
       - "cross-asset.html"
+      - "public/cross-asset.json"
       - "index.html"
       - "tracker.html"
       - "manifest.json"
