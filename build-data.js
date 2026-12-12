@@ -19,6 +19,7 @@ const { eliteGate } = require("./elite-gate");
 const { holdsOosEvidence } = require("./base-evidence-gate");
 const { scoreSentiment, buildIdeaRadar } = require("./market-psychology");
 const { assessMarketTrend, assessDirection } = require("./trend-regime");
+const { swingTrendRadar } = require("./swing-trend-radar");
 const { createHistoricalSentiment, compareSentiment } = require("./sentiment-study");
 const { refreshLagging, latestAllowedDate } = require("./data-freshness");
 const { previousVerifiedMarket, publicationStatus } = require("./publication-policy");
@@ -424,6 +425,7 @@ async function buildMarket({ key, label, currency, realTickers, demoTickers, dem
   const equityCurve = pooledOOS.map(t => { eq += t.r; return round(eq); });
   const setups = allSetups.map(s => ({...s, marketTrendGate:assessDirection(marketTrendV2,s.dir)}));
   const ideaRadar = buildIdeaRadar(setups, psychology, 3);
+  const swingRadar = key === 'SE' && !demo ? swingTrendRadar(universe,indexBars,setups,{asOf:dataAsOf,marketTrend:marketTrendV2,expectedTickers:realTickers}) : null;
   for(const side of ["long","short"]){
     for(const idea of ideaRadar[side]) idea.marketTrendGate=assessDirection(marketTrendV2,side);
   }
@@ -532,7 +534,7 @@ async function buildMarket({ key, label, currency, realTickers, demoTickers, dem
       promisingStrategies: stratParams.filter(sp => sp.promising).length,
     },
     strategies,
-    psychology, ideaRadar, psychologyStudy, marketTrendV2,
+    psychology, ideaRadar, psychologyStudy, marketTrendV2, swingRadar,
     regime: { on: regime.on, label: regime.on ? "risk-on" : "risk-off", basis: "index vs 200-day average", breadth },
     risk,
     validation: {
