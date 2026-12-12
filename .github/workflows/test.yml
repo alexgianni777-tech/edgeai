@@ -19,6 +19,21 @@ jobs:
           node-version: "22"
       - run: npm install
       - run: npm test
+      - run: node --test quote-overlay-tests.js
+      - name: Read pinned OMXS30 report and logs (no market-data requests)
+        uses: actions/checkout@v4
+        with:
+          repository: alexgianni777-tech/omxs30
+          ref: ce0dd153e42bc38dcac5ffc275576727d9b6c32a
+          path: omxs-source-contract
+          persist-credentials: false
+          sparse-checkout: |
+            report-outputs/2026-12-03.txt
+            candidates-log.csv
+            oraklet-candidates.csv
+          sparse-checkout-cone-mode: false
+      - name: Verify actual report-to-plan contract
+        run: node omxs-source-contract-test.js omxs-source-contract
       - name: Build deterministic demo dataset
         run: node build-data.js --demo
       - name: Validate generated data contract
