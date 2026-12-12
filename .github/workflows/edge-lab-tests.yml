@@ -1,0 +1,31 @@
+name: Edge Lab research tests
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research/**'
+      - 'fill-model.js'
+      - '.github/workflows/edge-lab-tests.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic-contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test research/edge-lab.test.js research/dart-benchmark.test.js
+      - name: Missing data must fail closed
+        run: |
+          set +e
+          node research/edge-lab.js > status.json
+          result=$?
+          set -e
+          test "$result" = 2
+          node -e "const s=require('./status.json'); if(s.status!=='BLOCKED_DATA'||s.tradeAuthorization!==false)process.exit(1)"

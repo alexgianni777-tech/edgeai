@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "frozen": "2026-12-09",
+  "scope": "OMXS30_POINT_IN_TIME",
+  "status": "UNTESTED",
+  "tradeAuthorization": false,
+  "primaryHold": 5,
+  "robustnessHolds": [
+    10,
+    15
+  ],
+  "stopATR": 1.5,
+  "embargoSessions": 15,
+  "periods": [
+    {
+      "id": "development",
+      "from": "2014-01-01",
+      "to": "2021-12-31"
+    },
+    {
+      "id": "historical-2022",
+      "from": "2022-01-01",
+      "to": "2022-12-31"
+    },
+    {
+      "id": "historical-2023",
+      "from": "2023-01-01",
+      "to": "2023-12-31"
+    },
+    {
+      "id": "historical-2024",
+      "from": "2024-01-01",
+      "to": "2024-12-31"
+    },
+    {
+      "id": "retrospective",
+      "from": "2025-01-01",
+      "to": "2026-12-31"
+    },
+    {
+      "id": "prospective-2027",
+      "from": "2027-01-01",
+      "to": "2027-12-31"
+    }
+  ],
+  "costScenarios": [
+    {
+      "id": "base",
+      "commissionBps": 3,
+      "halfSpreadBps": 3,
+      "slippageBps": 4,
+      "borrowAnnualPct": 3
+    },
+    {
+      "id": "double",
+      "commissionBps": 6,
+      "halfSpreadBps": 6,
+      "slippageBps": 8,
+      "borrowAnnualPct": 10
+    },
+    {
+      "id": "stress",
+      "commissionBps": 12,
+      "halfSpreadBps": 12,
+      "slippageBps": 16,
+      "borrowAnnualPct": 30
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "HYP-001",
+      "name": "Relative Strength Pullback",
+      "direction": "LONG",
+      "rules": "Top 20% RS63; stock above SMA50/200, index above SMA200; 2–5 consecutive falling closes, at least one close within 0.5 ATR of SMA20, no close below SMA50; signal closes above previous high."
+    },
+    {
+      "id": "HYP-002",
+      "name": "Earnings-gap continuation (not PEAD)",
+      "direction": "LONG/SHORT separately",
+      "rules": "Verified report before event session open; event open gap >=3% or <=-3%, volume >=1.5x previous 20, close in gap direction vs previous close; short RSI14>=35. True consensus surprise PEAD blocked."
+    },
+    {
+      "id": "HYP-003",
+      "name": "Low-volatility breakout",
+      "direction": "LONG",
+      "rules": "Close exceeds prior 40 closes; index above SMA200; 20-day index return volatility below prior 252-day median; volume >=1.5x prior 20; close no more than 3 ATR above SMA20."
+    }
+  ],
+  "validation": {
+    "minProfitFactor": 1.2,
+    "minIndependentObservations": 100,
+    "minPositiveIndependentPeriods": 3,
+    "lower95AboveZero": true,
+    "doubleCostPositive": true,
+    "maximumProfitConcentration": 0.5,
+    "multipleTestingRequired": true,
+    "portfolioRiskRequired": true
+  },
+  "notes": [
+    "Thresholds are preregistered research choices, not validated alpha.",
+    "2025–26 has already been inspected; cannot call it untouched. New prospective holdout begins 2027.",
+    "Prior experiments count unknown; no certification until inventory and multiplicity correction complete."
+  ]
+}
