@@ -64,7 +64,7 @@ function collect(bm, stocks){
    const picks=Object.fromEntries(Object.entries(VARIANTS).map(([v,p])=>[v,ranked.map(o=>execute(o.s,future,o.stop,k,p))]));
    const variant=Object.fromEntries(Object.entries(picks).map(([v,results])=>[v,results[0]??{status:"cashNoSignal"}]));
    const paired=Object.fromEntries(Object.entries(picks).map(([v,results])=>[v,compare(results)]));
-   out[k===1?"long":"short"].push({day,end:future[4],offset:i%5,variant,paired});
+   out[k===1?"long":"short"].push({day,end:future[4],offset:i%5,variant,paired, dart:Object.fromEntries(Object.entries(picks).map(([v,results])=>[v,dart(results)]))});
   }
  }
  return out;
@@ -80,6 +80,30 @@ function compare(rows){
  const net=(x,cost)=>Number.isFinite(x.r)?x.r-cost:0;
  const r=net(first,.004),control=avg(rest.map(x=>net(x,.004)));
  return {status:"paired",r,control,excess:r-control,stress:net(first,.008)-control,...counts};
+}
+function dart(rows) {
+ if(!rows.length)return {status:"noSignal"};
+ const filled=x=>Number.isFinite(x.r), unknown=x=>!filled(x)&&x.status!=="cashGap";
+ const meta={n:rows.length, unknownRank:Number(unknown(rows[0])), unknownAny:rows.filter(unknown).length,
+  fills:rows.filter(filled).length, rankFill:Number(filled(rows[0]))};
+ if(meta.unknownAny)return {...meta,status:"unknown"};
+ const values=cost=>{const net=x=>filled(x)?x.r-cost:0;
+  const rank=net(rows[0]), random=avg(rows.map(net));return {rank,random,lift:rank-random};};
+ return {...meta,status:"complete",at40:values(.004),at80:values(.008)};
+}
+function dartStats(series,key,withInterval=false){
+ const rows=series.map(x=>x.dart[key]).filter(x=>x.status!=="noSignal"), complete=rows.filter(x=>x.status==="complete");
+ const sum=(arr,key)=>arr.reduce((s,x)=>s+x[key],0);
+ const calc=cost=>{
+  const a=complete.map(x=>x[cost]);
+  const rank=avg(a.map(x=>x.rank)),random=avg(a.map(x=>x.random)),lift=avg(a.map(x=>x.lift));
+  return {rank,random,lift,rankPerCalendarWindow:series.length&&a.length ? rank*a.length/(series.length-(rows.length-a.length)):null,
+   randomPerCalendarWindow:series.length&&a.length ? random*a.length/(series.length-(rows.length-a.length)):null,
+   interval60:withInterval?interval(a.map(x=>x.lift)):null};
+ };
+ return {calendarWindows:series.length,signalDays:rows.length,complete:complete.length,singletons:rows.filter(x=>x.n===1).length,
+  unresolvedDays:rows.length-complete.length,unresolvedRank:sum(rows,"unknownRank"),unresolvedAll:sum(rows,"unknownAny"),
+  candidateOutcomes:sum(rows,"n"),fillRank:sum(rows,"rankFill"),fillAll:sum(rows,"fills"),at40:calc("at40"),at80:calc("at80")};
 }
 function interval(x,block=60){
  if(x.length<2*block)return null;
@@ -113,7 +137,7 @@ function stats(series,key){
 async function run(loader){
  const scopes={OMXS30:require("../omxs30-universe.js").tickersForSession(DAY),NASDAQ100:require("../cross-asset-ndx.json").tickers};
  const result={mode:"CURRENT_CONSTITUENTS_EXPLORATORY_ONLY",asOf:DAY,
-  rules:"Index and stock on same side of SMA50, prior 20-session break confirmed at close, choose strongest 63-session momentum in direction, enter next open, stop 1.5 ATR from breakout, fifth session close. Target 2.5/5% moves or activate 1% trailing at 2.5%, updates from next session only. Underlying returns; no instrument costs except assumed 20/40bp. Five time offsets are separate, not combined. Missing outcomes are unresolved. No holdout or portfolio confidence certification. Rank 1 vs equally weighted other same-day breakouts; cash gaps return zero, singletons omitted, any unknown blocks matched comparison for that day; both arms 40bp and rank-only 80bp stress. Circular 60-matched-observation bootstrap is descriptive.",markets:{}};
+  rules:"Index and stock on same side of SMA50, prior 20-session break confirmed at close, choose strongest 63-session momentum in direction, enter next open, stop 1.5 ATR from breakout, fifth session close. Target 2.5/5% moves or activate 1% trailing at 2.5%, updates from next session only. Underlying returns; no instrument costs except assumed 20/40bp. Five time offsets are separate, not combined. Missing outcomes are unresolved. No holdout or portfolio confidence certification. Rank 1 vs equally weighted other same-day breakouts; cash gaps return zero, singletons omitted, any unknown blocks matched comparison for that day; both arms 40bp and rank-only 80bp stress. Circular 60-observation bootstrap is descriptive. Dart is the per-signal uniform expectation including rank 1, equal 40/80 bp on both arms, zero for cash gap, complete outcomes only; singleton lift is zero. Current roster, not point-in-time.",markets:{}};
  for(const [market,u] of Object.entries(scopes)){
   const all=[MARKETS[market],...u],book={};
   for(let i=0;i<all.length;i+=4){
@@ -126,7 +150,7 @@ async function run(loader){
   for(const [side,d] of Object.entries(collect(bm,valid))){
    m[side]=Object.fromEntries(Object.keys(VARIANTS).map(v=>[v,{all:stats(d,v),offsets:Array.from({length:5},(_,i)=>stats(d.filter(x=>x.offset===i),v)),
     early:stats(d.filter(x=>x.end<"2024-01-01"),v),late:stats(d.filter(x=>x.day>="2024-01-01"),v),
-    matched:{all:pairedStats(d,v,true),early:pairedStats(d.filter(x=>x.end<"2024-01-01"),v),late:pairedStats(d.filter(x=>x.day>="2024-01-01"),v),offsets:Array.from({length:5},(_,i)=>pairedStats(d.filter(x=>x.offset===i),v))}}]));
+    dart:{all:dartStats(d,v,true),early:dartStats(d.filter(x=>x.end<"2024-01-01"),v),late:dartStats(d.filter(x=>x.day>="2024-01-01"),v),offsets:Array.from({length:5},(_,i)=>dartStats(d.filter(x=>x.offset===i),v))},matched:{all:pairedStats(d,v,true),early:pairedStats(d.filter(x=>x.end<"2024-01-01"),v),late:pairedStats(d.filter(x=>x.day>="2024-01-01"),v),offsets:Array.from({length:5},(_,i)=>pairedStats(d.filter(x=>x.offset===i),v))}}]));
   }
  }
  return result;
@@ -146,6 +170,10 @@ function check(){
  assert.equal(compare([{r:.02,status:"stop"}]).status,"singleton");
  assert.equal(compare([{r:.02,status:"stop"},{status:"unknown"}]).unresolvedControls,1);
  assert.equal(compare([{status:"cashGap"},{r:.02,status:"target"}]).r,0);
+ assert.equal(dart([{r:.02,status:"stop"}]).at40.lift,0);
+ const uneven=dart([{r:.02,status:"stop"},{status:"cashGap"},{r:-.01,status:"stop"}]);
+ assert(Math.abs(uneven.at40.random-(.016-.014)/3)<1e-12);
+ assert.equal(dart([{r:.02,status:"stop"},{status:"unknown"}]).unknownAny,1);
  const ref=["2024-03-15","2024-03-18","2024-03-22","2024-04-03"].map(t=>({t:new Date(t),open:156.9,high:156.9,low:156.9,close:156.9,volume:300}));
  assert.deepEqual(asset(ref,"2024-03-15").bars.map(x=>x.day),["2024-03-15"]);
 }
