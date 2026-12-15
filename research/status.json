@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "scope": "OMXS30_POINT_IN_TIME",
+  "status": "BLOCKED_DATA",
+  "tradeAuthorization": false,
+  "asOf": "2026-12-09",
+  "hypotheses": [
+    {
+      "id": "HYP-001",
+      "name": "Relative Strength Pullback",
+      "status": "UNTESTED",
+      "n": null,
+      "netExpectancyR": null,
+      "ci95": null,
+      "portfolioDrawdown": null
+    },
+    {
+      "id": "HYP-002",
+      "name": "Earnings-gap continuation (not PEAD)",
+      "status": "UNTESTED",
+      "n": null,
+      "netExpectancyR": null,
+      "ci95": null,
+      "portfolioDrawdown": null
+    },
+    {
+      "id": "HYP-003",
+      "name": "Low-volatility breakout",
+      "status": "UNTESTED",
+      "n": null,
+      "netExpectancyR": null,
+      "ci95": null,
+      "portfolioDrawdown": null
+    }
+  ],
+  "reason": "No independently verified authorized point-in-time OMXS30 dataset. No market backtest performed.",
+  "truePEAD": "BLOCKED_CONSENSUS",
+  "shortResearch": "EVENT_ONLY; no certification",
+  "certification": "NOT_VALIDATED"
+}
