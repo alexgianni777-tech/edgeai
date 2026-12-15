@@ -19,6 +19,7 @@ jobs:
           node-version: "22"
       - run: npm install
       - run: npm test
+      - run: node --test qullamaegi-research-tests.js
       - name: Build deterministic demo dataset
         run: node build-data.js --demo
       - name: Validate generated data contract
