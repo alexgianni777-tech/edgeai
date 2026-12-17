@@ -6,6 +6,7 @@
 //   node build-data.js          -> RIKTIG data (Yahoo) — kör på din maskin
 //   node build-data.js --demo   -> syntetisk demodata (funkar var som helst)
 
+const weekly = require("./weekly-evidence");
 const fs = require("fs");
 const path = require("path");
 const { genSynthetic } = require("./data");
@@ -367,12 +368,13 @@ async function buildMarket({ key, label, currency, realTickers, demoTickers, dem
       const mergedParams = { ...(strat.DEFAULT_PARAMS || {}), ...(pset.params || {}) };
       const isDeployedParameterSet = JSON.stringify(mergedParams) ===
         JSON.stringify({ ...(strat.DEFAULT_PARAMS || {}), ...(v.params || {}) });
+      const researchStatus = isDeployedParameterSet ? weekly.classify(fm, mergedParams.rrTarget) : "UNTESTED_PARAMS";
       const eligible = elite.qualified && isDeployedParameterSet &&
         Number(mergedParams.rrTarget) >= 3 &&
         Number(mergedParams.maxBars) <= 15;
       const raw = screen(universe, fm, pset.params, 7, strat).map(s => ({
         dir: isShort ? "short" : "long",
-        ticker: s.ticker, setup: s.setup,
+        ticker: s.ticker, setup: s.setup, researchStatus,
         // A base validation is not proof of the requested 80/3 threshold.
         grade: eligible ? "A" : "WATCH",
         evidenceStatus: eligible ? "VALIDATED" : "WATCH",
@@ -411,7 +413,7 @@ async function buildMarket({ key, label, currency, realTickers, demoTickers, dem
 
       for (const s of gated) {
         const key = s.ticker + "|" + s.setup;
-        if (!proposalMap.has(key)) proposalMap.set(key, s);
+        if (!proposalMap.has(key) || isDeployedParameterSet) proposalMap.set(key, s);
       }
     }
     allSetups.push(...proposalMap.values());
@@ -422,7 +424,8 @@ async function buildMarket({ key, label, currency, realTickers, demoTickers, dem
   const m = metrics(pooledOOS);
   let eq = 0;
   const equityCurve = pooledOOS.map(t => { eq += t.r; return round(eq); });
-  const setups = allSetups.map(s => ({...s, marketTrendGate:assessDirection(marketTrendV2,s.dir)}));
+  const shadow = allSetups.map(s => ({...s, marketTrendGate:assessDirection(marketTrendV2,s.dir)}));
+  const setups = shadow.filter(weekly.active);
   const ideaRadar = buildIdeaRadar(setups, psychology, 3);
   for(const side of ["long","short"]){
     for(const idea of ideaRadar[side]) idea.marketTrendGate=assessDirection(marketTrendV2,side);
@@ -453,7 +456,7 @@ async function buildMarket({ key, label, currency, realTickers, demoTickers, dem
   // 4) proposal ledger: only immutable v2 proposal outcomes are displayed
   const ledgerPath = path.join(__dirname, "public", `ledger-${key}.json`);
   fs.mkdirSync(path.dirname(ledgerPath), { recursive: true });
-  const allClosed = updateLedger(ledgerPath, universe, setups);
+  const allClosed = updateLedger(ledgerPath, universe, shadow.filter(s=>s.barsAgo===0 && s.researchStatus==="RESEARCH"));
   // Old already-closed records assumed perfect stop fills. Preserve them in
   // the ledger for audit, but never mix them into the revised track record.
   const closed = allClosed.filter(r => r.fillModel === "gap-aware-v1");
@@ -489,6 +492,7 @@ async function buildMarket({ key, label, currency, realTickers, demoTickers, dem
     let seq = 0;
     return {
       name: sp.strat.name,
+      researchStatus: weekly.classify(sp.m, sp.elite.observed?.plannedRR),
       expectancyR: round(sp.m.expectancy ?? 0),
       winRate: Math.round((sp.m.winRate ?? 0) * 100),
       profitFactor: pfOut(sp.m.profitFactor ?? 0),
@@ -563,6 +567,8 @@ async function buildMarket({ key, label, currency, realTickers, demoTickers, dem
     eliteTarget: { winRate: 0.80, plannedRR: 3, realizedPayoff: 3, minimumOosTrades: 100,
       qualifiedStrategies: stratParams.filter(sp => sp.elite.qualified).length,
       note: "Aspirational, pre-registered OOS evidence gate; no optimization to pass. No automatic orders." },
+    weeklyAudit: weekly.audit(closed),
+    weeklyStudy: demo ? null : weekly.study(universe,indexBars,dataAsOf),
     equityCurve, setups, trackRecord, trackRecordSummary, trackRecordSource: "proposal-ledger-v3-quoted-ohlc",
   };
 }
