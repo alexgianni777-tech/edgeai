@@ -425,7 +425,14 @@ async function buildMarket({ key, label, currency, realTickers, demoTickers, dem
   let eq = 0;
   const equityCurve = pooledOOS.map(t => { eq += t.r; return round(eq); });
   const shadow = allSetups.map(s => ({...s, marketTrendGate:assessDirection(marketTrendV2,s.dir)}));
-  const setups = shadow.filter(weekly.active);
+  const weeklyStudy = demo ? null : weekly.study(universe,indexBars,dataAsOf);
+  // These short-horizon comparisons are separate from optimized strategy OOS.
+  // Never publish partial results as an empty successful comparison.
+  if (!demo && (!weeklyStudy.breakout || !weeklyStudy.bollinger || weeklyStudy.asOf !== dataAsOf))
+    throw new Error("Missing five-session comparison");
+  const setups = shadow.filter(weekly.active).filter(s=>stratParams.some(sp=>
+    sp.strat.name===s.setup && sp.holds && round(sp.m.expectancyLow95)>0 &&
+    round(sp.m.profitFactor)>1));
   const ideaRadar = buildIdeaRadar(setups, psychology, 3);
   for(const side of ["long","short"]){
     for(const idea of ideaRadar[side]) idea.marketTrendGate=assessDirection(marketTrendV2,side);
@@ -568,7 +575,7 @@ async function buildMarket({ key, label, currency, realTickers, demoTickers, dem
       qualifiedStrategies: stratParams.filter(sp => sp.elite.qualified).length,
       note: "Aspirational, pre-registered OOS evidence gate; no optimization to pass. No automatic orders." },
     weeklyAudit: weekly.audit(closed),
-    weeklyStudy: demo ? null : weekly.study(universe,indexBars,dataAsOf),
+    weeklyStudy,
     equityCurve, setups, trackRecord, trackRecordSummary, trackRecordSource: "proposal-ledger-v3-quoted-ohlc",
   };
 }
