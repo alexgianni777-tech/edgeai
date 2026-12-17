@@ -1,6 +1,6 @@
 {
   "pipelineVersion": 2,
-  "generatedAt": "2026-12-17T18:02:12.979Z",
+  "generatedAt": "2026-12-17T18:04:30.487Z",
   "demo": false,
   "strategyScope": "OMXS30_ONLY",
   "scopeAsOf": "2026-12-17",
@@ -3038,7 +3038,7 @@
         "priceType": "COMPLETED_DAILY_CLOSE",
         "asOf": "2026-12-17",
         "close": 3245.44,
-        "fetchedAt": "2026-12-17T18:02:12.938Z"
+        "fetchedAt": "2026-12-17T18:04:30.487Z"
       },
       "edge": {
         "expectancyR": 0,
@@ -5033,6 +5033,50 @@
         "asOf": "2026-12-17",
         "status": "RESEARCH_ONLY",
         "rejected": 0,
+        "breakout": {
+          "params": {
+            "lookback": 40,
+            "atrMult": 2.5,
+            "rrTarget": 1.5
+          },
+          "earlier": {
+            "n": 77,
+            "meanR": -0.2054,
+            "doubleCostR": -0.3273
+          },
+          "recent": {
+            "n": 40,
+            "meanR": -0.0959,
+            "doubleCostR": -0.2136
+          },
+          "forward": {
+            "n": 0,
+            "meanR": null,
+            "doubleCostR": null
+          }
+        },
+        "bollinger": {
+          "params": {
+            "bbMult": 1.5,
+            "atrMult": 2,
+            "rrTarget": 3
+          },
+          "earlier": {
+            "n": 73,
+            "meanR": -0.0559,
+            "doubleCostR": -0.1972
+          },
+          "recent": {
+            "n": 40,
+            "meanR": -0.1405,
+            "doubleCostR": -0.28
+          },
+          "forward": {
+            "n": 0,
+            "meanR": null,
+            "doubleCostR": null
+          }
+        },
         "earlier": {
           "n": 77,
           "meanR": -0.4215,
