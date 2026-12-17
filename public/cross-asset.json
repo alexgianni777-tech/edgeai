@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mode": "RESEARCH_ONLY",
-  "generatedAt": "2026-12-16T18:10:26.770Z",
+  "generatedAt": "2026-12-17T14:30:04.126Z",
   "membership": {
     "asOf": "2026-11-02",
     "reviewBefore": "2026-12-21",
@@ -18,23 +18,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 25728.48046875,
+      "close": 26252.6796875,
       "momentumPct": {
-        "sessions21": -7.92757,
-        "sessions63": -11.11271,
-        "sessions126": -14.1472
+        "sessions21": -3.47268,
+        "sessions63": -10.84763,
+        "sessions126": -11.52059
       },
-      "sma20": 26591.59258,
-      "sma50": 28101.94082,
-      "rsi14": 39.14514,
-      "atr14": 705.1263,
-      "atrPct": 2.74064,
+      "sma20": 26554.1376,
+      "sma50": 28002.505,
+      "rsi14": 44.12252,
+      "atr14": 699.81789,
+      "atrPct": 2.6657,
       "bollinger20": {
-        "upper": 27848.73862,
-        "middle": 26591.59258,
-        "lower": 25334.44653
+        "upper": 27804.788,
+        "middle": 26554.1376,
+        "lower": 25303.48719
       },
       "prior20High": 27749.349609375,
       "prior20Low": 24910.48046875,
@@ -51,25 +51,25 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 42.9379997253418,
+      "close": 41.38100051879883,
       "momentumPct": {
-        "sessions21": -12.42683,
-        "sessions63": -33.20993,
-        "sessions126": -38.57137
+        "sessions21": -11.55071,
+        "sessions63": -36.79395,
+        "sessions126": -41.46628
       },
-      "sma20": 43.6608,
-      "sma50": 50.08442,
-      "rsi14": 40.40202,
-      "atr14": 1.77019,
-      "atrPct": 4.12266,
+      "sma20": 43.36545,
+      "sma50": 49.68868,
+      "rsi14": 36.69771,
+      "atr14": 1.75496,
+      "atrPct": 4.24098,
       "bollinger20": {
-        "upper": 47.27518,
-        "middle": 43.6608,
-        "lower": 40.04642
+        "upper": 46.70057,
+        "middle": 43.36545,
+        "lower": 40.03033
       },
-      "prior20High": 47.83000183105469,
+      "prior20High": 47.6150016784668,
       "prior20Low": 40.051998138427734,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
@@ -84,25 +84,25 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 3738.10009765625,
+      "close": 3638.800048828125,
       "momentumPct": {
-        "sessions21": -3.81339,
-        "sessions63": -14.80114,
-        "sessions126": -14.1535
+        "sessions21": -5.5593,
+        "sessions63": -17.29436,
+        "sessions126": -16.94892
       },
-      "sma20": 3701.19,
-      "sma50": 3922.18,
-      "rsi14": 45.58965,
-      "atr14": 110.64882,
-      "atrPct": 2.96003,
+      "sma20": 3689.92001,
+      "sma50": 3911.214,
+      "rsi14": 39.22506,
+      "atr14": 110.27392,
+      "atrPct": 3.0305,
       "bollinger20": {
-        "upper": 3883.592,
-        "middle": 3701.19,
-        "lower": 3518.78801
+        "upper": 3857.92742,
+        "middle": 3689.92001,
+        "lower": 3521.9126
       },
-      "prior20High": 3904.300048828125,
+      "prior20High": 3894,
       "prior20Low": 3425.199951171875,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
@@ -117,26 +117,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 5.243500232696533,
+      "close": 5.222499847412109,
       "momentumPct": {
-        "sessions21": -13.75113,
-        "sessions63": -18.47158,
-        "sessions126": -19.19402
+        "sessions21": -12.92205,
+        "sessions63": -20.70903,
+        "sessions126": -19.42452
       },
-      "sma20": 5.511,
-      "sma50": 6.07548,
-      "rsi14": 30.81909,
-      "atr14": 0.12744,
-      "atrPct": 2.43053,
+      "sma20": 5.47333,
+      "sma50": 6.04804,
+      "rsi14": 30.25593,
+      "atr14": 0.12206,
+      "atrPct": 2.33712,
       "bollinger20": {
-        "upper": 5.83182,
-        "middle": 5.511,
-        "lower": 5.19018
+        "upper": 5.73912,
+        "middle": 5.47333,
+        "lower": 5.20753
       },
-      "prior20High": 6.051000118255615,
-      "prior20Low": 5.235000133514404,
+      "prior20High": 5.979499816894531,
+      "prior20Low": 5.190999984741211,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
     },
@@ -150,28 +150,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 83.16999816894531,
+      "close": 86.18000030517578,
       "momentumPct": {
-        "sessions21": -13.21995,
-        "sessions63": -21.4117,
-        "sessions126": 5.33181
+        "sessions21": -6.77196,
+        "sessions63": -17.78287,
+        "sessions126": 8.33438
       },
-      "sma20": 91.2025,
-      "sma50": 99.2622,
-      "rsi14": 28.91714,
-      "atr14": 3.5812,
-      "atrPct": 4.30588,
+      "sma20": 90.8545,
+      "sma50": 98.9742,
+      "rsi14": 37.27992,
+      "atr14": 3.58397,
+      "atrPct": 4.1587,
       "bollinger20": {
-        "upper": 98.20402,
-        "middle": 91.2025,
-        "lower": 84.20098
+        "upper": 98.12301,
+        "middle": 90.8545,
+        "lower": 83.58599
       },
       "prior20High": 98,
-      "prior20Low": 83.73999786376953,
+      "prior20Low": 82.5999984741211,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "name": "WTI",
@@ -183,26 +183,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 76.08000183105469,
+      "close": 78.33999633789062,
       "momentumPct": {
-        "sessions21": -14.09214,
-        "sessions63": -25.72488,
-        "sessions126": 0.03945
+        "sessions21": -8.60943,
+        "sessions63": -23.12826,
+        "sessions126": 2.01849
       },
-      "sma20": 82.3675,
-      "sma50": 89.8224,
-      "rsi14": 31.41003,
-      "atr14": 3.35795,
-      "atrPct": 4.41371,
+      "sma20": 81.984,
+      "sma50": 89.6004,
+      "rsi14": 37.90384,
+      "atr14": 3.34024,
+      "atrPct": 4.26377,
       "bollinger20": {
-        "upper": 87.98014,
-        "middle": 82.3675,
-        "lower": 76.75486
+        "upper": 87.59685,
+        "middle": 81.984,
+        "lower": 76.37115
       },
-      "prior20High": 89.48999786376953,
-      "prior20Low": 75.68000030517578,
+      "prior20High": 88.08999633789062,
+      "prior20Low": 75.56999969482422,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
     },
@@ -216,23 +216,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 3.8519999980926514,
+      "close": 3.8970000743865967,
       "momentumPct": {
-        "sessions21": 19.25697,
-        "sessions63": 33.24109,
-        "sessions126": 18.92559
+        "sessions21": 24.82383,
+        "sessions63": 34.33299,
+        "sessions126": 23.91097
       },
-      "sma20": 3.53285,
-      "sma50": 3.23302,
-      "rsi14": 63.27333,
-      "atr14": 0.20478,
-      "atrPct": 5.31627,
+      "sma20": 3.5673,
+      "sma50": 3.24868,
+      "rsi14": 64.45896,
+      "atr14": 0.20301,
+      "atrPct": 5.20945,
       "bollinger20": {
-        "upper": 4.01708,
-        "middle": 3.53285,
-        "lower": 3.04862
+        "upper": 4.05222,
+        "middle": 3.5673,
+        "lower": 3.08238
       },
       "prior20High": 4.099999904632568,
       "prior20Low": 3.052999973297119,
@@ -249,26 +249,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 327.67999267578125,
+      "close": 326.57000732421875,
       "momentumPct": {
-        "sessions21": -8.02481,
-        "sessions63": -1.42294,
-        "sessions126": 9.50408
+        "sessions21": -7.42956,
+        "sessions63": -3.09495,
+        "sessions126": 10.34634
       },
-      "sma20": 347.9235,
-      "sma50": 345.8456,
-      "rsi14": 33.08907,
-      "atr14": 7.35552,
-      "atrPct": 2.24473,
+      "sma20": 346.6565,
+      "sma50": 345.7044,
+      "rsi14": 32.40879,
+      "atr14": 7.20869,
+      "atrPct": 2.2074,
       "bollinger20": {
-        "upper": 363.21267,
-        "middle": 347.9235,
-        "lower": 332.63432
+        "upper": 364.4147,
+        "middle": 346.6565,
+        "lower": 328.8983
       },
       "prior20High": 359.5,
-      "prior20Low": 331.2799987792969,
+      "prior20Low": 327.6300048828125,
       "trend": "BELOW_SMA50",
       "structure": "BELOW_PRIOR_20_LOW"
     },
@@ -282,23 +282,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 180.1199951171875,
+      "close": 182.2100067138672,
       "momentumPct": {
-        "sessions21": -3.56569,
-        "sessions63": 7.52791,
-        "sessions126": 27.56374
+        "sessions21": -2.1376,
+        "sessions63": 9.81138,
+        "sessions126": 29.64993
       },
-      "sma20": 180.5835,
-      "sma50": 176.0701,
-      "rsi14": 49.37828,
-      "atr14": 6.15365,
-      "atrPct": 3.41642,
+      "sma20": 180.647,
+      "sma50": 176.5065,
+      "rsi14": 51.4761,
+      "atr14": 6.14339,
+      "atrPct": 3.3716,
       "bollinger20": {
-        "upper": 191.66601,
-        "middle": 180.5835,
-        "lower": 169.50099
+        "upper": 191.75148,
+        "middle": 180.647,
+        "lower": 169.54252
       },
       "prior20High": 191.55999755859375,
       "prior20Low": 166,
@@ -315,26 +315,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 198.1199951171875,
+      "close": 201.27999877929688,
       "momentumPct": {
-        "sessions21": -18.49597,
-        "sessions63": -20.91018,
-        "sessions126": -4.43759
+        "sessions21": -18.17886,
+        "sessions63": -20.33878,
+        "sessions126": 2.54738
       },
-      "sma20": 219.608,
-      "sma50": 235.555,
-      "rsi14": 29.99131,
-      "atr14": 8.96691,
-      "atrPct": 4.526,
+      "sma20": 217.8945,
+      "sma50": 234.8182,
+      "rsi14": 33.43102,
+      "atr14": 8.82356,
+      "atrPct": 4.38372,
       "bollinger20": {
-        "upper": 240.44987,
-        "middle": 219.608,
-        "lower": 198.76613
+        "upper": 238.84666,
+        "middle": 217.8945,
+        "lower": 196.94234
       },
-      "prior20High": 251.33999633789062,
-      "prior20Low": 197.4199981689453,
+      "prior20High": 243.6300048828125,
+      "prior20Low": 197.16000366210938,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
     },
@@ -348,23 +348,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 323.19000244140625,
+      "close": 339.239990234375,
       "momentumPct": {
-        "sessions21": -18.79036,
-        "sessions63": -10.73086,
-        "sessions126": -22.3101
+        "sessions21": -11.46489,
+        "sessions63": -6.45526,
+        "sessions126": -18.14695
       },
-      "sma20": 349.356,
-      "sma50": 381.8166,
-      "rsi14": 40.06139,
-      "atr14": 18.26286,
-      "atrPct": 5.65081,
+      "sma20": 347.1345,
+      "sma50": 380.1904,
+      "rsi14": 45.2882,
+      "atr14": 18.30623,
+      "atrPct": 5.39625,
       "bollinger20": {
-        "upper": 389.83275,
-        "middle": 349.356,
-        "lower": 308.87925
+        "upper": 384.5992,
+        "middle": 347.1345,
+        "lower": 309.66981
       },
       "prior20High": 395.45001220703125,
       "prior20Low": 300.25,
@@ -381,23 +381,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 300.7099914550781,
+      "close": 304.8900146484375,
       "momentumPct": {
-        "sessions21": -2.97487,
-        "sessions63": 10.07357,
-        "sessions126": 35.45495
+        "sessions21": -2.72468,
+        "sessions63": 11.9931,
+        "sessions126": 39.37192
       },
-      "sma20": 312.3385,
-      "sma50": 300.3836,
-      "rsi14": 41.17737,
-      "atr14": 6.43421,
-      "atrPct": 2.13967,
+      "sma20": 312.1685,
+      "sma50": 301.2342,
+      "rsi14": 45.91247,
+      "atr14": 6.76819,
+      "atrPct": 2.21988,
       "bollinger20": {
-        "upper": 326.40862,
-        "middle": 312.3385,
-        "lower": 298.26838
+        "upper": 326.50972,
+        "middle": 312.1685,
+        "lower": 297.82728
       },
       "prior20High": 327.2200012207031,
       "prior20Low": 298.6199951171875,
@@ -414,28 +414,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 216.8800048828125,
+      "close": 216.80999755859375,
       "momentumPct": {
-        "sessions21": -17.97898,
-        "sessions63": -1.55689,
-        "sessions126": 7.69689
+        "sessions21": -18.34821,
+        "sessions63": -0.83699,
+        "sessions126": 12.29605
       },
-      "sma20": 241.9665,
-      "sma50": 246.0484,
-      "rsi14": 31.26317,
-      "atr14": 9.57838,
-      "atrPct": 4.41644,
+      "sma20": 240.046,
+      "sma50": 245.759,
+      "rsi14": 31.22934,
+      "atr14": 9.45207,
+      "atrPct": 4.35961,
       "bollinger20": {
-        "upper": 262.38599,
-        "middle": 241.9665,
-        "lower": 221.54701
+        "upper": 262.26403,
+        "middle": 240.046,
+        "lower": 217.82797
       },
-      "prior20High": 270.82000732421875,
-      "prior20Low": 225.67999267578125,
+      "prior20High": 263.8299865722656,
+      "prior20Low": 216.1199951171875,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "AEP",
@@ -447,28 +447,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 121.0199966430664,
+      "close": 121.52999877929688,
       "momentumPct": {
-        "sessions21": -6.31676,
-        "sessions63": 0.27342,
-        "sessions126": -6.72833
+        "sessions21": -6.03835,
+        "sessions63": -0.074,
+        "sessions126": -5.25455
       },
-      "sma20": 126.444,
-      "sma50": 126.9534,
-      "rsi14": 35.69457,
-      "atr14": 2.61716,
-      "atrPct": 2.16259,
+      "sma20": 126.222,
+      "sma50": 126.9506,
+      "rsi14": 37.43245,
+      "atr14": 2.54308,
+      "atrPct": 2.09255,
       "bollinger20": {
-        "upper": 131.58821,
-        "middle": 126.444,
-        "lower": 121.29979
+        "upper": 131.79428,
+        "middle": 126.222,
+        "lower": 120.64972
       },
       "prior20High": 131.5500030517578,
-      "prior20Low": 121.08999633789062,
+      "prior20Low": 120.62000274658203,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "ALAB",
@@ -480,23 +480,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 187.8000030517578,
+      "close": 207.41000366210938,
       "momentumPct": {
-        "sessions21": -15.34058,
-        "sessions63": -30.23256,
-        "sessions126": -48.07995
+        "sessions21": 2.50569,
+        "sessions63": -29.34664,
+        "sessions126": -44.64343
       },
-      "sma20": 200.0825,
-      "sma50": 242.8434,
-      "rsi14": 43.08536,
-      "atr14": 20.49244,
-      "atrPct": 10.91184,
+      "sma20": 199.873,
+      "sma50": 239.1956,
+      "rsi14": 49.43932,
+      "atr14": 20.69676,
+      "atrPct": 9.97867,
       "bollinger20": {
-        "upper": 230.56242,
-        "middle": 200.0825,
-        "lower": 169.60258
+        "upper": 230.08985,
+        "middle": 199.873,
+        "lower": 169.65615
       },
       "prior20High": 240.0500030517578,
       "prior20Low": 167.13999938964844,
@@ -513,23 +513,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 166.35000610351562,
+      "close": 170.1199951171875,
       "momentumPct": {
-        "sessions21": 0.79375,
-        "sessions63": -30.50217,
-        "sessions126": -40.98971
+        "sessions21": 6.50473,
+        "sessions63": -30.70751,
+        "sessions126": -39.82739
       },
-      "sma20": 165.2565,
-      "sma50": 185.1842,
-      "rsi14": 43.69917,
-      "atr14": 8.08543,
-      "atrPct": 4.86049,
+      "sma20": 165.9375,
+      "sma50": 184.1078,
+      "rsi14": 47.71069,
+      "atr14": 7.97147,
+      "atrPct": 4.68579,
       "bollinger20": {
-        "upper": 185.70565,
-        "middle": 165.2565,
-        "lower": 144.80735
+        "upper": 186.0797,
+        "middle": 165.9375,
+        "lower": 145.7953
       },
       "prior20High": 184.02999877929688,
       "prior20Low": 143.39999389648438,
@@ -546,23 +546,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 290.1300048828125,
+      "close": 304.8999938964844,
       "momentumPct": {
-        "sessions21": -21.69231,
-        "sessions63": -30.15311,
-        "sessions126": -48.94145
+        "sessions21": -12.9479,
+        "sessions63": -26.95256,
+        "sessions126": -48.57654
       },
-      "sma20": 323.4815,
-      "sma50": 375.873,
-      "rsi14": 38.0762,
-      "atr14": 21.75652,
-      "atrPct": 7.49889,
+      "sma20": 321.265,
+      "sma50": 371.3656,
+      "rsi14": 42.47881,
+      "atr14": 21.60248,
+      "atrPct": 7.0851,
       "bollinger20": {
-        "upper": 360.3258,
-        "middle": 323.4815,
-        "lower": 286.6372
+        "upper": 356.96245,
+        "middle": 321.265,
+        "lower": 285.56755
       },
       "prior20High": 367.6300048828125,
       "prior20Low": 289.4700012207031,
@@ -579,23 +579,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 415.7900085449219,
+      "close": 454.45001220703125,
       "momentumPct": {
-        "sessions21": -22.14545,
-        "sessions63": -18.87024,
-        "sessions126": -18.03702
+        "sessions21": -9.88141,
+        "sessions63": -16.62845,
+        "sessions126": -11.32336
       },
-      "sma20": 443.6375,
-      "sma50": 502.862,
-      "rsi14": 43.03675,
-      "atr14": 35.61421,
-      "atrPct": 8.56543,
+      "sma20": 441.1895,
+      "sma50": 498.9626,
+      "rsi14": 49.61925,
+      "atr14": 36.25962,
+      "atrPct": 7.97879,
       "bollinger20": {
-        "upper": 513.10509,
-        "middle": 443.6375,
-        "lower": 374.16992
+        "upper": 505.30351,
+        "middle": 441.1895,
+        "lower": 377.07549
       },
       "prior20High": 555.010009765625,
       "prior20Low": 370.3999938964844,
@@ -612,23 +612,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 464.0799865722656,
+      "close": 466.9100036621094,
       "momentumPct": {
-        "sessions21": -0.34145,
-        "sessions63": 23.31074,
-        "sessions126": 33.41766
+        "sessions21": 0.99282,
+        "sessions63": 22.94223,
+        "sessions126": 36.65925
       },
-      "sma20": 467.41,
-      "sma50": 453.773,
-      "rsi14": 48.67446,
-      "atr14": 11.60414,
-      "atrPct": 2.50046,
+      "sma20": 467.859,
+      "sma50": 455.0592,
+      "rsi14": 50.45762,
+      "atr14": 11.66027,
+      "atrPct": 2.49733,
       "bollinger20": {
-        "upper": 496.55309,
-        "middle": 467.41,
-        "lower": 438.26691
+        "upper": 496.67895,
+        "middle": 467.859,
+        "lower": 439.03905
       },
       "prior20High": 488.5299987792969,
       "prior20Low": 434.510009765625,
@@ -645,23 +645,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 250.8699951171875,
+      "close": 250.2899932861328,
       "momentumPct": {
-        "sessions21": -5.9214,
-        "sessions63": 1.99625,
-        "sessions126": 1.97967
+        "sessions21": -2.89428,
+        "sessions63": -0.3583,
+        "sessions126": 5.38526
       },
-      "sma20": 255.5855,
-      "sma50": 256.516,
-      "rsi14": 45.52788,
-      "atr14": 8.49212,
-      "atrPct": 3.38507,
+      "sma20": 255.2055,
+      "sma50": 256.396,
+      "rsi14": 45.05309,
+      "atr14": 8.33126,
+      "atrPct": 3.32864,
       "bollinger20": {
-        "upper": 266.31602,
-        "middle": 255.5855,
-        "lower": 244.85498
+        "upper": 266.11938,
+        "middle": 255.2055,
+        "lower": 244.29162
       },
       "prior20High": 274,
       "prior20Low": 235.9600067138672,
@@ -678,23 +678,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 432.5400085449219,
+      "close": 448.2099914550781,
       "momentumPct": {
-        "sessions21": 5.72965,
-        "sessions63": 32.45346,
-        "sessions126": -16.04425
+        "sessions21": 7.94518,
+        "sessions63": 39.36878,
+        "sessions126": -6.5236
       },
-      "sma20": 405.4275,
-      "sma50": 341.984,
-      "rsi14": 61.34854,
-      "atr14": 25.05381,
-      "atrPct": 5.79225,
+      "sma20": 407.891,
+      "sma50": 345.3726,
+      "rsi14": 64.647,
+      "atr14": 25.54475,
+      "atrPct": 5.69928,
       "bollinger20": {
-        "upper": 458.54871,
-        "middle": 405.4275,
-        "lower": 352.30629
+        "upper": 464.06251,
+        "middle": 407.891,
+        "lower": 351.71949
       },
       "prior20High": 459.125,
       "prior20Low": 346.1700134277344,
@@ -711,23 +711,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 156.44000244140625,
+      "close": 170.7899932861328,
       "momentumPct": {
-        "sessions21": -17.89219,
-        "sessions63": -35.87999,
-        "sessions126": -60.52884
+        "sessions21": -2.4336,
+        "sessions63": -35.52661,
+        "sessions126": -59.22699
       },
-      "sma20": 165.914,
-      "sma50": 199.2732,
-      "rsi14": 41.69746,
-      "atr14": 13.4926,
-      "atrPct": 8.62477,
+      "sma20": 165.284,
+      "sma50": 196.6378,
+      "rsi14": 48.56587,
+      "atr14": 13.73384,
+      "atrPct": 8.04136,
       "bollinger20": {
-        "upper": 188.07296,
-        "middle": 165.914,
-        "lower": 143.75504
+        "upper": 186.09517,
+        "middle": 165.284,
+        "lower": 144.47283
       },
       "prior20High": 191.64999389648438,
       "prior20Low": 143.5500030517578,
@@ -744,25 +744,25 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 1271.989990234375,
+      "close": 1329.4599609375,
       "momentumPct": {
-        "sessions21": -14.92616,
-        "sessions63": -20.61078,
-        "sessions126": -29.48628
+        "sessions21": -5.49692,
+        "sessions63": -18.42153,
+        "sessions126": -28.82329
       },
-      "sma20": 1323.86248,
-      "sma50": 1492.23759,
-      "rsi14": 39.70913,
-      "atr14": 58.56902,
-      "atrPct": 4.60452,
+      "sma20": 1321.17998,
+      "sma50": 1482.14479,
+      "rsi14": 46.13831,
+      "atr14": 59.35409,
+      "atrPct": 4.46453,
       "bollinger20": {
-        "upper": 1402.85165,
-        "middle": 1323.86248,
-        "lower": 1244.87332
+        "upper": 1395.44113,
+        "middle": 1321.17998,
+        "lower": 1246.91883
       },
-      "prior20High": 1446.3599853515625,
+      "prior20High": 1443.719970703125,
       "prior20Low": 1235.0999755859375,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
@@ -777,23 +777,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 349.95001220703125,
+      "close": 360.67999267578125,
       "momentumPct": {
-        "sessions21": 0.84724,
-        "sessions63": 3.07502,
-        "sessions126": -7.1036
+        "sessions21": 8.18236,
+        "sessions63": 3.85258,
+        "sessions126": -8.20056
       },
-      "sma20": 327.62399,
-      "sma50": 334.2086,
-      "rsi14": 56.95825,
-      "atr14": 18.62158,
-      "atrPct": 5.32121,
+      "sma20": 328.57799,
+      "sma50": 333.906,
+      "rsi14": 60.13141,
+      "atr14": 18.6179,
+      "atrPct": 5.16189,
       "bollinger20": {
-        "upper": 363.83346,
-        "middle": 327.62399,
-        "lower": 291.41453
+        "upper": 367.1391,
+        "middle": 328.57799,
+        "lower": 290.01689
       },
       "prior20High": 369.260009765625,
       "prior20Low": 278,
@@ -810,23 +810,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 391.94000244140625,
+      "close": 391.2799987792969,
       "momentumPct": {
-        "sessions21": 24.25578,
-        "sessions63": -16.32723,
-        "sessions126": -9.97956
+        "sessions21": 27.68568,
+        "sessions63": -13.71996,
+        "sessions126": -7.50101
       },
-      "sma20": 354.1305,
-      "sma50": 375.118,
-      "rsi14": 57.70411,
-      "atr14": 21.17717,
-      "atrPct": 5.40317,
+      "sma20": 358.765,
+      "sma50": 374.5712,
+      "rsi14": 57.43669,
+      "atr14": 20.94666,
+      "atrPct": 5.35337,
       "bollinger20": {
-        "upper": 427.89466,
-        "middle": 354.1305,
-        "lower": 280.36634
+        "upper": 429.57676,
+        "middle": 358.765,
+        "lower": 287.95325
       },
       "prior20High": 411.0400085449219,
       "prior20Low": 289.69000244140625,
@@ -843,25 +843,25 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 146.50999450683594,
+      "close": 146.08999633789062,
       "momentumPct": {
-        "sessions21": -8.19025,
-        "sessions63": -14.52159,
-        "sessions126": -16.62304
+        "sessions21": -7.26211,
+        "sessions63": -14.32677,
+        "sessions126": -14.88085
       },
-      "sma20": 150.1165,
-      "sma50": 155.2934,
-      "rsi14": 41.91975,
-      "atr14": 5.9353,
-      "atrPct": 4.05112,
+      "sma20": 149.698,
+      "sma50": 155.0626,
+      "rsi14": 41.46739,
+      "atr14": 5.72207,
+      "atrPct": 3.91681,
       "bollinger20": {
-        "upper": 156.23714,
-        "middle": 150.1165,
-        "lower": 143.99586
+        "upper": 155.71722,
+        "middle": 149.698,
+        "lower": 143.67878
       },
-      "prior20High": 160.85000610351562,
+      "prior20High": 158.9199981689453,
       "prior20Low": 143.5500030517578,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
@@ -876,28 +876,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 43.619998931884766,
+      "close": 44.38999938964844,
       "momentumPct": {
-        "sessions21": -11.77184,
-        "sessions63": -22.54972,
-        "sessions126": -29.09623
+        "sessions21": -7.40509,
+        "sessions63": -21.53085,
+        "sessions126": -26.10288
       },
-      "sma20": 47.142,
-      "sma50": 50.8896,
-      "rsi14": 31.95401,
-      "atr14": 1.68747,
-      "atrPct": 3.86858,
+      "sma20": 46.9885,
+      "sma50": 50.6348,
+      "rsi14": 35.8472,
+      "atr14": 1.65694,
+      "atrPct": 3.73268,
       "bollinger20": {
-        "upper": 50.34612,
-        "middle": 47.142,
-        "lower": 43.93788
+        "upper": 50.40414,
+        "middle": 46.9885,
+        "lower": 43.57286
       },
       "prior20High": 49.91999816894531,
-      "prior20Low": 44.38999938964844,
+      "prior20Low": 43.34000015258789,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "CCEP",
@@ -909,23 +909,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
       "close": 117.29000091552734,
       "momentumPct": {
-        "sessions21": -1.07953,
-        "sessions63": 14.17307,
-        "sessions126": 18.18823
+        "sessions21": -1.59409,
+        "sessions63": 16.72969,
+        "sessions126": 20.76812
       },
-      "sma20": 118.391,
-      "sma50": 114.4246,
+      "sma20": 118.3345,
+      "sma50": 114.7362,
       "rsi14": 49.57008,
-      "atr14": 2.49615,
-      "atrPct": 2.12819,
+      "atr14": 2.49357,
+      "atrPct": 2.12599,
       "bollinger20": {
-        "upper": 122.72083,
-        "middle": 118.391,
-        "lower": 114.06117
+        "upper": 122.69075,
+        "middle": 118.3345,
+        "lower": 113.97825
       },
       "prior20High": 123.0199966430664,
       "prior20Low": 114.01000213623047,
@@ -942,23 +942,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 302.260009765625,
+      "close": 307.2300109863281,
       "momentumPct": {
-        "sessions21": -6.42395,
-        "sessions63": 7.98857,
-        "sessions126": -22.06781
+        "sessions21": -0.71098,
+        "sessions63": 9.42798,
+        "sessions126": -21.1422
       },
-      "sma20": 301.919,
-      "sma50": 319.3062,
-      "rsi14": 47.13932,
-      "atr14": 13.67081,
-      "atrPct": 4.52286,
+      "sma20": 301.932,
+      "sma50": 318.2598,
+      "rsi14": 49.7555,
+      "atr14": 13.58932,
+      "atrPct": 4.42318,
       "bollinger20": {
-        "upper": 316.83646,
-        "middle": 301.919,
-        "lower": 287.00154
+        "upper": 316.86749,
+        "middle": 301.932,
+        "lower": 286.99652
       },
       "prior20High": 319.8299865722656,
       "prior20Low": 278.0899963378906,
@@ -975,25 +975,25 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 242.27999877929688,
+      "close": 252,
       "momentumPct": {
-        "sessions21": -13.53319,
-        "sessions63": -6.64663,
-        "sessions126": -9.59702
+        "sessions21": -9.29379,
+        "sessions63": -4.10958,
+        "sessions126": -5.67804
       },
-      "sma20": 245.9375,
-      "sma50": 260.6074,
-      "rsi14": 46.5544,
-      "atr14": 12.02958,
-      "atrPct": 4.96516,
+      "sma20": 245.134,
+      "sma50": 259.6394,
+      "rsi14": 51.40393,
+      "atr14": 11.96747,
+      "atrPct": 4.749,
       "bollinger20": {
-        "upper": 268.1489,
-        "middle": 245.9375,
-        "lower": 223.7261
+        "upper": 265.13763,
+        "middle": 245.134,
+        "lower": 225.13037
       },
-      "prior20High": 280.6700134277344,
+      "prior20High": 279.8500061035156,
       "prior20Low": 225.42999267578125,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
@@ -1008,23 +1008,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 25.790000915527344,
+      "close": 25.59000015258789,
       "momentumPct": {
-        "sessions21": 2.50398,
-        "sessions63": 8.681,
-        "sessions126": 9.00254
+        "sessions21": -0.03906,
+        "sessions63": 11.69795,
+        "sessions126": 12.78096
       },
-      "sma20": 25.601,
-      "sma50": 23.9412,
-      "rsi14": 54.21087,
-      "atr14": 0.86931,
-      "atrPct": 3.37074,
+      "sma20": 25.615,
+      "sma50": 24.0218,
+      "rsi14": 52.40606,
+      "atr14": 0.86794,
+      "atrPct": 3.3917,
       "bollinger20": {
-        "upper": 27.09954,
-        "middle": 25.601,
-        "lower": 24.10246
+        "upper": 27.10763,
+        "middle": 25.615,
+        "lower": 24.12237
       },
       "prior20High": 27.690000534057617,
       "prior20Low": 24.290000915527344,
@@ -1041,28 +1041,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 1011.8099975585938,
+      "close": 1013.510009765625,
       "momentumPct": {
-        "sessions21": -8.53364,
-        "sessions63": 13.21078,
-        "sessions126": 2.54693
+        "sessions21": -8.99941,
+        "sessions63": 13.37689,
+        "sessions126": 4.96277
       },
-      "sma20": 1082.58551,
-      "sma50": 1040.871,
-      "rsi14": 32.41136,
-      "atr14": 19.5236,
-      "atrPct": 1.92957,
+      "sma20": 1077.75701,
+      "sma50": 1042.4276,
+      "rsi14": 33.17595,
+      "atr14": 19.75192,
+      "atrPct": 1.94886,
       "bollinger20": {
-        "upper": 1130.61354,
-        "middle": 1082.58551,
-        "lower": 1034.55747
+        "upper": 1132.67996,
+        "middle": 1077.75701,
+        "lower": 1022.83406
       },
       "prior20High": 1123.6700439453125,
-      "prior20Low": 1031,
+      "prior20Low": 1011.6400146484375,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "CPRT",
@@ -1074,23 +1074,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 32.72999954223633,
+      "close": 32.84000015258789,
       "momentumPct": {
-        "sessions21": 2.82752,
-        "sessions63": 6.19727,
-        "sessions126": 6.47365
+        "sessions21": 2.36907,
+        "sessions63": 10.72151,
+        "sessions126": 11.24661
       },
-      "sma20": 31.074,
-      "sma50": 30.1012,
-      "rsi14": 60.539,
-      "atr14": 1.12598,
-      "atrPct": 3.44022,
+      "sma20": 31.1435,
+      "sma50": 30.2216,
+      "rsi14": 61.04801,
+      "atr14": 1.12198,
+      "atrPct": 3.41652,
       "bollinger20": {
-        "upper": 34.17888,
-        "middle": 31.074,
-        "lower": 27.96912
+        "upper": 34.33982,
+        "middle": 31.1435,
+        "lower": 27.94718
       },
       "prior20High": 33.43000030517578,
       "prior20Low": 27.68000030517578,
@@ -1107,23 +1107,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 231.75,
+      "close": 235.1300048828125,
       "momentumPct": {
-        "sessions21": 2.26821,
-        "sessions63": -3.9816,
-        "sessions126": 36.42585
+        "sessions21": 5.34026,
+        "sessions63": -4.30199,
+        "sessions126": 37.71231
       },
-      "sma20": 234.818,
-      "sma50": 240.9454,
-      "rsi14": 47.6478,
-      "atr14": 16.09022,
-      "atrPct": 6.94292,
+      "sma20": 235.5955,
+      "sma50": 240.0708,
+      "rsi14": 49.12341,
+      "atr14": 15.72163,
+      "atrPct": 6.68636,
       "bollinger20": {
-        "upper": 268.88853,
-        "middle": 234.818,
-        "lower": 200.74747
+        "upper": 268.94161,
+        "middle": 235.5955,
+        "lower": 202.24939
       },
       "prior20High": 278.3699951171875,
       "prior20Low": 194.6999969482422,
@@ -1140,23 +1140,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 41.2400016784668,
+      "close": 47.15999984741211,
       "momentumPct": {
-        "sessions21": -22.37907,
-        "sessions63": -50.52189,
-        "sessions126": -64.76117
+        "sessions21": -5.45309,
+        "sessions63": -40.96144,
+        "sessions126": -59.06605
       },
-      "sma20": 45.79825,
-      "sma50": 55.2878,
-      "rsi14": 40.66051,
-      "atr14": 5.1268,
-      "atrPct": 12.43162,
+      "sma20": 45.66175,
+      "sma50": 54.3966,
+      "rsi14": 48.55488,
+      "atr14": 5.2056,
+      "atrPct": 11.03817,
       "bollinger20": {
-        "upper": 54.00216,
-        "middle": 45.79825,
-        "lower": 37.59434
+        "upper": 53.67749,
+        "middle": 45.66175,
+        "lower": 37.64601
       },
       "prior20High": 56.93000030517578,
       "prior20Low": 37.400001525878906,
@@ -1173,23 +1173,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 118.44000244140625,
+      "close": 120.1500015258789,
       "momentumPct": {
-        "sessions21": 23.8394,
-        "sessions63": 9.93132,
-        "sessions126": -0.94505
+        "sessions21": 27.11596,
+        "sessions63": 8.98948,
+        "sessions126": 2.40348
       },
-      "sma20": 104.938,
-      "sma50": 105.8604,
-      "rsi14": 66.13159,
-      "atr14": 4.77727,
-      "atrPct": 4.03349,
+      "sma20": 106.19,
+      "sma50": 105.9046,
+      "rsi14": 67.78201,
+      "atr14": 4.74818,
+      "atrPct": 3.95187,
       "bollinger20": {
-        "upper": 125.0543,
-        "middle": 104.938,
-        "lower": 84.8217
+        "upper": 126.81423,
+        "middle": 106.19,
+        "lower": 85.56577
       },
       "prior20High": 124.48999786376953,
       "prior20Low": 89.98999786376953,
@@ -1206,26 +1206,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 47.0099983215332,
+      "close": 46.81999969482422,
       "momentumPct": {
-        "sessions21": -9.683,
-        "sessions63": -1.85804,
-        "sessions126": 0.23453
+        "sessions21": -10.01345,
+        "sessions63": -2.2547,
+        "sessions126": 2.74303
       },
-      "sma20": 50.4285,
-      "sma50": 50.1906,
-      "rsi14": 31.76138,
-      "atr14": 1.18487,
-      "atrPct": 2.52046,
+      "sma20": 50.2125,
+      "sma50": 50.177,
+      "rsi14": 31.08082,
+      "atr14": 1.15523,
+      "atrPct": 2.46739,
       "bollinger20": {
-        "upper": 53.63783,
-        "middle": 50.4285,
-        "lower": 47.21917
+        "upper": 53.76443,
+        "middle": 50.2125,
+        "lower": 46.66057
       },
       "prior20High": 53.310001373291016,
-      "prior20Low": 47.650001525878906,
+      "prior20Low": 46.970001220703125,
       "trend": "BELOW_SMA50",
       "structure": "BELOW_PRIOR_20_LOW"
     },
@@ -1239,23 +1239,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 216.52999877929688,
+      "close": 217.58999633789062,
       "momentumPct": {
-        "sessions21": -4.29191,
-        "sessions63": 8.5581,
-        "sessions126": 22.53409
+        "sessions21": -2.93095,
+        "sessions63": 9.91614,
+        "sessions126": 28.26574
       },
-      "sma20": 222.478,
-      "sma50": 219.2442,
-      "rsi14": 42.89577,
-      "atr14": 4.91371,
-      "atrPct": 2.2693,
+      "sma20": 222.2475,
+      "sma50": 219.6768,
+      "rsi14": 44.63706,
+      "atr14": 4.92059,
+      "atrPct": 2.2614,
       "bollinger20": {
-        "upper": 228.47353,
-        "middle": 222.478,
-        "lower": 216.48246
+        "upper": 228.61122,
+        "middle": 222.2475,
+        "lower": 215.88377
       },
       "prior20High": 229.07000732421875,
       "prior20Low": 214.5399932861328,
@@ -1272,23 +1272,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 167.8800048828125,
+      "close": 166.05999755859375,
       "momentumPct": {
-        "sessions21": -2.11649,
-        "sessions63": -14.67778,
-        "sessions126": -1.26448
+        "sessions21": -2.19107,
+        "sessions63": -14.64844,
+        "sessions126": 0.24145
       },
-      "sma20": 168.11375,
-      "sma50": 177.4649,
-      "rsi14": 45.8841,
-      "atr14": 8.03477,
-      "atrPct": 4.78602,
+      "sma20": 168.17125,
+      "sma50": 176.9137,
+      "rsi14": 44.42762,
+      "atr14": 7.74158,
+      "atrPct": 4.66191,
       "bollinger20": {
-        "upper": 181.11978,
-        "middle": 168.11375,
-        "lower": 155.10772
+        "upper": 181.1302,
+        "middle": 168.17125,
+        "lower": 155.2123
       },
       "prior20High": 181.77000427246094,
       "prior20Low": 151.58799743652344,
@@ -1305,23 +1305,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 187.02999877929688,
+      "close": 186.3000030517578,
       "momentumPct": {
-        "sessions21": 1.55842,
-        "sessions63": -18.96096,
-        "sessions126": -19.07317
+        "sessions21": 7.77508,
+        "sessions63": -21.05932,
+        "sessions126": -17.79553
       },
-      "sma20": 174.323,
-      "sma50": 213.5428,
-      "rsi14": 50.24279,
-      "atr14": 13.5427,
-      "atrPct": 7.24093,
+      "sma20": 175.379,
+      "sma50": 211.704,
+      "rsi14": 49.90151,
+      "atr14": 13.47822,
+      "atrPct": 7.23469,
       "bollinger20": {
-        "upper": 195.36681,
-        "middle": 174.323,
-        "lower": 153.27919
+        "upper": 196.6005,
+        "middle": 175.379,
+        "lower": 154.1575
       },
       "prior20High": 198.8000030517578,
       "prior20Low": 149.83999633789062,
@@ -1338,23 +1338,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 76.76000213623047,
+      "close": 77.87000274658203,
       "momentumPct": {
-        "sessions21": -7.88431,
-        "sessions63": -12.11357,
-        "sessions126": 4.92072
+        "sessions21": -4.58277,
+        "sessions63": -11.44092,
+        "sessions126": 9.32191
       },
-      "sma20": 79.888,
-      "sma50": 81.5226,
-      "rsi14": 43.99727,
-      "atr14": 3.25228,
-      "atrPct": 4.23694,
+      "sma20": 79.6795,
+      "sma50": 81.4122,
+      "rsi14": 46.38572,
+      "atr14": 3.24497,
+      "atrPct": 4.16717,
       "bollinger20": {
-        "upper": 88.02601,
-        "middle": 79.888,
-        "lower": 71.74999
+        "upper": 87.79995,
+        "middle": 79.6795,
+        "lower": 71.55905
       },
       "prior20High": 86.19000244140625,
       "prior20Low": 70.04000091552734,
@@ -1371,28 +1371,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 42.79999923706055,
+      "close": 42.790000915527344,
       "momentumPct": {
-        "sessions21": -7.45946,
-        "sessions63": 0.84826,
-        "sessions126": -8.13479
+        "sessions21": -7.89926,
+        "sessions63": 0.35179,
+        "sessions126": -6.0799
       },
-      "sma20": 45.453,
-      "sma50": 44.7616,
-      "rsi14": 28.18728,
-      "atr14": 0.76147,
-      "atrPct": 1.77913,
+      "sma20": 45.2995,
+      "sma50": 44.7838,
+      "rsi14": 28.13238,
+      "atr14": 0.76136,
+      "atrPct": 1.7793,
       "bollinger20": {
-        "upper": 47.57081,
-        "middle": 45.453,
-        "lower": 43.33519
+        "upper": 47.70284,
+        "middle": 45.2995,
+        "lower": 42.89616
       },
       "prior20High": 46.900001525878906,
-      "prior20Low": 43.2599983215332,
+      "prior20Low": 42.68000030517578,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "FANG",
@@ -1404,28 +1404,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 162.85000610351562,
+      "close": 162.58999633789062,
       "momentumPct": {
-        "sessions21": -11.93965,
-        "sessions63": -16.2897,
-        "sessions126": -13.43291
+        "sessions21": -8.35354,
+        "sessions63": -17.44186,
+        "sessions126": -12.34095
       },
-      "sma20": 177.982,
-      "sma50": 187.2826,
-      "rsi14": 29.06128,
-      "atr14": 5.54556,
-      "atrPct": 3.40532,
+      "sma20": 177.258,
+      "sma50": 186.8348,
+      "rsi14": 28.87751,
+      "atr14": 5.38016,
+      "atrPct": 3.30904,
       "bollinger20": {
-        "upper": 190.45185,
-        "middle": 177.982,
-        "lower": 165.51215
+        "upper": 191.42193,
+        "middle": 177.258,
+        "lower": 163.09407
       },
       "prior20High": 192.24000549316406,
-      "prior20Low": 165.69000244140625,
+      "prior20Low": 161.74000549316406,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "FAST",
@@ -1437,25 +1437,25 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 51.31999969482422,
+      "close": 51.2400016784668,
       "momentumPct": {
-        "sessions21": -7.01214,
-        "sessions63": 4.67061,
-        "sessions126": 11.44408
+        "sessions21": -7.02232,
+        "sessions63": 4.1887,
+        "sessions126": 14.17112
       },
-      "sma20": 52.822,
-      "sma50": 52.582,
-      "rsi14": 41.91463,
-      "atr14": 1.22492,
-      "atrPct": 2.38682,
+      "sma20": 52.6665,
+      "sma50": 52.5906,
+      "rsi14": 41.54058,
+      "atr14": 1.20671,
+      "atrPct": 2.35501,
       "bollinger20": {
-        "upper": 54.7427,
-        "middle": 52.822,
-        "lower": 50.9013
+        "upper": 54.5707,
+        "middle": 52.6665,
+        "lower": 50.7623
       },
-      "prior20High": 55.709999084472656,
+      "prior20High": 55.529998779296875,
       "prior20Low": 50.529998779296875,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
@@ -1470,23 +1470,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 61.150001525878906,
+      "close": 61.58000183105469,
       "momentumPct": {
-        "sessions21": -0.85927,
-        "sessions63": 10.93977,
-        "sessions126": -12.12817
+        "sessions21": -0.29145,
+        "sessions63": 12.6807,
+        "sessions126": -10.40303
       },
-      "sma20": 60.531,
-      "sma50": 56.8261,
-      "rsi14": 55.33408,
-      "atr14": 1.48432,
-      "atrPct": 2.42733,
+      "sma20": 60.567,
+      "sma50": 57.0285,
+      "rsi14": 56.8968,
+      "atr14": 1.47829,
+      "atrPct": 2.40061,
       "bollinger20": {
-        "upper": 63.08374,
-        "middle": 60.531,
-        "lower": 57.97826
+        "upper": 63.15731,
+        "middle": 60.567,
+        "lower": 57.97669
       },
       "prior20High": 62.970001220703125,
       "prior20Low": 57.1150016784668,
@@ -1503,23 +1503,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 171.60000610351562,
+      "close": 174.1300048828125,
       "momentumPct": {
-        "sessions21": 34.88446,
-        "sessions63": -0.09897,
-        "sessions126": 16.71881
+        "sessions21": 41.25903,
+        "sessions63": 0.89814,
+        "sessions126": 20.80616
       },
-      "sma20": 152.2095,
-      "sma50": 155.873,
-      "rsi14": 59.88146,
-      "atr14": 9.92318,
-      "atrPct": 5.78274,
+      "sma20": 154.691,
+      "sma50": 155.5302,
+      "rsi14": 61.16631,
+      "atr14": 9.75867,
+      "atrPct": 5.60424,
       "bollinger20": {
-        "upper": 192.04867,
-        "middle": 152.2095,
-        "lower": 112.37033
+        "upper": 193.48619,
+        "middle": 154.691,
+        "lower": 115.89581
       },
       "prior20High": 186.3699951171875,
       "prior20Low": 120.5,
@@ -1536,28 +1536,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 75.91999816894531,
+      "close": 77.18000030517578,
       "momentumPct": {
-        "sessions21": -8.55215,
-        "sessions63": 19.57788,
-        "sessions126": 20.06959
+        "sessions21": -6.96721,
+        "sessions63": 19.76104,
+        "sessions126": 26.21422
       },
-      "sma20": 81.6565,
-      "sma50": 77.4294,
-      "rsi14": 36.92072,
-      "atr14": 2.09505,
-      "atrPct": 2.75955,
+      "sma20": 81.4235,
+      "sma50": 77.6776,
+      "rsi14": 41.5481,
+      "atr14": 2.15112,
+      "atrPct": 2.78715,
       "bollinger20": {
-        "upper": 86.70768,
-        "middle": 81.6565,
-        "lower": 76.60532
+        "upper": 86.83629,
+        "middle": 81.4235,
+        "lower": 76.01071
       },
       "prior20High": 85.31700134277344,
-      "prior20Low": 76.29000091552734,
+      "prior20Low": 75.80000305175781,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "GILD",
@@ -1569,28 +1569,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 154.42999267578125,
+      "close": 155.24000549316406,
       "momentumPct": {
-        "sessions21": -8.12114,
-        "sessions63": 4.57069,
-        "sessions126": 21.3786
+        "sessions21": -7.36364,
+        "sessions63": 2.8829,
+        "sessions126": 23.74652
       },
-      "sma20": 170.574,
-      "sma50": 164.3238,
-      "rsi14": 30.11218,
-      "atr14": 4.41853,
-      "atrPct": 2.86118,
+      "sma20": 169.823,
+      "sma50": 164.544,
+      "rsi14": 31.75791,
+      "atr14": 4.47149,
+      "atrPct": 2.88037,
       "bollinger20": {
-        "upper": 182.01068,
-        "middle": 170.574,
-        "lower": 159.13732
+        "upper": 183.07246,
+        "middle": 169.823,
+        "lower": 156.57354
       },
       "prior20High": 179.67999267578125,
-      "prior20Low": 158.52999877929688,
+      "prior20Low": 154.32000732421875,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "GOOG",
@@ -1602,28 +1602,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 258.9200134277344,
+      "close": 261.9599914550781,
       "momentumPct": {
-        "sessions21": -11.48639,
-        "sessions63": -23.70343,
-        "sessions126": -30.22905
+        "sessions21": -6.86198,
+        "sessions63": -23.77793,
+        "sessions126": -27.65535
       },
-      "sma20": 276.772,
-      "sma50": 298.861,
-      "rsi14": 33.07017,
-      "atr14": 9.72835,
-      "atrPct": 3.75728,
+      "sma20": 275.99,
+      "sma50": 297.2084,
+      "rsi14": 35.94765,
+      "atr14": 9.53312,
+      "atrPct": 3.63915,
       "bollinger20": {
-        "upper": 296.52693,
-        "middle": 276.772,
-        "lower": 257.01707
+        "upper": 296.76386,
+        "middle": 275.99,
+        "lower": 255.21614
       },
       "prior20High": 298.1499938964844,
-      "prior20Low": 259.0799865722656,
+      "prior20Low": 258.80999755859375,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "GOOGL",
@@ -1635,23 +1635,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 262.57000732421875,
+      "close": 266,
       "momentumPct": {
-        "sessions21": -11.22493,
-        "sessions63": -23.41995,
-        "sessions126": -29.65305
+        "sessions21": -6.24559,
+        "sessions63": -23.41577,
+        "sessions126": -26.88089
       },
-      "sma20": 279.925,
-      "sma50": 301.8526,
-      "rsi14": 34.0806,
-      "atr14": 10.0744,
-      "atrPct": 3.83684,
+      "sma20": 279.215,
+      "sma50": 300.219,
+      "rsi14": 37.13338,
+      "atr14": 9.90908,
+      "atrPct": 3.72522,
       "bollinger20": {
-        "upper": 300.14587,
-        "middle": 279.925,
-        "lower": 259.70414
+        "upper": 300.32502,
+        "middle": 279.215,
+        "lower": 258.10498
       },
       "prior20High": 301.67999267578125,
       "prior20Low": 262.07000732421875,
@@ -1668,23 +1668,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 217.27999877929688,
+      "close": 215.94000244140625,
       "momentumPct": {
-        "sessions21": -2.32851,
-        "sessions63": 4.63257,
-        "sessions126": -9.72309
+        "sessions21": -0.92223,
+        "sessions63": 4.57649,
+        "sessions126": -9.93448
       },
-      "sma20": 226.752,
-      "sma50": 221.059,
-      "rsi14": 41.01763,
-      "atr14": 6.39054,
-      "atrPct": 2.94115,
+      "sma20": 226.601,
+      "sma50": 221.1204,
+      "rsi14": 39.87931,
+      "atr14": 6.24193,
+      "atrPct": 2.89058,
       "bollinger20": {
-        "upper": 240.13559,
-        "middle": 226.752,
-        "lower": 213.36841
+        "upper": 240.3947,
+        "middle": 226.601,
+        "lower": 212.8073
       },
       "prior20High": 238.4499969482422,
       "prior20Low": 211.5800018310547,
@@ -1701,23 +1701,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 163.1199951171875,
+      "close": 166.47999572753906,
       "momentumPct": {
-        "sessions21": -1.14538,
-        "sessions63": -0.64563,
-        "sessions126": -39.574
+        "sessions21": 1.90989,
+        "sessions63": -0.38892,
+        "sessions126": -38.32932
       },
-      "sma20": 162.493,
-      "sma50": 161.6862,
-      "rsi14": 49.93507,
-      "atr14": 6.93049,
-      "atrPct": 4.24871,
+      "sma20": 162.785,
+      "sma50": 161.868,
+      "rsi14": 53.23605,
+      "atr14": 6.93617,
+      "atrPct": 4.16637,
       "bollinger20": {
-        "upper": 173.95483,
-        "middle": 162.493,
-        "lower": 151.03117
+        "upper": 174.3403,
+        "middle": 162.785,
+        "lower": 151.2297
       },
       "prior20High": 175.4199981689453,
       "prior20Low": 149.97000122070312,
@@ -1734,23 +1734,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 690.5499877929688,
+      "close": 699.0700073242188,
       "momentumPct": {
-        "sessions21": -1.94255,
-        "sessions63": 34.44765,
-        "sessions126": 20.51483
+        "sessions21": -0.22551,
+        "sessions63": 38.02519,
+        "sessions126": 28.01369
       },
-      "sma20": 705.8425,
-      "sma50": 641.2908,
-      "rsi14": 50.57371,
-      "atr14": 18.63781,
-      "atrPct": 2.69898,
+      "sma20": 706.28401,
+      "sma50": 644.964,
+      "rsi14": 53.81381,
+      "atr14": 18.53297,
+      "atrPct": 2.65109,
       "bollinger20": {
-        "upper": 732.66901,
-        "middle": 705.8425,
-        "lower": 679.016
+        "upper": 732.34868,
+        "middle": 706.28401,
+        "lower": 680.21933
       },
       "prior20High": 734.1300048828125,
       "prior20Low": 672.719970703125,
@@ -1767,23 +1767,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 51.31999969482422,
+      "close": 53.650001525878906,
       "momentumPct": {
-        "sessions21": -13.97922,
-        "sessions63": -49.21326,
-        "sessions126": -56.15549
+        "sessions21": -3.28105,
+        "sessions63": -50.68934,
+        "sessions126": -55.69777
       },
-      "sma20": 56.3315,
-      "sma50": 71.6376,
-      "rsi14": 37.41901,
-      "atr14": 4.17616,
-      "atrPct": 8.13749,
+      "sma20": 56.2555,
+      "sma50": 70.4606,
+      "rsi14": 41.22596,
+      "atr14": 4.10572,
+      "atrPct": 7.65279,
       "bollinger20": {
-        "upper": 63.00047,
-        "middle": 56.3315,
-        "lower": 49.66253
+        "upper": 63.00979,
+        "middle": 56.2555,
+        "lower": 49.50121
       },
       "prior20High": 63.91999816894531,
       "prior20Low": 49.15999984741211,
@@ -1800,25 +1800,25 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 273,
+      "close": 269.8900146484375,
       "momentumPct": {
-        "sessions21": -20.10536,
-        "sessions63": -14.18603,
-        "sessions126": -2.84351
+        "sessions21": -21.89778,
+        "sessions63": -13.80896,
+        "sessions126": 0.30104
       },
-      "sma20": 281.5025,
-      "sma50": 311.1818,
-      "rsi14": 36.31744,
-      "atr14": 12.4907,
-      "atrPct": 4.57535,
+      "sma20": 278.9575,
+      "sma50": 310.7834,
+      "rsi14": 34.72752,
+      "atr14": 12.22493,
+      "atrPct": 4.5296,
       "bollinger20": {
-        "upper": 310.54645,
-        "middle": 281.5025,
-        "lower": 252.45855
+        "upper": 302.10725,
+        "middle": 278.9575,
+        "lower": 255.80775
       },
-      "prior20High": 351.3900146484375,
+      "prior20High": 341.5,
       "prior20Low": 263.1300048828125,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
@@ -1833,25 +1833,25 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 401.7900085449219,
+      "close": 407.1700134277344,
       "momentumPct": {
-        "sessions21": -9.42311,
-        "sessions63": 5.10084,
-        "sessions126": -3.66365
+        "sessions21": -6.98572,
+        "sessions63": 6.16103,
+        "sessions126": 1.24074
       },
-      "sma20": 416.892,
-      "sma50": 430.0258,
-      "rsi14": 41.17308,
-      "atr14": 13.93846,
-      "atrPct": 3.46909,
+      "sma20": 415.724,
+      "sma50": 430.074,
+      "rsi14": 44.07592,
+      "atr14": 13.80928,
+      "atrPct": 3.39153,
       "bollinger20": {
-        "upper": 438.69229,
-        "middle": 416.892,
-        "lower": 395.09171
+        "upper": 436.97254,
+        "middle": 415.724,
+        "lower": 394.47547
       },
-      "prior20High": 446.20001220703125,
+      "prior20High": 441.2900085449219,
       "prior20Low": 394.4700012207031,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
@@ -1866,28 +1866,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 32.29999923706055,
+      "close": 32.33000183105469,
       "momentumPct": {
-        "sessions21": -11.11723,
-        "sessions63": 1.57233,
-        "sessions126": 0.9375
+        "sessions21": -9.13434,
+        "sessions63": 2.86351,
+        "sessions126": 4.66171
       },
-      "sma20": 34.4995,
-      "sma50": 34.667,
-      "rsi14": 33.99351,
-      "atr14": 1.03515,
-      "atrPct": 3.20479,
+      "sma20": 34.3765,
+      "sma50": 34.691,
+      "rsi14": 34.29195,
+      "atr14": 1.01478,
+      "atrPct": 3.13882,
       "bollinger20": {
-        "upper": 36.40821,
-        "middle": 34.4995,
-        "lower": 32.59079
+        "upper": 36.4995,
+        "middle": 34.3765,
+        "lower": 32.2535
       },
-      "prior20High": 36.91999816894531,
-      "prior20Low": 32.7400016784668,
+      "prior20High": 36.2400016784668,
+      "prior20Low": 32.040000915527344,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "KLAC",
@@ -1899,23 +1899,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 132.7100067138672,
+      "close": 140.91000366210938,
       "momentumPct": {
-        "sessions21": -12.87421,
-        "sessions63": -20.70387,
-        "sessions126": -44.08208
+        "sessions21": -2.11865,
+        "sessions63": -16.61143,
+        "sessions126": -40.97516
       },
-      "sma20": 141.3865,
-      "sma50": 154.5156,
-      "rsi14": 42.0118,
-      "atr14": 9.18605,
-      "atrPct": 6.9219,
+      "sma20": 141.204,
+      "sma50": 153.3846,
+      "rsi14": 47.54744,
+      "atr14": 9.27205,
+      "atrPct": 6.58012,
       "bollinger20": {
-        "upper": 154.62991,
-        "middle": 141.3865,
-        "lower": 128.14309
+        "upper": 154.36781,
+        "middle": 141.204,
+        "lower": 128.04019
       },
       "prior20High": 156.89999389648438,
       "prior20Low": 122.38999938964844,
@@ -1932,28 +1932,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 487.8800048828125,
+      "close": 487.9100036621094,
       "momentumPct": {
-        "sessions21": -7.25773,
-        "sessions63": 5.58117,
-        "sessions126": -5.84557
+        "sessions21": -6.79135,
+        "sessions63": 6.41904,
+        "sessions126": -5.4163
       },
-      "sma20": 516.315,
-      "sma50": 510.5896,
-      "rsi14": 32.15973,
-      "atr14": 9.64994,
-      "atrPct": 1.97793,
+      "sma20": 514.955,
+      "sma50": 510.5488,
+      "rsi14": 32.1883,
+      "atr14": 9.77352,
+      "atrPct": 2.00314,
       "bollinger20": {
-        "upper": 538.58345,
-        "middle": 516.315,
-        "lower": 494.04654
+        "upper": 540.44154,
+        "middle": 514.955,
+        "lower": 489.46845
       },
       "prior20High": 533.9400024414062,
-      "prior20Low": 500.260009765625,
+      "prior20Low": 487.7200012207031,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "LITE",
@@ -1965,23 +1965,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 585.280029296875,
+      "close": 630.4400024414062,
       "momentumPct": {
-        "sessions21": -1.9007,
-        "sessions63": -36.34109,
-        "sessions126": -33.13836
+        "sessions21": 15.4652,
+        "sessions63": -29.45021,
+        "sessions126": -27.53396
       },
-      "sma20": 550.91,
-      "sma50": 699.9915,
-      "rsi14": 48.23761,
-      "atr14": 51.54846,
-      "atrPct": 8.80749,
+      "sma20": 554.4335,
+      "sma50": 689.9323,
+      "rsi14": 53.7485,
+      "atr14": 51.52571,
+      "atrPct": 8.17298,
       "bollinger20": {
-        "upper": 627.80473,
-        "middle": 550.91,
-        "lower": 474.01527
+        "upper": 638.76455,
+        "middle": 554.4335,
+        "lower": 470.10244
       },
       "prior20High": 635.1599731445312,
       "prior20Low": 430.2430114746094,
@@ -1998,28 +1998,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 171.27000427246094,
+      "close": 184.8699951171875,
       "momentumPct": {
-        "sessions21": -24.18998,
-        "sessions63": -36.38525,
-        "sessions126": -53.62809
+        "sessions21": -12.31324,
+        "sessions63": -31.3542,
+        "sessions126": -50.5933
       },
-      "sma20": 194.0795,
-      "sma50": 230.425,
-      "rsi14": 36.05896,
-      "atr14": 13.79943,
-      "atrPct": 8.05712,
+      "sma20": 192.7885,
+      "sma50": 227.4446,
+      "rsi14": 42.94756,
+      "atr14": 13.9859,
+      "atrPct": 7.56526,
       "bollinger20": {
-        "upper": 218.51273,
-        "middle": 194.0795,
-        "lower": 169.64627
+        "upper": 216.28525,
+        "middle": 192.7885,
+        "lower": 169.29175
       },
       "prior20High": 221.9600067138672,
-      "prior20Low": 171.52999877929688,
+      "prior20Low": 171.2100067138672,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "MAR",
@@ -2031,26 +2031,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 398.010009765625,
+      "close": 395.7699890136719,
       "momentumPct": {
-        "sessions21": -5.94338,
-        "sessions63": 18.8196,
-        "sessions126": -0.27311
+        "sessions21": -7.03078,
+        "sessions63": 18.49401,
+        "sessions126": 0.29396
       },
-      "sma20": 419.579,
-      "sma50": 406.3994,
-      "rsi14": 36.48637,
-      "atr14": 9.46179,
-      "atrPct": 2.37728,
+      "sma20": 418.2305,
+      "sma50": 407.0892,
+      "rsi14": 35.25709,
+      "atr14": 9.25238,
+      "atrPct": 2.33782,
       "bollinger20": {
-        "upper": 435.47201,
-        "middle": 419.579,
-        "lower": 403.686
+        "upper": 437.11672,
+        "middle": 418.2305,
+        "lower": 399.34428
       },
       "prior20High": 435.5,
-      "prior20Low": 405.1000061035156,
+      "prior20Low": 397.6099853515625,
       "trend": "BELOW_SMA50",
       "structure": "BELOW_PRIOR_20_LOW"
     },
@@ -2064,23 +2064,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 56.7599983215332,
+      "close": 59.29999923706055,
       "momentumPct": {
-        "sessions21": -7.97666,
-        "sessions63": -18.43656,
-        "sessions126": -40.64624
+        "sessions21": 1.12551,
+        "sessions63": -16.26659,
+        "sessions126": -36.98863
       },
-      "sma20": 59.817,
-      "sma50": 67.2622,
-      "rsi14": 41.93686,
-      "atr14": 3.50139,
-      "atrPct": 6.16876,
+      "sma20": 59.8105,
+      "sma50": 66.823,
+      "rsi14": 46.19053,
+      "atr14": 3.47629,
+      "atrPct": 5.8622,
       "bollinger20": {
-        "upper": 65.39873,
-        "middle": 59.817,
-        "lower": 54.23527
+        "upper": 65.39432,
+        "middle": 59.8105,
+        "lower": 54.22668
       },
       "prior20High": 66.94000244140625,
       "prior20Low": 53.41999816894531,
@@ -2097,26 +2097,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 63.31999969482422,
+      "close": 62.59000015258789,
       "momentumPct": {
-        "sessions21": -6.24815,
-        "sessions63": 1.53945,
-        "sessions126": 1.88254
+        "sessions21": -7.32899,
+        "sessions63": 0.88652,
+        "sessions126": 2.84259
       },
-      "sma20": 66.1845,
-      "sma50": 64.8666,
-      "rsi14": 36.64276,
-      "atr14": 1.41177,
-      "atrPct": 2.22957,
+      "sma20": 65.9765,
+      "sma50": 64.926,
+      "rsi14": 33.72976,
+      "atr14": 1.40093,
+      "atrPct": 2.23826,
       "bollinger20": {
-        "upper": 68.65938,
-        "middle": 66.1845,
-        "lower": 63.70962
+        "upper": 68.88719,
+        "middle": 65.9765,
+        "lower": 63.06581
       },
-      "prior20High": 68.91999816894531,
-      "prior20Low": 62.599998474121094,
+      "prior20High": 68.41000366210938,
+      "prior20Low": 62.47999954223633,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
     },
@@ -2130,23 +2130,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 1394.97998046875,
+      "close": 1418.3800048828125,
       "momentumPct": {
-        "sessions21": -6.47071,
-        "sessions63": -24.17392,
-        "sessions126": -16.67184
+        "sessions21": -2.99155,
+        "sessions63": -22.28949,
+        "sessions126": -13.07987
       },
-      "sma20": 1457.13201,
-      "sma50": 1610.3486,
-      "rsi14": 36.47272,
-      "atr14": 54.35577,
-      "atrPct": 3.89653,
+      "sma20": 1456.20951,
+      "sma50": 1601.5564,
+      "rsi14": 40.08506,
+      "atr14": 55.98678,
+      "atrPct": 3.94723,
       "bollinger20": {
-        "upper": 1565.52865,
-        "middle": 1457.13201,
-        "lower": 1348.73537
+        "upper": 1565.59112,
+        "middle": 1456.20951,
+        "lower": 1346.8279
       },
       "prior20High": 1559.8599853515625,
       "prior20Low": 1333.5400390625,
@@ -2163,23 +2163,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 657.719970703125,
+      "close": 677.9099731445312,
       "momentumPct": {
-        "sessions21": 2.49809,
-        "sessions63": -2.31543,
-        "sessions126": 9.58164
+        "sessions21": 8.22145,
+        "sessions63": -0.64487,
+        "sessions126": 19.43866
       },
-      "sma20": 630.773,
-      "sma50": 651.4384,
-      "rsi14": 54.09327,
-      "atr14": 26.16819,
-      "atrPct": 3.97862,
+      "sma20": 633.725,
+      "sma50": 650.219,
+      "rsi14": 58.50209,
+      "atr14": 25.98403,
+      "atrPct": 3.83296,
       "bollinger20": {
-        "upper": 689.09317,
-        "middle": 630.773,
-        "lower": 572.45282
+        "upper": 695.22644,
+        "middle": 633.725,
+        "lower": 572.22355
       },
       "prior20High": 692.6500244140625,
       "prior20Low": 558.6799926757812,
@@ -2196,25 +2196,25 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 43.400001525878906,
+      "close": 43.939998626708984,
       "momentumPct": {
-        "sessions21": -6.58631,
-        "sessions63": -2.62508,
-        "sessions126": -6.61645
+        "sessions21": -4.06114,
+        "sessions63": -1.28061,
+        "sessions126": -4.12394
       },
-      "sma20": 43.4635,
-      "sma50": 44.839,
-      "rsi14": 45.95719,
-      "atr14": 1.1191,
-      "atrPct": 2.57858,
+      "sma20": 43.4385,
+      "sma50": 44.8528,
+      "rsi14": 49.61757,
+      "atr14": 1.17488,
+      "atrPct": 2.67383,
       "bollinger20": {
-        "upper": 45.33771,
-        "middle": 43.4635,
-        "lower": 41.58929
+        "upper": 45.27285,
+        "middle": 43.4385,
+        "lower": 41.60415
       },
-      "prior20High": 47.33000183105469,
+      "prior20High": 45.93000030517578,
       "prior20Low": 41.7599983215332,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
@@ -2229,27 +2229,27 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 1280.3299560546875,
+      "close": 1382.6600341796875,
       "momentumPct": {
-        "sessions21": -7.9257,
-        "sessions63": 11.5649,
-        "sessions126": -14.57462
+        "sessions21": 5.22527,
+        "sessions63": 18.21851,
+        "sessions126": -4.52627
       },
-      "sma20": 1307.23,
-      "sma50": 1295.3676,
-      "rsi14": 48.09101,
-      "atr14": 88.54466,
-      "atrPct": 6.91577,
+      "sma20": 1310.49451,
+      "sma50": 1293.547,
+      "rsi14": 53.94162,
+      "atr14": 90.92362,
+      "atrPct": 6.57599,
       "bollinger20": {
-        "upper": 1452.43551,
-        "middle": 1307.23,
-        "lower": 1162.02449
+        "upper": 1459.3548,
+        "middle": 1310.49451,
+        "lower": 1161.63422
       },
       "prior20High": 1464,
       "prior20Low": 1096.22998046875,
-      "trend": "BELOW_SMA50",
+      "trend": "ABOVE_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
@@ -2262,23 +2262,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 218.6300048828125,
+      "close": 220.8300018310547,
       "momentumPct": {
-        "sessions21": -2.12204,
-        "sessions63": 50.13735,
-        "sessions126": 294.63899
+        "sessions21": 2.5828,
+        "sessions63": 39.70392,
+        "sessions126": 257.3301
       },
-      "sma20": 230.31025,
-      "sma50": 226.9546,
-      "rsi14": 43.99774,
-      "atr14": 16.92024,
-      "atrPct": 7.73921,
+      "sma20": 231.01175,
+      "sma50": 227.622,
+      "rsi14": 45.0803,
+      "atr14": 16.64308,
+      "atrPct": 7.5366,
       "bollinger20": {
-        "upper": 270.22673,
-        "middle": 230.31025,
-        "lower": 190.39378
+        "upper": 269.7259,
+        "middle": 231.01175,
+        "lower": 192.2976
       },
       "prior20High": 271.3900146484375,
       "prior20Low": 189.97999572753906,
@@ -2295,23 +2295,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 149.16000366210938,
+      "close": 159.14999389648438,
       "momentumPct": {
-        "sessions21": -4.84817,
-        "sessions63": -35.06595,
-        "sessions126": -46.47433
+        "sessions21": 9.48679,
+        "sessions63": -33.89683,
+        "sessions126": -45.03351
       },
-      "sma20": 145.3385,
-      "sma50": 186.3524,
-      "rsi14": 45.31312,
-      "atr14": 12.58454,
-      "atrPct": 8.43694,
+      "sma20": 145.859,
+      "sma50": 183.7952,
+      "rsi14": 50.79474,
+      "atr14": 12.54136,
+      "atrPct": 7.88021,
       "bollinger20": {
-        "upper": 163.03439,
-        "middle": 145.3385,
-        "lower": 127.6426
+        "upper": 164.51104,
+        "middle": 145.859,
+        "lower": 127.20696
       },
       "prior20High": 165.75999450683594,
       "prior20Low": 117.80000305175781,
@@ -2328,28 +2328,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 422.2799987792969,
+      "close": 422.2900085449219,
       "momentumPct": {
-        "sessions21": -19.39376,
-        "sessions63": -13.87314,
-        "sessions126": 7.22393
+        "sessions21": -18.47526,
+        "sessions63": -15.16022,
+        "sessions126": 11.44863
       },
-      "sma20": 472.5195,
-      "sma50": 507.1924,
-      "rsi14": 27.76705,
-      "atr14": 15.8035,
-      "atrPct": 3.74242,
+      "sma20": 468.322,
+      "sma50": 505.0522,
+      "rsi14": 27.77294,
+      "atr14": 15.21967,
+      "atrPct": 3.60408,
       "bollinger20": {
-        "upper": 522.74146,
-        "middle": 472.5195,
-        "lower": 422.29754
+        "upper": 520.56141,
+        "middle": 468.322,
+        "lower": 416.0826
       },
-      "prior20High": 527.9500122070312,
-      "prior20Low": 427.95001220703125,
+      "prior20High": 526.489990234375,
+      "prior20Low": 421.4200134277344,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "MSTR",
@@ -2361,26 +2361,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 56.7599983215332,
+      "close": 53.630001068115234,
       "momentumPct": {
-        "sessions21": -49.1489,
-        "sessions63": -55.01664,
-        "sessions126": -53.78227
+        "sessions21": -47.9472,
+        "sessions63": -59.44801,
+        "sessions126": -53.98936
       },
-      "sma20": 74.921,
-      "sma50": 112.9228,
-      "rsi14": 25.81307,
-      "atr14": 6.89775,
-      "atrPct": 12.15249,
+      "sma20": 72.7775,
+      "sma50": 110.7044,
+      "rsi14": 24.47992,
+      "atr14": 6.77005,
+      "atrPct": 12.62363,
       "bollinger20": {
-        "upper": 97.21799,
-        "middle": 74.921,
-        "lower": 52.62401
+        "upper": 94.60199,
+        "middle": 72.7775,
+        "lower": 50.95301
       },
-      "prior20High": 105.79000091552734,
-      "prior20Low": 59,
+      "prior20High": 103.76000213623047,
+      "prior20Low": 56.59000015258789,
       "trend": "BELOW_SMA50",
       "structure": "BELOW_PRIOR_20_LOW"
     },
@@ -2394,27 +2394,27 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 743.260009765625,
+      "close": 801.7899780273438,
       "momentumPct": {
-        "sessions21": -4.50335,
-        "sessions63": -19.78198,
-        "sessions126": -27.18563
+        "sessions21": 11.5115,
+        "sessions63": -17.97545,
+        "sessions126": -23.14056
       },
-      "sma20": 697.49201,
-      "sma50": 805.874,
-      "rsi14": 50.42137,
-      "atr14": 61.0979,
-      "atrPct": 8.22026,
+      "sma20": 701.96051,
+      "sma50": 800.9986,
+      "rsi14": 55.71535,
+      "atr14": 61.58019,
+      "atrPct": 7.68034,
       "bollinger20": {
-        "upper": 792.09213,
-        "middle": 697.49201,
-        "lower": 602.89188
+        "upper": 806.8431,
+        "middle": 701.96051,
+        "lower": 597.07792
       },
       "prior20High": 806.3400268554688,
       "prior20Low": 548.1300048828125,
-      "trend": "BELOW_SMA50",
+      "trend": "ABOVE_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
@@ -2427,23 +2427,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 85.56999969482422,
+      "close": 93.4000015258789,
       "momentumPct": {
-        "sessions21": -26.15637,
-        "sessions63": -59.12977,
-        "sessions126": -67.72162
+        "sessions21": -12.8162,
+        "sessions63": -57.154,
+        "sessions126": -66.75092
       },
-      "sma20": 94.971,
-      "sma50": 138.2722,
-      "rsi14": 38.52261,
-      "atr14": 12.07172,
-      "atrPct": 14.10742,
+      "sma20": 94.33925,
+      "sma50": 135.1428,
+      "rsi14": 43.04801,
+      "atr14": 11.87874,
+      "atrPct": 12.71813,
       "bollinger20": {
-        "upper": 112.82007,
-        "middle": 94.971,
-        "lower": 77.12193
+        "upper": 111.45661,
+        "middle": 94.33925,
+        "lower": 77.22189
       },
       "prior20High": 116.93000030517578,
       "prior20Low": 75.5999984741211,
@@ -2460,25 +2460,25 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 58.56999969482422,
+      "close": 59.599998474121094,
       "momentumPct": {
-        "sessions21": -5.76026,
-        "sessions63": -23.34773,
-        "sessions126": -25.59705
+        "sessions21": -1.89301,
+        "sessions63": -20.86044,
+        "sessions126": -22.55717
       },
-      "sma20": 59.54,
-      "sma50": 63.4664,
-      "rsi14": 41.50177,
-      "atr14": 2.09387,
-      "atrPct": 3.57499,
+      "sma20": 59.536,
+      "sma50": 63.2846,
+      "rsi14": 45.52421,
+      "atr14": 2.03931,
+      "atrPct": 3.42166,
       "bollinger20": {
-        "upper": 61.99249,
-        "middle": 59.54,
-        "lower": 57.08751
+        "upper": 61.98783,
+        "middle": 59.536,
+        "lower": 57.08417
       },
-      "prior20High": 62.97999954223633,
+      "prior20High": 62.709999084472656,
       "prior20Low": 56.560001373291016,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
@@ -2493,28 +2493,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 119.22000122070312,
+      "close": 123.27999877929688,
       "momentumPct": {
-        "sessions21": -26.79153,
-        "sessions63": -44.26367,
-        "sessions126": -42.51965
+        "sessions21": -21.04522,
+        "sessions63": -43.79502,
+        "sessions126": -39.76057
       },
-      "sma20": 141.898,
-      "sma50": 180.2368,
-      "rsi14": 29.42418,
-      "atr14": 9.43118,
-      "atrPct": 7.91074,
+      "sma20": 140.289,
+      "sma50": 177.9176,
+      "rsi14": 32.97632,
+      "atr14": 9.19967,
+      "atrPct": 7.46242,
       "bollinger20": {
-        "upper": 168.65716,
-        "middle": 141.898,
-        "lower": 115.13884
+        "upper": 167.45953,
+        "middle": 140.289,
+        "lower": 113.11848
       },
       "prior20High": 171.5,
-      "prior20Low": 123.54000091552734,
+      "prior20Low": 119.11000061035156,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "NXPI",
@@ -2526,27 +2526,27 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 241.66000366210938,
+      "close": 252.66000366210938,
       "momentumPct": {
-        "sessions21": -8.83851,
-        "sessions63": 10.35711,
-        "sessions126": -20.21526
+        "sessions21": -0.60191,
+        "sessions63": 10.8401,
+        "sessions126": -15.27163
       },
-      "sma20": 254.5645,
-      "sma50": 249.4714,
-      "rsi14": 44.25035,
-      "atr14": 13.07139,
-      "atrPct": 5.409,
+      "sma20": 254.572,
+      "sma50": 249.637,
+      "rsi14": 49.52773,
+      "atr14": 13.14344,
+      "atrPct": 5.20202,
       "bollinger20": {
-        "upper": 278.17314,
-        "middle": 254.5645,
-        "lower": 230.95586
+        "upper": 278.17812,
+        "middle": 254.572,
+        "lower": 230.96589
       },
       "prior20High": 287.1400146484375,
       "prior20Low": 227.08999633789062,
-      "trend": "BELOW_SMA50",
+      "trend": "ABOVE_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
@@ -2559,26 +2559,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 163.3300018310547,
+      "close": 162.4199981689453,
       "momentumPct": {
-        "sessions21": -6.42259,
-        "sessions63": -6.32599,
-        "sessions126": -29.48363
+        "sessions21": -6.81049,
+        "sessions63": -7.23628,
+        "sessions126": -25.61825
       },
-      "sma20": 174.2985,
-      "sma50": 177.047,
-      "rsi14": 36.39416,
-      "atr14": 6.07701,
-      "atrPct": 3.7207,
+      "sma20": 173.827,
+      "sma50": 176.735,
+      "rsi14": 35.59149,
+      "atr14": 5.91865,
+      "atrPct": 3.64404,
       "bollinger20": {
-        "upper": 186.07118,
-        "middle": 174.2985,
-        "lower": 162.52582
+        "upper": 186.66162,
+        "middle": 173.827,
+        "lower": 160.99238
       },
       "prior20High": 188.13999938964844,
-      "prior20Low": 164.00999450683594,
+      "prior20Low": 162.92999267578125,
       "trend": "BELOW_SMA50",
       "structure": "BELOW_PRIOR_20_LOW"
     },
@@ -2592,28 +2592,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 85.83000183105469,
+      "close": 85.93000030517578,
       "momentumPct": {
-        "sessions21": -6.8988,
-        "sessions63": 2.56931,
-        "sessions126": -5.34848
+        "sessions21": -7.30312,
+        "sessions63": 1.22512,
+        "sessions126": -2.79412
       },
-      "sma20": 92.323,
-      "sma50": 90.482,
-      "rsi14": 32.95982,
-      "atr14": 2.272,
-      "atrPct": 2.6471,
+      "sma20": 91.985,
+      "sma50": 90.4978,
+      "rsi14": 33.38652,
+      "atr14": 2.28686,
+      "atrPct": 2.66131,
       "bollinger20": {
-        "upper": 97.14272,
-        "middle": 92.323,
-        "lower": 87.50328
+        "upper": 97.54556,
+        "middle": 91.985,
+        "lower": 86.42444
       },
       "prior20High": 97.37000274658203,
-      "prior20Low": 89.52999877929688,
+      "prior20Low": 85.79000091552734,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "PANW",
@@ -2625,23 +2625,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 439.6400146484375,
+      "close": 455.2699890136719,
       "momentumPct": {
-        "sessions21": 36.43248,
-        "sessions63": 17.03448,
-        "sessions126": 57.07039
+        "sessions21": 44.03176,
+        "sessions63": 21.38591,
+        "sessions126": 61.36887
       },
-      "sma20": 402.452,
-      "sma50": 378.2838,
-      "rsi14": 60.71003,
-      "atr14": 25.41677,
-      "atrPct": 5.78127,
+      "sma20": 409.751,
+      "sma50": 378.991,
+      "rsi14": 64.03608,
+      "atr14": 25.00272,
+      "atrPct": 5.49184,
       "bollinger20": {
-        "upper": 501.37434,
-        "middle": 402.452,
-        "lower": 303.52967
+        "upper": 501.37329,
+        "middle": 409.751,
+        "lower": 318.12872
       },
       "prior20High": 481.239990234375,
       "prior20Low": 301.2799987792969,
@@ -2658,28 +2658,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 106.37999725341797,
+      "close": 107.12999725341797,
       "momentumPct": {
-        "sessions21": -8.03942,
-        "sessions63": -8.85881,
-        "sessions126": 6.08297
+        "sessions21": -9.03456,
+        "sessions63": -8.05082,
+        "sessions126": 9.78684
       },
-      "sma20": 113.9675,
-      "sma50": 112.8156,
-      "rsi14": 32.74906,
-      "atr14": 2.94997,
-      "atrPct": 2.77305,
+      "sma20": 113.619,
+      "sma50": 112.9378,
+      "rsi14": 35.11354,
+      "atr14": 2.97283,
+      "atrPct": 2.77497,
       "bollinger20": {
-        "upper": 119.70291,
-        "middle": 113.9675,
-        "lower": 108.23209
+        "upper": 120.08088,
+        "middle": 113.619,
+        "lower": 107.15712
       },
       "prior20High": 119.5199966430664,
-      "prior20Low": 108.56999969482422,
+      "prior20Low": 105.63999938964844,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "PCAR",
@@ -2691,23 +2691,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 103.54000091552734,
+      "close": 103.06999969482422,
       "momentumPct": {
-        "sessions21": -2.92519,
-        "sessions63": -12.41753,
-        "sessions126": -14.45803
+        "sessions21": -2.33109,
+        "sessions63": -12.17621,
+        "sessions126": -12.16124
       },
-      "sma20": 107.708,
-      "sma50": 106.9936,
-      "rsi14": 40.40766,
-      "atr14": 3.2108,
-      "atrPct": 3.10103,
+      "sma20": 107.631,
+      "sma50": 106.8686,
+      "rsi14": 39.56759,
+      "atr14": 3.10574,
+      "atrPct": 3.01324,
       "bollinger20": {
-        "upper": 114.22242,
-        "middle": 107.708,
-        "lower": 101.19358
+        "upper": 114.32403,
+        "middle": 107.631,
+        "lower": 100.93797
       },
       "prior20High": 115.69999694824219,
       "prior20Low": 101.04000091552734,
@@ -2724,23 +2724,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 87.44999694824219,
+      "close": 86.52999877929688,
       "momentumPct": {
-        "sessions21": 10.73825,
-        "sessions63": 11.03351,
-        "sessions126": 7.18225
+        "sessions21": 10.77967,
+        "sessions63": 11.32123,
+        "sessions126": 8.35211
       },
-      "sma20": 86.26,
-      "sma50": 82.5154,
-      "rsi14": 54.19723,
-      "atr14": 3.13259,
-      "atrPct": 3.58215,
+      "sma20": 86.717,
+      "sma50": 82.678,
+      "rsi14": 52.25502,
+      "atr14": 2.99383,
+      "atrPct": 3.45987,
       "bollinger20": {
-        "upper": 93.10437,
-        "middle": 86.26,
-        "lower": 79.41563
+        "upper": 92.22056,
+        "middle": 86.717,
+        "lower": 81.21344
       },
       "prior20High": 93.02999877929688,
       "prior20Low": 76.87999725341797,
@@ -2757,27 +2757,27 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 137.36000061035156,
+      "close": 136.10000610351562,
       "momentumPct": {
-        "sessions21": -5.55556,
-        "sessions63": 2.24803,
-        "sessions126": -5.99507
+        "sessions21": -7.05456,
+        "sessions63": 1.82553,
+        "sessions126": -3.87739
       },
-      "sma20": 139.6445,
-      "sma50": 137.1418,
-      "rsi14": 46.8378,
-      "atr14": 2.99818,
-      "atrPct": 2.18271,
+      "sma20": 139.3485,
+      "sma50": 137.3496,
+      "rsi14": 44.14103,
+      "atr14": 2.99545,
+      "atrPct": 2.20092,
       "bollinger20": {
-        "upper": 145.42849,
-        "middle": 139.6445,
-        "lower": 133.86051
+        "upper": 145.22116,
+        "middle": 139.3485,
+        "lower": 133.47584
       },
-      "prior20High": 148.25,
+      "prior20High": 145.4199981689453,
       "prior20Low": 132.44000244140625,
-      "trend": "ABOVE_SMA50",
+      "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
@@ -2790,27 +2790,27 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 177.9600067138672,
+      "close": 182.9600067138672,
       "momentumPct": {
-        "sessions21": 5.93488,
-        "sessions63": 2.07641,
-        "sessions126": 33.55348
+        "sessions21": 14.07195,
+        "sessions63": 3.81298,
+        "sessions126": 40.05971
       },
-      "sma20": 171.2055,
-      "sma50": 180.6162,
-      "rsi14": 51.78059,
-      "atr14": 8.59301,
-      "atrPct": 4.82862,
+      "sma20": 172.5255,
+      "sma50": 180.434,
+      "rsi14": 55.55763,
+      "atr14": 8.46565,
+      "atrPct": 4.62705,
       "bollinger20": {
-        "upper": 195.53136,
-        "middle": 171.2055,
-        "lower": 146.87964
+        "upper": 196.38998,
+        "middle": 172.5255,
+        "lower": 148.66102
       },
       "prior20High": 192.22000122070312,
       "prior20Low": 142.27999877929688,
-      "trend": "BELOW_SMA50",
+      "trend": "ABOVE_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
@@ -2823,28 +2823,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 53.04999923706055,
+      "close": 53.66999816894531,
       "momentumPct": {
-        "sessions21": -10.50945,
-        "sessions63": 0.64504,
-        "sessions126": 21.53493
+        "sessions21": -8.77104,
+        "sessions63": 1.37892,
+        "sessions126": 27.54277
       },
-      "sma20": 56.83,
-      "sma50": 57.1199,
-      "rsi14": 35.37692,
-      "atr14": 1.772,
-      "atrPct": 3.34024,
+      "sma20": 56.608,
+      "sma50": 57.1011,
+      "rsi14": 38.38926,
+      "atr14": 1.77114,
+      "atrPct": 3.30006,
       "bollinger20": {
-        "upper": 60.64963,
-        "middle": 56.83,
-        "lower": 53.01037
+        "upper": 60.61573,
+        "middle": 56.608,
+        "lower": 52.60027
       },
       "prior20High": 60.64500045776367,
-      "prior20Low": 53.099998474121094,
+      "prior20Low": 53.0099983215332,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "QCOM",
@@ -2856,28 +2856,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 145.97999572753906,
+      "close": 157.2100067138672,
       "momentumPct": {
-        "sessions21": -15.3592,
-        "sessions63": -21.02359,
-        "sessions126": -31.80736
+        "sessions21": -6.71137,
+        "sessions63": -16.69228,
+        "sessions126": -26.18209
       },
-      "sma20": 161.562,
-      "sma50": 168.9952,
-      "rsi14": 37.45288,
-      "atr14": 8.02866,
-      "atrPct": 5.49984,
+      "sma20": 161.089,
+      "sma50": 168.5188,
+      "rsi14": 46.48997,
+      "atr14": 8.35876,
+      "atrPct": 5.31694,
       "bollinger20": {
-        "upper": 178.31344,
-        "middle": 161.562,
-        "lower": 144.81057
+        "upper": 177.77089,
+        "middle": 161.089,
+        "lower": 144.40712
       },
       "prior20High": 181.4600067138672,
-      "prior20Low": 148.27999877929688,
+      "prior20Low": 145.82000732421875,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "REGN",
@@ -2889,23 +2889,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 1010.4600219726562,
+      "close": 1022.52001953125,
       "momentumPct": {
-        "sessions21": 5.75529,
-        "sessions63": 30.44759,
-        "sessions126": 64.37461
+        "sessions21": 7.36245,
+        "sessions63": 29.52309,
+        "sessions126": 68.197
       },
-      "sma20": 994.313,
-      "sma50": 905.2922,
-      "rsi14": 58.0477,
-      "atr14": 27.76023,
-      "atrPct": 2.74729,
+      "sma20": 997.551,
+      "sma50": 910.9682,
+      "rsi14": 60.46847,
+      "atr14": 28.24379,
+      "atrPct": 2.76217,
       "bollinger20": {
-        "upper": 1076.52875,
-        "middle": 994.313,
-        "lower": 912.09725
+        "upper": 1078.84918,
+        "middle": 997.551,
+        "lower": 916.25282
       },
       "prior20High": 1068,
       "prior20Low": 916.3300170898438,
@@ -2922,27 +2922,27 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 57.02000045776367,
+      "close": 53.790000915527344,
       "momentumPct": {
-        "sessions21": -7.32976,
-        "sessions63": -10.48666,
-        "sessions126": -45.5032
+        "sessions21": -6.24019,
+        "sessions63": -20.68711,
+        "sessions126": -50.18522
       },
-      "sma20": 54.063,
-      "sma50": 56.6596,
-      "rsi14": 51.69758,
-      "atr14": 4.2414,
-      "atrPct": 7.43845,
+      "sma20": 54,
+      "sma50": 56.2342,
+      "rsi14": 46.5124,
+      "atr14": 4.40273,
+      "atrPct": 8.18503,
       "bollinger20": {
-        "upper": 62.55895,
-        "middle": 54.063,
-        "lower": 45.56705
+        "upper": 62.48442,
+        "middle": 54,
+        "lower": 45.51558
       },
-      "prior20High": 61.89500045776367,
+      "prior20High": 61.439998626708984,
       "prior20Low": 42.119998931884766,
-      "trend": "ABOVE_SMA50",
+      "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
@@ -2955,26 +2955,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 446.6099853515625,
+      "close": 445.3500061035156,
       "momentumPct": {
-        "sessions21": -6.95238,
-        "sessions63": 18.83614,
-        "sessions126": 32.39558
+        "sessions21": -7.93227,
+        "sessions63": 18.83605,
+        "sessions126": 34.96682
       },
-      "sma20": 475.135,
-      "sma50": 447.8082,
-      "rsi14": 36.71678,
-      "atr14": 12.12319,
-      "atrPct": 2.71449,
+      "sma20": 473.8065,
+      "sma50": 449.4696,
+      "rsi14": 36.14973,
+      "atr14": 12.14582,
+      "atrPct": 2.72725,
       "bollinger20": {
-        "upper": 500.34292,
-        "middle": 475.135,
-        "lower": 449.92708
+        "upper": 502.15684,
+        "middle": 473.8065,
+        "lower": 445.45616
       },
       "prior20High": 505,
-      "prior20Low": 453.7200012207031,
+      "prior20Low": 446.1099853515625,
       "trend": "BELOW_SMA50",
       "structure": "BELOW_PRIOR_20_LOW"
     },
@@ -2988,25 +2988,25 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 192.50999450683594,
+      "close": 197.99000549316406,
       "momentumPct": {
-        "sessions21": -16.90694,
-        "sessions63": -14.36388,
-        "sessions126": -17.90269
+        "sessions21": -11.21126,
+        "sessions63": -13.72232,
+        "sessions126": -15.11683
       },
-      "sma20": 208.653,
-      "sma50": 222.7282,
-      "rsi14": 30.86059,
-      "atr14": 6.47444,
-      "atrPct": 3.36317,
+      "sma20": 207.53,
+      "sma50": 222.2038,
+      "rsi14": 38.12435,
+      "atr14": 6.49912,
+      "atrPct": 3.28255,
       "bollinger20": {
-        "upper": 234.3183,
-        "middle": 208.653,
-        "lower": 182.9877
+        "upper": 232.99702,
+        "middle": 207.53,
+        "lower": 182.06298
       },
-      "prior20High": 235.7100067138672,
+      "prior20High": 231.0500030517578,
       "prior20Low": 189.1699981689453,
       "trend": "BELOW_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
@@ -3021,28 +3021,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 102.9000015258789,
+      "close": 100.61000061035156,
       "momentumPct": {
-        "sessions21": -3.32582,
-        "sessions63": 5.71194,
-        "sessions126": 1.19984
+        "sessions21": -7.45953,
+        "sessions63": 4.07572,
+        "sessions126": 0.79143
       },
-      "sma20": 107.057,
-      "sma50": 103.7202,
-      "rsi14": 40.90435,
-      "atr14": 2.66988,
-      "atrPct": 2.59464,
+      "sma20": 106.713,
+      "sma50": 103.8102,
+      "rsi14": 36.15917,
+      "atr14": 2.64632,
+      "atrPct": 2.63028,
       "bollinger20": {
-        "upper": 111.95817,
-        "middle": 107.057,
-        "lower": 102.15583
+        "upper": 112.35422,
+        "middle": 106.713,
+        "lower": 101.07178
       },
       "prior20High": 112.12000274658203,
       "prior20Low": 102.5,
       "trend": "BELOW_SMA50",
-      "structure": "WITHIN_PRIOR_20_RANGE"
+      "structure": "BELOW_PRIOR_20_LOW"
     },
     {
       "ticker": "SHOP",
@@ -3054,28 +3054,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 168.52000427246094,
+      "close": 168.25999450683594,
       "momentumPct": {
-        "sessions21": 14.56932,
-        "sessions63": 29.67066,
-        "sessions126": 48.82981
+        "sessions21": 13.83533,
+        "sessions63": 30.8398,
+        "sessions126": 55.66657
       },
-      "sma20": 143.6935,
-      "sma50": 154.653,
-      "rsi14": 64.9911,
-      "atr14": 8.7999,
-      "atrPct": 5.22187,
+      "sma20": 145.0115,
+      "sma50": 154.7294,
+      "rsi14": 64.727,
+      "atr14": 8.5692,
+      "atrPct": 5.09283,
       "bollinger20": {
-        "upper": 165.95025,
-        "middle": 143.6935,
-        "lower": 121.43675
+        "upper": 169.67876,
+        "middle": 145.0115,
+        "lower": 120.34424
       },
-      "prior20High": 167.85000610351562,
+      "prior20High": 172.0500030517578,
       "prior20Low": 122.83000183105469,
       "trend": "ABOVE_SMA50",
-      "structure": "ABOVE_PRIOR_20_HIGH"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "SNDK",
@@ -3087,23 +3087,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 82.25,
+      "close": 92.01000213623047,
       "momentumPct": {
-        "sessions21": -25.65056,
-        "sessions63": -56.70967,
-        "sessions126": -66.96041
+        "sessions21": -9.02596,
+        "sessions63": -54.40507,
+        "sessions126": -62.42189
       },
-      "sma20": 89.28087,
-      "sma50": 127.98075,
-      "rsi14": 37.45018,
-      "atr14": 10.57665,
-      "atrPct": 12.85915,
+      "sma20": 88.89862,
+      "sma50": 125.6698,
+      "rsi14": 44.58303,
+      "atr14": 10.55832,
+      "atrPct": 11.47518,
       "bollinger20": {
-        "upper": 104.30926,
-        "middle": 89.28087,
-        "lower": 74.25249
+        "upper": 103.22458,
+        "middle": 88.89862,
+        "lower": 74.57267
       },
       "prior20High": 106.47599792480469,
       "prior20Low": 67.0199966430664,
@@ -3120,27 +3120,27 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 447.2200012207031,
+      "close": 451.1199951171875,
       "momentumPct": {
-        "sessions21": -1.75308,
-        "sessions63": 18.16524,
-        "sessions126": -0.25871
+        "sessions21": 2.2183,
+        "sessions63": 18.35139,
+        "sessions126": -2.29999
       },
-      "sma20": 427.0905,
-      "sma50": 451.2494,
-      "rsi14": 53.21166,
-      "atr14": 20.76062,
-      "atrPct": 4.64215,
+      "sma20": 427.871,
+      "sma50": 450.1684,
+      "rsi14": 54.27458,
+      "atr14": 20.38415,
+      "atrPct": 4.51856,
       "bollinger20": {
-        "upper": 459.9138,
-        "middle": 427.0905,
-        "lower": 394.2672
+        "upper": 462.16733,
+        "middle": 427.871,
+        "lower": 393.57467
       },
       "prior20High": 467.2699890136719,
       "prior20Low": 388.69000244140625,
-      "trend": "BELOW_SMA50",
+      "trend": "ABOVE_SMA50",
       "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
@@ -3153,28 +3153,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 149.25,
+      "close": 147.2100067138672,
       "momentumPct": {
-        "sessions21": 7.2892,
-        "sessions63": -1.08033,
-        "sessions126": -29.3959
+        "sessions21": 7.17094,
+        "sessions63": -4.90924,
+        "sessions126": -23.25618
       },
-      "sma20": 136.957,
-      "sma50": 142.96,
-      "rsi14": 59.73604,
-      "atr14": 7.43278,
-      "atrPct": 4.98009,
+      "sma20": 137.2325,
+      "sma50": 142.4658,
+      "rsi14": 57.43005,
+      "atr14": 7.3783,
+      "atrPct": 5.01209,
       "bollinger20": {
-        "upper": 149.8108,
-        "middle": 136.957,
-        "lower": 124.10319
+        "upper": 150.70255,
+        "middle": 137.2325,
+        "lower": 123.76245
       },
-      "prior20High": 148.8300018310547,
+      "prior20High": 150.3800048828125,
       "prior20Low": 112.93000030517578,
       "trend": "ABOVE_SMA50",
-      "structure": "ABOVE_PRIOR_20_HIGH"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "STX",
@@ -3186,23 +3186,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 510.69000244140625,
+      "close": 567.5599975585938,
       "momentumPct": {
-        "sessions21": -3.3315,
-        "sessions63": -34.79277,
-        "sessions126": -50.48287
+        "sessions21": 13.73948,
+        "sessions63": -29.33149,
+        "sessions126": -46.76147
       },
-      "sma20": 522.7275,
-      "sma50": 592.9312,
-      "rsi14": 44.57129,
-      "atr14": 42.80365,
-      "atrPct": 8.38153,
+      "sma20": 525.8855,
+      "sma50": 588.1698,
+      "rsi14": 52.88483,
+      "atr14": 43.96482,
+      "atrPct": 7.74629,
       "bollinger20": {
-        "upper": 591.66115,
-        "middle": 522.7275,
-        "lower": 453.79386
+        "upper": 596.9261,
+        "middle": 525.8855,
+        "lower": 454.84491
       },
       "prior20High": 614,
       "prior20Low": 432.0400085449219,
@@ -3219,23 +3219,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 217.9199981689453,
+      "close": 237.69000244140625,
       "momentumPct": {
-        "sessions21": -12.67482,
-        "sessions63": -36.12194,
-        "sessions126": -46.76438
+        "sessions21": 2.49677,
+        "sessions63": -32.69051,
+        "sessions126": -41.8225
       },
-      "sma20": 227.365,
-      "sma50": 276.9802,
-      "rsi14": 42.17982,
-      "atr14": 18.20335,
-      "atrPct": 8.35323,
+      "sma20": 227.5405,
+      "sma50": 273.1276,
+      "rsi14": 49.01221,
+      "atr14": 18.50954,
+      "atrPct": 7.78726,
       "bollinger20": {
-        "upper": 252.36825,
-        "middle": 227.365,
-        "lower": 202.36175
+        "upper": 252.78078,
+        "middle": 227.5405,
+        "lower": 202.30022
       },
       "prior20High": 260.5,
       "prior20Low": 190.91000366210938,
@@ -3252,26 +3252,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 155.86000061035156,
+      "close": 154.07000732421875,
       "momentumPct": {
-        "sessions21": -8.29067,
-        "sessions63": -11.57381,
-        "sessions126": -15.45888
+        "sessions21": -9.37591,
+        "sessions63": -7.43766,
+        "sessions126": -15.02399
       },
-      "sma20": 165.534,
-      "sma50": 161.5886,
-      "rsi14": 36.13307,
-      "atr14": 4.83516,
-      "atrPct": 3.10225,
+      "sma20": 164.8425,
+      "sma50": 161.3514,
+      "rsi14": 34.0486,
+      "atr14": 4.76122,
+      "atrPct": 3.0903,
       "bollinger20": {
-        "upper": 174.5061,
-        "middle": 165.534,
-        "lower": 156.5619
+        "upper": 175.02832,
+        "middle": 164.8425,
+        "lower": 154.65668
       },
       "prior20High": 174.36000061035156,
-      "prior20Low": 157.6300048828125,
+      "prior20Low": 155.74000549316406,
       "trend": "BELOW_SMA50",
       "structure": "BELOW_PRIOR_20_LOW"
     },
@@ -3285,26 +3285,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 99.73999786376953,
+      "close": 98.94999694824219,
       "momentumPct": {
-        "sessions21": -8.74657,
-        "sessions63": -1.5497,
-        "sessions126": 22.90819
+        "sessions21": -8.62499,
+        "sessions63": -0.53278,
+        "sessions126": 24.85804
       },
-      "sma20": 106.537,
-      "sma50": 109.3838,
-      "rsi14": 37.60827,
-      "atr14": 4.06706,
-      "atrPct": 4.07766,
+      "sma20": 106.276,
+      "sma50": 109.401,
+      "rsi14": 36.69293,
+      "atr14": 3.99513,
+      "atrPct": 4.03752,
       "bollinger20": {
-        "upper": 113.92799,
-        "middle": 106.537,
-        "lower": 99.14601
+        "upper": 114.3225,
+        "middle": 106.276,
+        "lower": 98.2295
       },
       "prior20High": 113.93000030517578,
-      "prior20Low": 99.94999694824219,
+      "prior20Low": 99.44000244140625,
       "trend": "BELOW_SMA50",
       "structure": "BELOW_PRIOR_20_LOW"
     },
@@ -3318,23 +3318,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 366.17999267578125,
+      "close": 363.55999755859375,
       "momentumPct": {
-        "sessions21": -6.16063,
-        "sessions63": 2.26207,
-        "sessions126": -9.50922
+        "sessions21": -4.26081,
+        "sessions63": -0.72092,
+        "sessions126": -8.27994
       },
-      "sma20": 382.008,
-      "sma50": 381.6176,
-      "rsi14": 45.35798,
-      "atr14": 18.93273,
-      "atrPct": 5.17033,
+      "sma20": 381.1805,
+      "sma50": 381.2752,
+      "rsi14": 44.49807,
+      "atr14": 18.48753,
+      "atrPct": 5.08514,
       "bollinger20": {
-        "upper": 433.85899,
-        "middle": 382.008,
-        "lower": 330.15702
+        "upper": 433.65079,
+        "middle": 381.1805,
+        "lower": 328.71021
       },
       "prior20High": 430.5,
       "prior20Low": 343.6000061035156,
@@ -3351,23 +3351,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 207.67999267578125,
+      "close": 201.5800018310547,
       "momentumPct": {
-        "sessions21": -8.84032,
-        "sessions63": -1.94986,
-        "sessions126": -9.69257
+        "sessions21": -5.56987,
+        "sessions63": -4.29209,
+        "sessions126": -11.59935
       },
-      "sma20": 224.6075,
-      "sma50": 214.302,
-      "rsi14": 41.43947,
-      "atr14": 11.15765,
-      "atrPct": 5.37252,
+      "sma20": 224.49,
+      "sma50": 214.283,
+      "rsi14": 38.68716,
+      "atr14": 11.08496,
+      "atrPct": 5.49904,
       "bollinger20": {
-        "upper": 249.20536,
-        "middle": 224.6075,
-        "lower": 200.00963
+        "upper": 249.50082,
+        "middle": 224.49,
+        "lower": 199.47918
       },
       "prior20High": 244.80999755859375,
       "prior20Low": 200.00999450683594,
@@ -3384,23 +3384,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 259.0400085449219,
+      "close": 273.260009765625,
       "momentumPct": {
-        "sessions21": -14.67721,
-        "sessions63": -0.62531,
-        "sessions126": -15.2661
+        "sessions21": -7.12076,
+        "sessions63": 5.85728,
+        "sessions126": -9.48059
       },
-      "sma20": 279.105,
-      "sma50": 287.5472,
-      "rsi14": 41.15083,
-      "atr14": 13.65001,
-      "atrPct": 5.26946,
+      "sma20": 277.975,
+      "sma50": 287.0678,
+      "rsi14": 47.24161,
+      "atr14": 13.87215,
+      "atrPct": 5.07654,
       "bollinger20": {
-        "upper": 302.86047,
-        "middle": 279.105,
-        "lower": 255.34953
+        "upper": 300.556,
+        "middle": 277.975,
+        "lower": 255.394
       },
       "prior20High": 301,
       "prior20Low": 244.80999755859375,
@@ -3417,23 +3417,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 519.8499755859375,
+      "close": 516.9400024414062,
       "momentumPct": {
-        "sessions21": -3.48125,
-        "sessions63": 1.28394,
-        "sessions126": 14.71412
+        "sessions21": -3.87697,
+        "sessions63": 0.1162,
+        "sessions126": 12.62555
       },
-      "sma20": 534.3665,
-      "sma50": 529.2494,
-      "rsi14": 44.3932,
-      "atr14": 16.7274,
-      "atrPct": 3.21774,
+      "sma20": 533.5035,
+      "sma50": 529.542,
+      "rsi14": 43.34011,
+      "atr14": 16.44259,
+      "atrPct": 3.18075,
       "bollinger20": {
-        "upper": 561.74127,
-        "middle": 534.3665,
-        "lower": 506.99172
+        "upper": 561.91353,
+        "middle": 533.5035,
+        "lower": 505.09346
       },
       "prior20High": 571.75,
       "prior20Low": 502.8999938964844,
@@ -3450,28 +3450,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 161.22000122070312,
+      "close": 160.30999755859375,
       "momentumPct": {
-        "sessions21": -17.93331,
-        "sessions63": -14.13506,
-        "sessions126": 27.1752
+        "sessions21": -17.39153,
+        "sessions63": -19.5554,
+        "sessions126": 31.58499
       },
-      "sma20": 173.568,
-      "sma50": 186.8632,
-      "rsi14": 31.83633,
-      "atr14": 7.11816,
-      "atrPct": 4.41518,
+      "sma20": 172.4435,
+      "sma50": 186.3384,
+      "rsi14": 31.17627,
+      "atr14": 6.889,
+      "atrPct": 4.2973,
       "bollinger20": {
-        "upper": 185.47957,
-        "middle": 173.568,
-        "lower": 161.65643
+        "upper": 184.89085,
+        "middle": 172.4435,
+        "lower": 159.99616
       },
-      "prior20High": 199.85000610351562,
-      "prior20Low": 162.17999267578125,
+      "prior20High": 190.05999755859375,
+      "prior20Low": 159.64999389648438,
       "trend": "BELOW_SMA50",
-      "structure": "BELOW_PRIOR_20_LOW"
+      "structure": "WITHIN_PRIOR_20_RANGE"
     },
     {
       "ticker": "WDC",
@@ -3483,28 +3483,28 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 313.1600036621094,
+      "close": 347.79998779296875,
       "momentumPct": {
-        "sessions21": 5.92255,
-        "sessions63": -24.89627,
-        "sessions126": -54.02009
+        "sessions21": 23.80308,
+        "sessions63": -17.94654,
+        "sessions126": -51.1606
       },
-      "sma20": 301.7125,
-      "sma50": 329.4122,
-      "rsi14": 49.93185,
-      "atr14": 24.02448,
-      "atrPct": 7.67163,
+      "sma20": 304.936,
+      "sma50": 328.1474,
+      "rsi14": 58.03884,
+      "atr14": 24.85987,
+      "atrPct": 7.14775,
       "bollinger20": {
-        "upper": 340.64464,
-        "middle": 301.7125,
-        "lower": 262.78036
+        "upper": 347.73058,
+        "middle": 304.936,
+        "lower": 262.14142
       },
       "prior20High": 344.79998779296875,
       "prior20Low": 244.77000427246094,
-      "trend": "BELOW_SMA50",
-      "structure": "WITHIN_PRIOR_20_RANGE"
+      "trend": "ABOVE_SMA50",
+      "structure": "ABOVE_PRIOR_20_HIGH"
     },
     {
       "ticker": "WMT",
@@ -3516,26 +3516,26 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 120.36000061035156,
+      "close": 119.43000030517578,
       "momentumPct": {
-        "sessions21": -6.03482,
-        "sessions63": 11.96279,
-        "sessions126": -0.55358
+        "sessions21": -6.99323,
+        "sessions63": 11.83631,
+        "sessions126": 1.10049
       },
-      "sma20": 127.1325,
-      "sma50": 123.023,
-      "rsi14": 35.62655,
-      "atr14": 2.7148,
-      "atrPct": 2.25557,
+      "sma20": 126.728,
+      "sma50": 123.2676,
+      "rsi14": 33.75257,
+      "atr14": 2.6366,
+      "atrPct": 2.20766,
       "bollinger20": {
-        "upper": 133.28009,
-        "middle": 127.1325,
-        "lower": 120.98491
+        "upper": 133.72614,
+        "middle": 126.728,
+        "lower": 119.72986
       },
       "prior20High": 133.19000244140625,
-      "prior20Low": 122.01000213623047,
+      "prior20Low": 120.19999694824219,
       "trend": "BELOW_SMA50",
       "structure": "BELOW_PRIOR_20_LOW"
     },
@@ -3549,23 +3549,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-15",
+      "dataDate": "2026-12-16",
       "ageDays": 1,
-      "close": 77.12999725341797,
+      "close": 76.69999694824219,
       "momentumPct": {
-        "sessions21": -5.48953,
-        "sessions63": 6.07894,
-        "sessions126": -2.34237
+        "sessions21": -5.55351,
+        "sessions63": 4.1695,
+        "sessions126": -0.98115
       },
-      "sma20": 79.9815,
-      "sma50": 78.589,
-      "rsi14": 39.80077,
-      "atr14": 1.44389,
-      "atrPct": 1.87202,
+      "sma20": 79.7805,
+      "sma50": 78.6684,
+      "rsi14": 38.23026,
+      "atr14": 1.39718,
+      "atrPct": 1.82162,
       "bollinger20": {
-        "upper": 83.56474,
-        "middle": 79.9815,
-        "lower": 76.39826
+        "upper": 83.6175,
+        "middle": 79.7805,
+        "lower": 75.9435
       },
       "prior20High": 82.95999908447266,
       "prior20Low": 75.44999694824219,
