@@ -73,8 +73,40 @@ function study(universe,indexBars,asOf){
     const avg=k=>rows.length?+(rows.reduce((s,x)=>s+x[k],0)/rows.length).toFixed(4):null;
     return {n:rows.length,meanR:avg("r"),doubleCostR:avg("stress")};
   }
+  function fixed(model,params){
+    const out=[];
+    for(let i=63;i+5<index.length;i++){
+      let best=null;
+      for(const {symbol,b} of series){
+        const history=b.slice(0,i+1);
+        if(!history.slice(-64).every(valid))continue;
+        const signal=model.latestSignal(history.slice(history.findLastIndex(x=>!valid(x))+1),params,1);
+        if(!signal) continue;
+        const rs=b[i].close/b[i-63].close;
+        if(!best||rs>best.rs)best={symbol,b,signal,rs};
+      }
+      if(!best)continue;
+      const {b,signal}=best, next=b.slice(i+1,i+6);
+      if(!next.every(valid)){i+=5;continue;}
+      const entry=next[0].open,risk=signal.entryRef-signal.stop;
+      if(!(risk>0&&risk<entry))continue;
+      let exit=next[4].close,held=5;
+      for(let j=0;j<5;j++){
+        const f=dailyExit(next[j],"long",entry-risk,entry+risk*params.rrTarget);
+        if(f){exit=f.price;held=j+1;break;}
+      }
+      const cost=roundTripCostR(entry,exit,risk,0.003), gross=(exit-entry)/risk;
+      out.push({signal:dates[i],exit:dates[i+held],r:gross-cost,stress:gross-2*cost});
+      i+=held-1;
+    }
+    return {params,earlier:stats(out.filter(x=>x.exit<split)),
+      recent:stats(out.filter(x=>x.signal>=split&&x.exit<forward)),
+      forward:stats(out.filter(x=>x.signal>=forward))};
+  }
   const split="2026-01-01", forward="2026-12-18";
   return {version:1,asOf,status:"RESEARCH_ONLY",rejected,
+    breakout:fixed(require("./strategy-breakout"),{lookback:40,atrMult:2.5,rrTarget:1.5}),
+    bollinger:fixed(require("./strategy-bollinger"),{bbMult:1.5,atrMult:2,rrTarget:3}),
     earlier:stats(results.filter(x=>x.exit<split)),
     recent:stats(results.filter(x=>x.signal>=split&&x.exit<forward)),
     forward:stats(results.filter(x=>x.signal>=forward)),
