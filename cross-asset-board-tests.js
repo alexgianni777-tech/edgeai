@@ -1,8 +1,10 @@
 const assert=require("node:assert/strict");
 const {scanBoard,emptyBoard,validateBoard}=require("./cross-asset-board");
 (async()=>{
-  const now=new Date("2026-12-10T12:00Z");
-  const bars=Array.from({length:140},(_,i)=>({t:new Date(Date.UTC(2026,11,9)-(139-i)*86400000),open:100+i,high:101+i,low:99+i,close:100+i}));
+  const membership=require("./cross-asset-ndx.json");
+  const now=new Date(membership.asOf+"T12:00Z");
+  const prior=new Date(now.getTime()-86400000).toISOString().slice(0,10);
+  const bars=Array.from({length:140},(_,i)=>({t:new Date(Date.parse(prior)-(139-i)*86400000),open:100+i,high:101+i,low:99+i,close:100+i}));
   const calls=[];
   const data=await scanBoard(async ticker=>{calls.push(ticker);if(ticker==="NVDA") throw Error("provider");return ticker==="MSFT"?bars.slice(0,-1):bars;},now,async()=>{});
   assert.equal(calls.length,108);
@@ -11,11 +13,11 @@ const {scanBoard,emptyBoard,validateBoard}=require("./cross-asset-board");
   assert.equal(data.assets.find(a=>a.ticker==="NVDA").status,"UNAVAILABLE");
   assert.equal(data.assets.find(a=>a.ticker==="MSFT").status,"DATE_MISMATCH");
   assert.equal(data.assets.find(a=>a.ticker==="MSFT").close,undefined);
-  assert.equal(data.assets.find(a=>a.ticker==="^NDX").dataDate,"2026-12-09");
+  assert.equal(data.assets.find(a=>a.ticker==="^NDX").dataDate,prior);
   assert(validateBoard(data));
   assert(validateBoard(emptyBoard(now)));
   assert(!validateBoard({...data,assets:[...data.assets.slice(1),data.assets[1]]}));
-  const expired=await scanBoard(async()=>bars,new Date("2026-12-21T00:00Z"),async()=>{});
+  const expired=await scanBoard(async()=>bars,new Date(membership.reviewBefore+"T00:00Z"),async()=>{});
   assert.equal(expired.assets.filter(a=>a.status==="MEMBERSHIP_REVIEW").length,101);
   assert(validateBoard(expired));
   console.log("cross-asset coverage/publication tests passed");
