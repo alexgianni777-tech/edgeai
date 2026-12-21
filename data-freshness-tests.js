@@ -26,6 +26,15 @@ async function run(){
  assert.equal(mass.status,"DATA_NOT_READY");
  assert.equal(calls.length,0,"Do not amplify a whole-market provider outage");
  assert.equal(sessionDate(newer),"2026-10-23");
+ const stocks=Object.fromEntries(Array.from({length:30},(_,i)=>["S"+i,older]));
+ const recover=async fn=>refreshLagging({universe:stocks,indexBars:newer,indexSymbol:"^OMX",expected:"2026-10-23",loadFn:fn});
+ let probes=0;
+ assert.equal((await recover(async()=>{probes++;return older})).status,"DATA_NOT_READY");
+ assert.equal(probes,1);
+ assert.equal((await recover(async()=>newer)).reloaded,30);
+ const {latestAllowedDate}=require("./data-freshness");
+ assert.equal(latestAllowedDate("SE",new Date("2026-12-28T07:00Z")),"2026-12-23");
+ assert.equal(latestAllowedDate("SE",new Date("2027-01-04T07:00Z")),"2026-12-30");
  console.log("Data freshness bounded retry tests passed");
 }
 module.exports=run;
