@@ -22387,9 +22387,10 @@
     "maxBars": 20,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-11-21T11:57:13.291Z",
-    "r": null
+    "r": 0.52,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "ERIC-B.ST|Bollinger reversion in uptrend|2026-11-20",
@@ -22407,9 +22408,10 @@
     "maxBars": 20,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-11-21T11:57:13.291Z",
-    "r": null
+    "r": 1.9,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "INVE-B.ST|Bollinger reversion in uptrend|2026-11-20",
@@ -22427,9 +22429,10 @@
     "maxBars": 20,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-11-21T11:57:13.291Z",
-    "r": null
+    "r": 0.51,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "NIBE-B.ST|Bollinger reversion in uptrend|2026-11-20",
@@ -22447,9 +22450,10 @@
     "maxBars": 20,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-11-21T11:57:13.291Z",
-    "r": null
+    "r": -0.67,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "SKF-B.ST|Bollinger reversion in uptrend|2026-11-20",
@@ -23876,9 +23880,10 @@
     "maxBars": 15,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-11-27T19:09:41.945Z",
-    "r": null
+    "r": -0.07,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "INDU-C.ST|Trend pullback to 20EMA · RSI reset|2026-11-27",
@@ -23896,9 +23901,10 @@
     "maxBars": 15,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-11-27T19:09:41.945Z",
-    "r": null
+    "r": -0.04,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "INVE-B.ST|Trend pullback to 20EMA · RSI reset|2026-11-27",
@@ -24714,9 +24720,10 @@
     "maxBars": 15,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-01T09:03:28.109Z",
-    "r": null
+    "r": 0.57,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "ASSA-B.ST|Trend pullback to 20EMA · RSI reset|2026-11-26",
@@ -24755,9 +24762,10 @@
     "maxBars": 15,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-01T09:03:28.109Z",
-    "r": null
+    "r": 0.48,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "EVO.ST|Trend pullback to 20EMA · RSI reset|2026-11-24",
@@ -26289,9 +26297,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-04T18:18:37.743Z",
-    "r": null
+    "r": 0.27,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "BOL.ST|Burry filter — weak-stock rally short|2026-12-04",
@@ -26309,9 +26318,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-04T18:18:37.743Z",
-    "r": null
+    "r": 1.59,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "EPI-A.ST|Burry filter — weak-stock rally short|2026-12-04",
@@ -26329,9 +26339,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-04T18:18:37.743Z",
-    "r": null
+    "r": 0.48,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "NDA-SE.ST|Burry filter — weak-stock rally short|2026-12-04",
@@ -26349,9 +26360,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-04T18:18:37.743Z",
-    "r": null
+    "r": 0.51,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "SAND.ST|Burry filter — weak-stock rally short|2026-12-04",
@@ -26369,9 +26381,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-04T18:18:37.743Z",
-    "r": null
+    "r": 0.01,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "TEL2-B.ST|Burry filter — weak-stock rally short|2026-12-04",
@@ -26411,9 +26424,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-04T18:18:37.743Z",
-    "r": null
+    "r": 0.36,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "ALFA.ST|The Big Short — broader weak-stock rally short|2026-12-04",
@@ -26453,9 +26467,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-04T18:18:37.743Z",
-    "r": null
+    "r": 0.11,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "BOL.ST|The Big Short — broader weak-stock rally short|2026-12-04",
@@ -26495,9 +26510,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-04T18:18:37.743Z",
-    "r": null
+    "r": 0.64,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "SAND.ST|The Big Short — broader weak-stock rally short|2026-12-04",
@@ -26515,9 +26531,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-04T18:18:37.743Z",
-    "r": null
+    "r": 0.02,
+    "closedAt": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "TEL2-B.ST|The Big Short — broader weak-stock rally short|2026-12-04",
@@ -28373,6 +28390,86 @@
     "ledgerMode": "published-levels",
     "status": "open",
     "loggedAt": "2026-12-18T12:38:36.239Z",
+    "r": null
+  },
+  {
+    "signalId": "ATCO-A.ST|Trend pullback to 20EMA · RSI reset|2026-12-18",
+    "ledgerVersion": 3,
+    "priceBasis": "YAHOO_QUOTED_OHLC_V1",
+    "fillModel": "gap-aware-v1",
+    "ticker": "ATCO-A.ST",
+    "setup": "Trend pullback to 20EMA · RSI reset",
+    "dir": "long",
+    "entry": 192.35,
+    "stop": 184.88,
+    "target": 207.3,
+    "signalT": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "barT": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "maxBars": 15,
+    "costRate": 0.003,
+    "ledgerMode": "published-levels",
+    "status": "open",
+    "loggedAt": "2026-12-21T15:05:38.841Z",
+    "r": null
+  },
+  {
+    "signalId": "INDU-C.ST|Trend pullback to 20EMA · RSI reset|2026-12-18",
+    "ledgerVersion": 3,
+    "priceBasis": "YAHOO_QUOTED_OHLC_V1",
+    "fillModel": "gap-aware-v1",
+    "ticker": "INDU-C.ST",
+    "setup": "Trend pullback to 20EMA · RSI reset",
+    "dir": "long",
+    "entry": 528.4,
+    "stop": 515.22,
+    "target": 554.76,
+    "signalT": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "barT": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "maxBars": 15,
+    "costRate": 0.003,
+    "ledgerMode": "published-levels",
+    "status": "open",
+    "loggedAt": "2026-12-21T15:05:38.841Z",
+    "r": null
+  },
+  {
+    "signalId": "SKF-B.ST|Trend pullback to 20EMA · RSI reset|2026-12-18",
+    "ledgerVersion": 3,
+    "priceBasis": "YAHOO_QUOTED_OHLC_V1",
+    "fillModel": "gap-aware-v1",
+    "ticker": "SKF-B.ST",
+    "setup": "Trend pullback to 20EMA · RSI reset",
+    "dir": "long",
+    "entry": 267.1,
+    "stop": 257.64,
+    "target": 286.02,
+    "signalT": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "barT": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "maxBars": 15,
+    "costRate": 0.003,
+    "ledgerMode": "published-levels",
+    "status": "open",
+    "loggedAt": "2026-12-21T15:05:38.841Z",
+    "r": null
+  },
+  {
+    "signalId": "VOLV-B.ST|Trend pullback to 20EMA · RSI reset|2026-12-18",
+    "ledgerVersion": 3,
+    "priceBasis": "YAHOO_QUOTED_OHLC_V1",
+    "fillModel": "gap-aware-v1",
+    "ticker": "VOLV-B.ST",
+    "setup": "Trend pullback to 20EMA · RSI reset",
+    "dir": "long",
+    "entry": 335.1,
+    "stop": 324.47,
+    "target": 356.35,
+    "signalT": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "barT": "Fri Dec 18 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "maxBars": 15,
+    "costRate": 0.003,
+    "ledgerMode": "published-levels",
+    "status": "open",
+    "loggedAt": "2026-12-21T15:05:38.841Z",
     "r": null
   }
 ]
