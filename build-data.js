@@ -22,7 +22,7 @@ const { scoreSentiment, buildIdeaRadar } = require("./market-psychology");
 const { assessMarketTrend, assessDirection } = require("./trend-regime");
 const { createHistoricalSentiment, compareSentiment } = require("./sentiment-study");
 const { refreshLagging, latestAllowedDate } = require("./data-freshness");
-const { previousVerifiedMarket, publicationStatus } = require("./publication-policy");
+const { previousVerifiedMarket, publicationStatus, completedWeekday } = require("./publication-policy");
 const { legacyVotedParams, uniqueParamSets } = require("./proposal-params");
 
 const demo = process.argv.includes("--demo");
@@ -248,7 +248,7 @@ async function buildMarket({ key, label, currency, realTickers, demoTickers, dem
       // Remove it before both validation and strategy calculations; yesterday's
       // complete bar can still be used if every symbol has it.
       if (!demo) {
-        const expected = latestAllowedDate(key);
+        const expected = completedWeekday(key);
         const completedOnly = bars => (bars || []).filter(bar => {
           const date = new Date(bar.t);
           if (Number.isNaN(date.getTime())) throw new Error('Ogiltigt Yahoo-kursdatum för ' + key);
@@ -260,11 +260,11 @@ async function buildMarket({ key, label, currency, realTickers, demoTickers, dem
       // Yahoo sometimes publishes the final index/constituent candle late.
       // Retry ONLY late symbols, then still reject any incomplete market.
       if(!demo){
-        const expected=latestAllowedDate(key);
+        const expected=completedWeekday(key);
         const {loadBars}=require("./data-live");
         const result=await refreshLagging({
           universe,indexBars,indexSymbol,expected,
-          loadFn:tk=>loadBars(tk,{years:3}),
+          loadFn:tk=>loadBars(tk,{years:3.01}),
           attempts:2,
           delay:attempt=>new Promise(resolve=>setTimeout(resolve,attempt===0?1000:2000)),
           logger:msg=>console.warn(msg),
