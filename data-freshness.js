@@ -1,6 +1,8 @@
 "use strict";
 // These are publication cutoffs, not trading signals. Keep the same
 // conservative close + settlement buffer used by the data builder.
+// Nasdaq Stockholm equity closures. Half days count as sessions.
+const seClosed=new Set('2026-01-01 2026-01-06 2026-04-03 2026-04-06 2026-05-01 2026-05-14 2026-06-19 2026-12-24 2026-12-25 2026-12-31 2027-01-01 2027-01-06 2027-03-26 2027-03-29 2027-05-06 2027-06-25 2027-12-24 2027-12-31'.split(' '));
 function latestAllowedDate(key, at = new Date()) {
  if (!["SE", "US"].includes(key) || !(at instanceof Date) || !Number.isFinite(at.getTime())) {
    throw new Error("Known market and valid build timestamp required");
@@ -14,6 +16,14 @@ function latestAllowedDate(key, at = new Date()) {
  const day = new Date(`${parts.year}-${parts.month}-${parts.day}T00:00:00Z`);
  if (Number(parts.hour) * 60 + Number(parts.minute) < cutoff) {
    day.setUTCDate(day.getUTCDate() - 1);
+ }
+ if(key==="SE"){
+   const prior=new Date(day);
+   while([0,6].includes(prior.getUTCDay()))prior.setUTCDate(prior.getUTCDate()-1);
+   if(seClosed.has(prior.toISOString().slice(0,10))){
+     while(seClosed.has(prior.toISOString().slice(0,10))||[0,6].includes(prior.getUTCDay()))prior.setUTCDate(prior.getUTCDate()-1);
+     return prior.toISOString().slice(0,10);
+   }
  }
  return day.toISOString().slice(0, 10);
 }
@@ -34,10 +44,21 @@ async function refreshLagging({universe,indexBars,indexSymbol,expected,loadFn,at
    const lagging=[...Object.entries(currentUniverse).filter(([,bars])=>sessionDate(bars)!==expected).map(([tk])=>tk)];
    if(sessionDate(currentIndex)!==expected)lagging.unshift(indexSymbol);
    if(!lagging.length)break;
-   // If the entire exchange is missing, do not unleash dozens of extra
-   // provider requests on every scheduled job. This remains fail-closed.
+   // No mass retry in an exchange outage. When only the equities lag,
+   // probe the first symbol before allowing one rate-limited repair pass.
    if(lagging.length>8) {
-     logger(`[YAHOO_LAG] ${lagging.length} serier saknas; hoppar över massretry`);
+     if(sessionDate(currentIndex)!==expected || round>0 || lagging.length>30) break;
+     await delay(round);
+     for(const symbol of lagging){
+       try {
+         const fresh=completed(await loadFn(symbol));
+         if(sessionDate(fresh)!==expected || fresh.length<currentUniverse[symbol].length) break;
+         currentUniverse[symbol]=fresh;
+         reloaded++;
+         await delay(0);
+       } catch { errors.push(symbol+" retry failed"); break; }
+     }
+     logger("[YAHOO_LAG] bounded recovery "+reloaded+"/"+lagging.length);
      break;
    }
    await delay(round);
