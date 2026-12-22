@@ -1,10 +1,10 @@
 {
   "pipelineVersion": 2,
-  "generatedAt": "2026-12-21T21:17:43.540Z",
+  "generatedAt": "2026-12-22T04:14:05.083Z",
   "demo": false,
   "strategyScope": "OMXS30_ONLY",
   "scopeAsOf": "2026-12-21",
-  "scopeDecisionDate": "2026-12-21",
+  "scopeDecisionDate": "2026-12-22",
   "temporaryIndexExceptions": [],
   "markets": {
     "US": {
@@ -5189,14 +5189,14 @@
         "basis": "gap-aware-v1: displayed proposal levels, future OHLC gap-aware exit, round-trip costs; historical legacy outcomes excluded"
       },
       "trackRecordSource": "proposal-ledger-v3-quoted-ohlc",
-      "dataStatus": "CURRENT",
-      "dataWarning": null
+      "dataStatus": "CURRENT_CACHED",
+      "dataWarning": "Previous verified completed session reused after an upstream refresh failed; no newly fetched quote"
     }
   },
   "publication": {
     "US": {
       "dataAsOf": "2026-11-20",
-      "expected": "2026-12-18",
+      "expected": "2026-12-21",
       "current": false,
       "status": "STALE"
     },
@@ -5207,5 +5207,10 @@
       "status": "CURRENT"
     }
   },
-  "sourceIssues": []
+  "sourceIssues": [
+    {
+      "market": "SE",
+      "reason": "[DATA_NOT_READY] SE kräver samma avslutade session som index (2026-12-21), men 30 symboler avviker: ABB.ST=2026-12-18, ADDT-B.ST=2026-12-18, ALFA.ST=2026-12-18, ASSA-B.ST=2026-12-18, AZN.ST=2026-12-18, ATCO-A.ST=2026-12-18, BOL.ST=2026-12-18, EPI-A.ST=2026-12-18, EQT.ST=2026-12-18, ERIC-B.ST=2026-12-18, ESSITY-B.ST=2026-12-18, EVO.ST=2026-12-18"
+    }
+  ]
 }
