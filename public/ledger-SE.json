@@ -25404,9 +25404,11 @@
     "maxBars": 15,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-02T18:31:37.146Z",
-    "r": null
+    "r": 1.75,
+    "exitReason": "TARGET",
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "AZN.ST|Breakout — fresh N-day high|2026-12-02",
@@ -26893,9 +26895,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": -0.17,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "ATCO-A.ST|Burry filter — weak-stock rally short|2026-12-08",
@@ -26913,9 +26916,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": -0.19,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "BOL.ST|Burry filter — weak-stock rally short|2026-12-08",
@@ -26933,9 +26937,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": 0.81,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "EPI-A.ST|Burry filter — weak-stock rally short|2026-12-08",
@@ -26953,9 +26958,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": 0.42,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "NDA-SE.ST|Burry filter — weak-stock rally short|2026-12-08",
@@ -26973,9 +26979,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": 0.3,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "SAND.ST|Burry filter — weak-stock rally short|2026-12-08",
@@ -26993,9 +27000,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": -0.08,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "SEB-A.ST|Burry filter — weak-stock rally short|2026-12-08",
@@ -27013,9 +27021,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": 0.86,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "SKF-B.ST|Burry filter — weak-stock rally short|2026-12-08",
@@ -27033,9 +27042,11 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": -1.12,
+    "exitReason": "STOP",
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "TEL2-B.ST|Burry filter — weak-stock rally short|2026-12-08",
@@ -27075,9 +27086,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": -0.17,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "ATCO-A.ST|The Big Short — broader weak-stock rally short|2026-12-08",
@@ -27095,9 +27107,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": -0.19,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "EPI-A.ST|The Big Short — broader weak-stock rally short|2026-12-08",
@@ -27115,9 +27128,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": 0.42,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "NDA-SE.ST|The Big Short — broader weak-stock rally short|2026-12-08",
@@ -27135,9 +27149,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": 0.3,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "SAND.ST|The Big Short — broader weak-stock rally short|2026-12-08",
@@ -27155,9 +27170,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": -0.08,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "SKF-B.ST|The Big Short — broader weak-stock rally short|2026-12-08",
@@ -27175,9 +27191,11 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-08T18:16:04.072Z",
-    "r": null
+    "r": -1.12,
+    "exitReason": "STOP",
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "TEL2-B.ST|The Big Short — broader weak-stock rally short|2026-12-08",
@@ -27865,9 +27883,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-11T12:20:27.949Z",
-    "r": null
+    "r": 0.81,
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "SEB-A.ST|The Big Short — broader weak-stock rally short|2026-12-10",
@@ -27949,9 +27968,11 @@
     "maxBars": 20,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-12T12:29:40.437Z",
-    "r": null
+    "r": -1.16,
+    "exitReason": "STOP",
+    "closedAt": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "SHB-A.ST|Bollinger reversion in uptrend|2026-12-11",
@@ -28539,6 +28560,106 @@
     "ledgerMode": "published-levels",
     "status": "open",
     "loggedAt": "2026-12-21T19:22:45.104Z",
+    "r": null
+  },
+  {
+    "signalId": "ADDT-B.ST|Breakout — fresh N-day high|2026-12-22",
+    "ledgerVersion": 3,
+    "priceBasis": "YAHOO_QUOTED_OHLC_V1",
+    "fillModel": "gap-aware-v1",
+    "ticker": "ADDT-B.ST",
+    "setup": "Breakout — fresh N-day high",
+    "dir": "long",
+    "entry": 350.4,
+    "stop": 331.19,
+    "target": 379.21,
+    "signalT": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "barT": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "maxBars": 20,
+    "costRate": 0.003,
+    "ledgerMode": "published-levels",
+    "status": "open",
+    "loggedAt": "2026-12-22T19:37:42.451Z",
+    "r": null
+  },
+  {
+    "signalId": "SAAB-B.ST|Breakout — fresh N-day high|2026-12-22",
+    "ledgerVersion": 3,
+    "priceBasis": "YAHOO_QUOTED_OHLC_V1",
+    "fillModel": "gap-aware-v1",
+    "ticker": "SAAB-B.ST",
+    "setup": "Breakout — fresh N-day high",
+    "dir": "long",
+    "entry": 740.7,
+    "stop": 691.89,
+    "target": 813.92,
+    "signalT": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "barT": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "maxBars": 20,
+    "costRate": 0.003,
+    "ledgerMode": "published-levels",
+    "status": "open",
+    "loggedAt": "2026-12-22T19:37:42.451Z",
+    "r": null
+  },
+  {
+    "signalId": "SKA-B.ST|Breakout — fresh N-day high|2026-12-22",
+    "ledgerVersion": 3,
+    "priceBasis": "YAHOO_QUOTED_OHLC_V1",
+    "fillModel": "gap-aware-v1",
+    "ticker": "SKA-B.ST",
+    "setup": "Breakout — fresh N-day high",
+    "dir": "long",
+    "entry": 326.2,
+    "stop": 313.76,
+    "target": 344.86,
+    "signalT": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "barT": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "maxBars": 20,
+    "costRate": 0.003,
+    "ledgerMode": "published-levels",
+    "status": "open",
+    "loggedAt": "2026-12-22T19:37:42.451Z",
+    "r": null
+  },
+  {
+    "signalId": "TEL2-B.ST|Breakout — fresh N-day high|2026-12-22",
+    "ledgerVersion": 3,
+    "priceBasis": "YAHOO_QUOTED_OHLC_V1",
+    "fillModel": "gap-aware-v1",
+    "ticker": "TEL2-B.ST",
+    "setup": "Breakout — fresh N-day high",
+    "dir": "long",
+    "entry": 170.2,
+    "stop": 163.7,
+    "target": 179.94,
+    "signalT": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "barT": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "maxBars": 20,
+    "costRate": 0.003,
+    "ledgerMode": "published-levels",
+    "status": "open",
+    "loggedAt": "2026-12-22T19:37:42.451Z",
+    "r": null
+  },
+  {
+    "signalId": "TELIA.ST|Breakout — fresh N-day high|2026-12-22",
+    "ledgerVersion": 3,
+    "priceBasis": "YAHOO_QUOTED_OHLC_V1",
+    "fillModel": "gap-aware-v1",
+    "ticker": "TELIA.ST",
+    "setup": "Breakout — fresh N-day high",
+    "dir": "long",
+    "entry": 52.84,
+    "stop": 50.85,
+    "target": 55.83,
+    "signalT": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "barT": "Tue Dec 22 2026 08:00:00 GMT+0000 (Coordinated Universal Time)",
+    "maxBars": 20,
+    "costRate": 0.003,
+    "ledgerMode": "published-levels",
+    "status": "open",
+    "loggedAt": "2026-12-22T19:37:42.451Z",
     "r": null
   }
 ]
