@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mode": "RESEARCH_ONLY",
-  "generatedAt": "2026-12-22T15:09:35.484Z",
+  "generatedAt": "2026-12-23T15:00:32.682Z",
   "membership": {
     "asOf": "2026-12-21",
     "reviewBefore": "2027-01-21",
@@ -19,7 +19,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 27897.919921875,
       "momentumPct": {
         "sessions21": 5.20748,
@@ -51,23 +51,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "ageDays": 1,
-      "close": 41.92499923706055,
+      "close": 40.97700119018555,
       "momentumPct": {
-        "sessions21": -5.39962,
-        "sessions63": -36.41176,
-        "sessions126": -32.40084
+        "sessions21": -0.14134,
+        "sessions63": -36.35333,
+        "sessions126": -29.41328
       },
-      "sma20": 43.2475,
-      "sma50": 48.65588,
-      "rsi14": 40.07715,
-      "atr14": 1.66369,
-      "atrPct": 3.96826,
+      "sma20": 43.139,
+      "sma50": 48.2726,
+      "rsi14": 37.75859,
+      "atr14": 1.62022,
+      "atrPct": 3.95396,
       "bollinger20": {
-        "upper": 46.3713,
-        "middle": 43.2475,
-        "lower": 40.1237
+        "upper": 46.4162,
+        "middle": 43.139,
+        "lower": 39.8618
       },
       "prior20High": 46.415000915527344,
       "prior20Low": 40.051998138427734,
@@ -84,23 +84,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "ageDays": 1,
-      "close": 3635.89990234375,
+      "close": 3607.300048828125,
       "momentumPct": {
-        "sessions21": -1.34582,
-        "sessions63": -16.9203,
-        "sessions126": -12.37528
+        "sessions21": 2.61422,
+        "sessions63": -16.46674,
+        "sessions126": -10.01547
       },
-      "sma20": 3695.20001,
-      "sma50": 3881.902,
-      "rsi14": 40.97603,
-      "atr14": 106.12191,
-      "atrPct": 2.91872,
+      "sma20": 3692.99502,
+      "sma50": 3870.236,
+      "rsi14": 39.35292,
+      "atr14": 103.00606,
+      "atrPct": 2.85549,
       "bollinger20": {
-        "upper": 3845.1701,
-        "middle": 3695.20001,
-        "lower": 3545.22993
+        "upper": 3846.72585,
+        "middle": 3692.99502,
+        "lower": 3539.26419
       },
       "prior20High": 3881.199951171875,
       "prior20Low": 3425.199951171875,
@@ -117,23 +117,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "ageDays": 1,
-      "close": 5.415999889373779,
+      "close": 5.388500213623047,
       "momentumPct": {
-        "sessions21": -3.71556,
-        "sessions63": -19.87573,
-        "sessions126": -11.80589
+        "sessions21": -1.61585,
+        "sessions63": -19.30967,
+        "sessions126": -9.3303
       },
-      "sma20": 5.44578,
-      "sma50": 5.97709,
-      "rsi14": 41.5169,
-      "atr14": 0.11685,
-      "atrPct": 2.15756,
+      "sma20": 5.43385,
+      "sma50": 5.95089,
+      "rsi14": 40.468,
+      "atr14": 0.11361,
+      "atrPct": 2.10845,
       "bollinger20": {
-        "upper": 5.68894,
-        "middle": 5.44578,
-        "lower": 5.20261
+        "upper": 5.6633,
+        "middle": 5.43385,
+        "lower": 5.2044
       },
       "prior20High": 5.734499931335449,
       "prior20Low": 5.190999984741211,
@@ -150,23 +150,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "ageDays": 1,
-      "close": 90.61000061035156,
+      "close": 93.9000015258789,
       "momentumPct": {
-        "sessions21": -1.48946,
-        "sessions63": -8.70529,
-        "sessions126": 17.55319
+        "sessions21": 1.43675,
+        "sessions63": -8.9057,
+        "sessions126": 27.33931
       },
-      "sma20": 90.544,
-      "sma50": 98.196,
-      "rsi14": 47.36494,
-      "atr14": 3.34781,
-      "atrPct": 3.69474,
+      "sma20": 90.7705,
+      "sma50": 97.941,
+      "rsi14": 54.0366,
+      "atr14": 3.39939,
+      "atrPct": 3.62022,
       "bollinger20": {
-        "upper": 97.74123,
-        "middle": 90.544,
-        "lower": 83.34677
+        "upper": 98.08978,
+        "middle": 90.7705,
+        "lower": 83.45122
       },
       "prior20High": 98,
       "prior20Low": 82.5999984741211,
@@ -183,23 +183,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "ageDays": 1,
-      "close": 81.94000244140625,
+      "close": 84.33999633789062,
       "momentumPct": {
-        "sessions21": -1.52625,
-        "sessions63": -13.3735,
-        "sessions126": 11.92461
+        "sessions21": 0.42867,
+        "sessions63": -8.48525,
+        "sessions126": 19.90333
       },
-      "sma20": 81.6965,
-      "sma50": 89.062,
-      "rsi14": 46.83492,
-      "atr14": 3.14446,
-      "atrPct": 3.83751,
+      "sma20": 81.905,
+      "sma50": 88.874,
+      "rsi14": 52.25297,
+      "atr14": 3.19843,
+      "atrPct": 3.7923,
       "bollinger20": {
-        "upper": 87.16491,
-        "middle": 81.6965,
-        "lower": 76.22809
+        "upper": 87.44225,
+        "middle": 81.905,
+        "lower": 76.36775
       },
       "prior20High": 88.08999633789062,
       "prior20Low": 75.56999969482422,
@@ -216,23 +216,23 @@
       "sessionVerified": false,
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "ageDays": 1,
-      "close": 3.499000072479248,
+      "close": 3.5789999961853027,
       "momentumPct": {
-        "sessions21": 7.06855,
-        "sessions63": 18.01012,
-        "sessions126": 11.18526
+        "sessions21": 4.92524,
+        "sessions63": 18.39233,
+        "sessions126": 11.11456
       },
-      "sma20": 3.5986,
-      "sma50": 3.2704,
-      "rsi14": 48.88774,
-      "atr14": 0.20579,
-      "atrPct": 5.88151,
+      "sma20": 3.61835,
+      "sma50": 3.27864,
+      "rsi14": 51.71467,
+      "atr14": 0.20324,
+      "atrPct": 5.6786,
       "bollinger20": {
-        "upper": 4.0481,
-        "middle": 3.5986,
-        "lower": 3.1491
+        "upper": 4.02602,
+        "middle": 3.61835,
+        "lower": 3.21068
       },
       "prior20High": 4.099999904632568,
       "prior20Low": 3.0999999046325684,
@@ -250,7 +250,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 342.010009765625,
       "momentumPct": {
         "sessions21": -2.06179,
@@ -283,7 +283,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 185.17999267578125,
       "momentumPct": {
         "sessions21": 7.17055,
@@ -316,7 +316,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 202.61000061035156,
       "momentumPct": {
         "sessions21": -8.60249,
@@ -349,7 +349,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 368.2200012207031,
       "momentumPct": {
         "sessions21": -2.44277,
@@ -382,7 +382,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 307.760009765625,
       "momentumPct": {
         "sessions21": 2.18135,
@@ -415,7 +415,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 215.97000122070312,
       "momentumPct": {
         "sessions21": -11.28774,
@@ -448,7 +448,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 124.05000305175781,
       "momentumPct": {
         "sessions21": -0.73618,
@@ -481,7 +481,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 224.49000549316406,
       "momentumPct": {
         "sessions21": 6.09168,
@@ -514,7 +514,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 317.75,
       "momentumPct": {
         "sessions21": -6.24908,
@@ -547,7 +547,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 504.94000244140625,
       "momentumPct": {
         "sessions21": 3.21961,
@@ -580,7 +580,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 470.1300048828125,
       "momentumPct": {
         "sessions21": 7.13504,
@@ -613,7 +613,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 269.6199951171875,
       "momentumPct": {
         "sessions21": 4.75968,
@@ -658,7 +658,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 496.1600036621094,
       "momentumPct": {
         "sessions21": 30.90603,
@@ -691,7 +691,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 197.1999969482422,
       "momentumPct": {
         "sessions21": 11.30553,
@@ -724,7 +724,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 1408.56005859375,
       "momentumPct": {
         "sessions21": 3.8608,
@@ -757,7 +757,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 399.7900085449219,
       "momentumPct": {
         "sessions21": 15.32959,
@@ -790,7 +790,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 445.760009765625,
       "momentumPct": {
         "sessions21": 45.20815,
@@ -823,7 +823,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 151.25,
       "momentumPct": {
         "sessions21": 2.66766,
@@ -856,7 +856,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 48.08000183105469,
       "momentumPct": {
         "sessions21": 3.02122,
@@ -889,7 +889,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 113.86000061035156,
       "momentumPct": {
         "sessions21": -2.06434,
@@ -922,7 +922,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 322.4100036621094,
       "momentumPct": {
         "sessions21": 5.7498,
@@ -955,7 +955,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 280.7300109863281,
       "momentumPct": {
         "sessions21": 11.38754,
@@ -988,7 +988,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 26.229999542236328,
       "momentumPct": {
         "sessions21": 5.51086,
@@ -1021,7 +1021,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 1030.56005859375,
       "momentumPct": {
         "sessions21": -5.78425,
@@ -1054,7 +1054,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 33.43000030517578,
       "momentumPct": {
         "sessions21": 8.32793,
@@ -1087,7 +1087,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 256.1199951171875,
       "momentumPct": {
         "sessions21": 5.20003,
@@ -1120,7 +1120,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 131.5,
       "momentumPct": {
         "sessions21": 38.85956,
@@ -1153,7 +1153,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 48.099998474121094,
       "momentumPct": {
         "sessions21": -3.76151,
@@ -1186,7 +1186,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 223.05999755859375,
       "momentumPct": {
         "sessions21": 1.8911,
@@ -1219,7 +1219,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 175.55999755859375,
       "momentumPct": {
         "sessions21": 11.72914,
@@ -1252,7 +1252,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 204.13999938964844,
       "momentumPct": {
         "sessions21": 22.63606,
@@ -1285,7 +1285,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 43.380001068115234,
       "momentumPct": {
         "sessions21": -4.49141,
@@ -1318,7 +1318,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 171.1300048828125,
       "momentumPct": {
         "sessions21": -3.19059,
@@ -1351,7 +1351,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 51.45000076293945,
       "momentumPct": {
         "sessions21": -2.33485,
@@ -1384,7 +1384,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 60.880001068115234,
       "momentumPct": {
         "sessions21": 3.134,
@@ -1417,7 +1417,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 195.1300048828125,
       "momentumPct": {
         "sessions21": 48.43298,
@@ -1450,7 +1450,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 77.81999969482422,
       "momentumPct": {
         "sessions21": -4.97008,
@@ -1483,7 +1483,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 155.66000366210938,
       "momentumPct": {
         "sessions21": -6.52735,
@@ -1516,7 +1516,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 91.43000030517578,
       "momentumPct": {
         "sessions21": 11.84098,
@@ -1549,7 +1549,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 285.8699951171875,
       "momentumPct": {
         "sessions21": 5.4793,
@@ -1582,7 +1582,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 290.1600036621094,
       "momentumPct": {
         "sessions21": 6.41825,
@@ -1615,7 +1615,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 351.7699890136719,
       "momentumPct": {
         "sessions21": -2.90643,
@@ -1648,7 +1648,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 229.60000610351562,
       "momentumPct": {
         "sessions21": 5.39846,
@@ -1681,7 +1681,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 171.52999877929688,
       "momentumPct": {
         "sessions21": 10.06802,
@@ -1714,7 +1714,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 719.280029296875,
       "momentumPct": {
         "sessions21": 4.29638,
@@ -1747,7 +1747,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 59.20000076293945,
       "momentumPct": {
         "sessions21": 6.24551,
@@ -1780,7 +1780,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 276.4700012207031,
       "momentumPct": {
         "sessions21": -10.82188,
@@ -1813,7 +1813,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 429.8999938964844,
       "momentumPct": {
         "sessions21": 5.56429,
@@ -1846,7 +1846,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 32.619998931884766,
       "momentumPct": {
         "sessions21": -5.20198,
@@ -1879,7 +1879,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 147.0399932861328,
       "momentumPct": {
         "sessions21": 3.92988,
@@ -1912,7 +1912,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 102.58999633789062,
       "momentumPct": {
         "sessions21": -2.52732,
@@ -1945,7 +1945,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 500.5,
       "momentumPct": {
         "sessions21": -1.90314,
@@ -1978,7 +1978,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 688.780029296875,
       "momentumPct": {
         "sessions21": 28.70784,
@@ -2011,7 +2011,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 191.1300048828125,
       "momentumPct": {
         "sessions21": -6.16162,
@@ -2044,7 +2044,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 401.1199951171875,
       "momentumPct": {
         "sessions21": -3.12047,
@@ -2077,7 +2077,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 41.150001525878906,
       "momentumPct": {
         "sessions21": 8.74736,
@@ -2110,7 +2110,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 62.709999084472656,
       "momentumPct": {
         "sessions21": -4.53646,
@@ -2143,7 +2143,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 1488.75,
       "momentumPct": {
         "sessions21": 9.83113,
@@ -2176,7 +2176,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 722.489990234375,
       "momentumPct": {
         "sessions21": 21.17843,
@@ -2209,7 +2209,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 43.56999969482422,
       "momentumPct": {
         "sessions21": -0.84205,
@@ -2242,7 +2242,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 1532.5400390625,
       "momentumPct": {
         "sessions21": 18.26432,
@@ -2275,7 +2275,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 245.66000366210938,
       "momentumPct": {
         "sessions21": 23.24286,
@@ -2308,7 +2308,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 174.89999389648438,
       "momentumPct": {
         "sessions21": 26.30894,
@@ -2341,7 +2341,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 458.760009765625,
       "momentumPct": {
         "sessions21": -7.93497,
@@ -2374,7 +2374,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 57.97999954223633,
       "momentumPct": {
         "sessions21": -32.68315,
@@ -2407,7 +2407,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 800,
       "momentumPct": {
         "sessions21": 15.86814,
@@ -2440,7 +2440,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 99.37000274658203,
       "momentumPct": {
         "sessions21": 2.52786,
@@ -2473,7 +2473,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 63.06999969482422,
       "momentumPct": {
         "sessions21": 7.88574,
@@ -2506,7 +2506,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 141.44000244140625,
       "momentumPct": {
         "sessions21": -3.11001,
@@ -2539,7 +2539,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 272.3500061035156,
       "momentumPct": {
         "sessions21": 8.17843,
@@ -2572,7 +2572,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 86.63999938964844,
       "momentumPct": {
         "sessions21": -6.44639,
@@ -2605,7 +2605,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 493.260009765625,
       "momentumPct": {
         "sessions21": 36.36137,
@@ -2638,7 +2638,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 107.45999908447266,
       "momentumPct": {
         "sessions21": -3.53681,
@@ -2671,7 +2671,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 103.51000213623047,
       "momentumPct": {
         "sessions21": -0.6145,
@@ -2704,7 +2704,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 87.73999786376953,
       "momentumPct": {
         "sessions21": 2.02325,
@@ -2737,7 +2737,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 136.8300018310547,
       "momentumPct": {
         "sessions21": -1.56115,
@@ -2770,7 +2770,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 207.0399932861328,
       "momentumPct": {
         "sessions21": 34.7215,
@@ -2803,7 +2803,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 55.41999816894531,
       "momentumPct": {
         "sessions21": -1.68529,
@@ -2836,7 +2836,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 165.14999389648438,
       "momentumPct": {
         "sessions21": 1.93815,
@@ -2869,7 +2869,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 1029.8599853515625,
       "momentumPct": {
         "sessions21": 11.53637,
@@ -2902,7 +2902,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 61.119998931884766,
       "momentumPct": {
         "sessions21": 19.86663,
@@ -2935,7 +2935,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 450.67999267578125,
       "momentumPct": {
         "sessions21": -2.6525,
@@ -2968,7 +2968,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 196.3000030517578,
       "momentumPct": {
         "sessions21": -10.72403,
@@ -3001,7 +3001,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 103.44000244140625,
       "momentumPct": {
         "sessions21": -0.98593,
@@ -3034,7 +3034,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 173.64999389648438,
       "momentumPct": {
         "sessions21": 31.58293,
@@ -3067,7 +3067,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 91.8499984741211,
       "momentumPct": {
         "sessions21": -2.69612,
@@ -3100,7 +3100,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 472.57000732421875,
       "momentumPct": {
         "sessions21": 9.66791,
@@ -3133,7 +3133,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 151.77000427246094,
       "momentumPct": {
         "sessions21": 9.63665,
@@ -3166,7 +3166,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 611.6799926757812,
       "momentumPct": {
         "sessions21": 17.31717,
@@ -3199,7 +3199,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 244.30999755859375,
       "momentumPct": {
         "sessions21": 7.42207,
@@ -3232,7 +3232,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 168.5500030517578,
       "momentumPct": {
         "sessions21": 3.70393,
@@ -3265,7 +3265,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 99.0999984741211,
       "momentumPct": {
         "sessions21": -1.43227,
@@ -3298,7 +3298,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 391.5400085449219,
       "momentumPct": {
         "sessions21": 4.5752,
@@ -3331,7 +3331,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 209.97000122070312,
       "momentumPct": {
         "sessions21": 0.63264,
@@ -3364,7 +3364,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 299.0299987792969,
       "momentumPct": {
         "sessions21": 4.64742,
@@ -3397,7 +3397,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 524.1400146484375,
       "momentumPct": {
         "sessions21": 0.66839,
@@ -3430,7 +3430,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 165.42999267578125,
       "momentumPct": {
         "sessions21": -4.5743,
@@ -3463,7 +3463,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 366.45001220703125,
       "momentumPct": {
         "sessions21": 23.47531,
@@ -3496,7 +3496,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 121.66000366210938,
       "momentumPct": {
         "sessions21": -3.47509,
@@ -3529,7 +3529,7 @@
       "rollVerified": false,
       "warning": "Daily research only; session/contract and current price require independent verification. Futures proxy is not spot; roll gaps may distort indicators.",
       "dataDate": "2026-12-21",
-      "ageDays": 1,
+      "ageDays": 2,
       "close": 78.22000122070312,
       "momentumPct": {
         "sessions21": -1.56053,
