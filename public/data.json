@@ -1,6 +1,6 @@
 {
   "pipelineVersion": 2,
-  "generatedAt": "2026-12-24T03:42:44.414Z",
+  "generatedAt": "2026-12-24T13:46:34.783Z",
   "demo": false,
   "strategyScope": "OMXS30_ONLY",
   "scopeAsOf": "2026-12-23",
@@ -3038,7 +3038,7 @@
         "priceType": "COMPLETED_DAILY_CLOSE",
         "asOf": "2026-12-23",
         "close": 3364.91,
-        "fetchedAt": "2026-12-23T19:17:28.075Z"
+        "fetchedAt": "2026-12-24T13:46:34.783Z"
       },
       "edge": {
         "expectancyR": 0,
@@ -4803,21 +4803,21 @@
         "source": "PRICE_BREADTH_PROXY",
         "status": "OK",
         "asOf": "2026-12-23",
-        "score": 78,
+        "score": 79,
         "label": "EXTREME_GREED",
         "components": {
-          "momentum20": 69,
+          "momentum20": 72,
           "drawdown63": 100,
-          "volatility": 48,
+          "volatility": 49,
           "breadth200": 70,
           "breadth20": 80,
           "trend": 100
         },
         "breadthSample": 30,
         "metrics": {
-          "indexReturn20Pct": 4.69,
+          "indexReturn20Pct": 5.55,
           "indexDrawdown63Pct": 0,
-          "volatilityRatio": 1.08,
+          "volatilityRatio": 1.03,
           "breadthAbove200Pct": 70,
           "breadthPositive20Pct": 80
         },
@@ -4939,17 +4939,17 @@
         ],
         "metrics": {
           "close": 3364.91,
-          "sma20": 3301.86,
-          "sma50": 3284.31,
-          "sma200": 3194.5,
-          "return5Pct": 3.63,
-          "return20Pct": 4.69,
+          "sma20": 3308.43,
+          "sma50": 3285.18,
+          "sma200": 3195.8,
+          "return5Pct": 4.79,
+          "return20Pct": 5.55,
           "breadthAbove50Pct": 73.3,
           "breadthAbove200Pct": 70,
           "breadthSample": 30,
           "breadthExpected": 30,
-          "realizedVol20Pct": 15.4,
-          "realizedVolRatio20v60": 0.95
+          "realizedVol20Pct": 14.4,
+          "realizedVolRatio20v60": 0.88
         },
         "tradeApproved": false,
         "validatedAlpha": false,
@@ -5167,8 +5167,8 @@
         "basis": "gap-aware-v1: displayed proposal levels, future OHLC gap-aware exit, round-trip costs; historical legacy outcomes excluded"
       },
       "trackRecordSource": "proposal-ledger-v3-quoted-ohlc",
-      "dataStatus": "CURRENT_CACHED",
-      "dataWarning": "Previous verified completed session reused after an upstream refresh failed; no newly fetched quote"
+      "dataStatus": "CURRENT",
+      "dataWarning": null
     }
   },
   "publication": {
@@ -5185,10 +5185,5 @@
       "status": "CURRENT"
     }
   },
-  "sourceIssues": [
-    {
-      "market": "SE",
-      "reason": "[DATA_NOT_READY] SE kräver samma avslutade session som index (2026-12-23), men 30 symboler avviker: ABB.ST=2026-12-22, ADDT-B.ST=2026-12-22, ALFA.ST=2026-12-22, ASSA-B.ST=2026-12-22, AZN.ST=2026-12-22, ATCO-A.ST=2026-12-22, BOL.ST=2026-12-22, EPI-A.ST=2026-12-22, EQT.ST=2026-12-22, ERIC-B.ST=2026-12-22, ESSITY-B.ST=2026-12-22, EVO.ST=2026-12-22"
-    }
-  ]
+  "sourceIssues": []
 }
