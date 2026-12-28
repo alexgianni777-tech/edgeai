@@ -1,9 +1,9 @@
 {
   "pipelineVersion": 2,
-  "generatedAt": "2026-12-28T16:30:14.626Z",
+  "generatedAt": "2026-12-28T20:16:55.948Z",
   "demo": false,
   "strategyScope": "OMXS30_ONLY",
-  "scopeAsOf": "2026-12-23",
+  "scopeAsOf": "2026-12-28",
   "scopeDecisionDate": "2026-12-28",
   "temporaryIndexExceptions": [],
   "markets": {
@@ -3031,14 +3031,14 @@
     "SE": {
       "label": "Sweden",
       "currency": "kr",
-      "dataAsOf": "2026-12-23",
+      "dataAsOf": "2026-12-28",
       "indexSnapshot": {
         "symbol": "^OMX",
         "source": "YAHOO_FINANCE",
         "priceType": "COMPLETED_DAILY_CLOSE",
-        "asOf": "2026-12-23",
-        "close": 3364.91,
-        "fetchedAt": "2026-12-28T16:30:14.626Z"
+        "asOf": "2026-12-28",
+        "close": 3377.1,
+        "fetchedAt": "2026-12-28T20:16:55.947Z"
       },
       "edge": {
         "expectancyR": 0,
@@ -4808,24 +4808,24 @@
       "psychology": {
         "source": "PRICE_BREADTH_PROXY",
         "status": "OK",
-        "asOf": "2026-12-23",
-        "score": 79,
+        "asOf": "2026-12-28",
+        "score": 77,
         "label": "EXTREME_GREED",
         "components": {
-          "momentum20": 72,
+          "momentum20": 65,
           "drawdown63": 100,
-          "volatility": 49,
+          "volatility": 52,
           "breadth200": 70,
-          "breadth20": 80,
+          "breadth20": 73,
           "trend": 100
         },
         "breadthSample": 30,
         "metrics": {
-          "indexReturn20Pct": 5.55,
+          "indexReturn20Pct": 3.87,
           "indexDrawdown63Pct": 0,
-          "volatilityRatio": 1.03,
+          "volatilityRatio": 0.91,
           "breadthAbove200Pct": 70,
-          "breadthPositive20Pct": 80
+          "breadthPositive20Pct": 73.3
         },
         "interpretation": "Heuristisk marknadspositionering, inte CNN-index eller bevisad köp-/säljsignal."
       },
@@ -4834,7 +4834,7 @@
         "short": [],
         "basis": "research-watchlist",
         "scoreMeaning": "Heuristisk prioritet, ej sannolikhet eller verifierad alpha",
-        "asOf": "2026-12-23",
+        "asOf": "2026-12-28",
         "conflicts": []
       },
       "psychologyStudy": {
@@ -4934,7 +4934,7 @@
       "marketTrendV2": {
         "version": 1,
         "status": "OK",
-        "asOf": "2026-12-23",
+        "asOf": "2026-12-28",
         "source": "COMPLETED_DAILY_OHLC_BREADTH",
         "indexSymbol": "^OMX",
         "regime": "BULLISH",
@@ -4944,18 +4944,18 @@
           "UPTREND_AND_POSITIVE_BREADTH"
         ],
         "metrics": {
-          "close": 3364.91,
-          "sma20": 3308.43,
-          "sma50": 3285.18,
-          "sma200": 3195.8,
-          "return5Pct": 4.79,
-          "return20Pct": 5.55,
-          "breadthAbove50Pct": 73.3,
+          "close": 3377.1,
+          "sma20": 3314.71,
+          "sma50": 3287.6,
+          "sma200": 3197.37,
+          "return5Pct": 4.06,
+          "return20Pct": 3.87,
+          "breadthAbove50Pct": 76.7,
           "breadthAbove200Pct": 70,
           "breadthSample": 30,
           "breadthExpected": 30,
-          "realizedVol20Pct": 14.4,
-          "realizedVolRatio20v60": 0.88
+          "realizedVol20Pct": 13,
+          "realizedVolRatio20v60": 0.78
         },
         "tradeApproved": false,
         "validatedAlpha": false,
@@ -5009,15 +5009,15 @@
       "weeklyAudit": [
         {
           "name": "Burry filter — weak-stock rally short",
-          "n": 84,
+          "n": 90,
           "excluded": 0,
-          "netR": -2.59
+          "netR": -4.48
         },
         {
           "name": "The Big Short — broader weak-stock rally short",
-          "n": 123,
+          "n": 129,
           "excluded": 1,
-          "netR": 10.25
+          "netR": 8.14
         },
         {
           "name": "Breakout — fresh N-day high",
@@ -5046,7 +5046,7 @@
       ],
       "weeklyStudy": {
         "version": 1,
-        "asOf": "2026-12-23",
+        "asOf": "2026-12-28",
         "status": "RESEARCH_ONLY",
         "rejected": 0,
         "breakout": {
@@ -5123,52 +5123,52 @@
       "setups": [],
       "trackRecord": [
         {
-          "ticker": "ESSITY-B.ST",
-          "setup": "Trend pullback to 20EMA · RSI reset",
-          "r": 0.05
-        },
-        {
-          "ticker": "INDU-C.ST",
-          "setup": "Trend pullback to 20EMA · RSI reset",
-          "r": 1.36
-        },
-        {
           "ticker": "ABB.ST",
           "setup": "Burry filter — weak-stock rally short",
-          "r": -0.33
+          "r": -0.52
         },
         {
           "ticker": "ATCO-A.ST",
           "setup": "Burry filter — weak-stock rally short",
-          "r": -0.58
+          "r": -0.75
         },
         {
           "ticker": "EPI-A.ST",
           "setup": "Burry filter — weak-stock rally short",
-          "r": 0.1
-        },
-        {
-          "ticker": "EQT.ST",
-          "setup": "Burry filter — weak-stock rally short",
-          "r": 0.19
+          "r": -0.34
         },
         {
           "ticker": "NDA-SE.ST",
           "setup": "Burry filter — weak-stock rally short",
-          "r": 0.4
+          "r": -0.06
         },
         {
           "ticker": "SAND.ST",
           "setup": "Burry filter — weak-stock rally short",
-          "r": -0.19
+          "r": -0.49
+        },
+        {
+          "ticker": "SEB-A.ST",
+          "setup": "Burry filter — weak-stock rally short",
+          "r": 0.27
+        },
+        {
+          "ticker": "ABB.ST",
+          "setup": "The Big Short — broader weak-stock rally short",
+          "r": -0.52
+        },
+        {
+          "ticker": "ATCO-A.ST",
+          "setup": "The Big Short — broader weak-stock rally short",
+          "r": -0.75
         }
       ],
       "trackRecordSummary": {
-        "closed": 300,
-        "wins": 144,
-        "losses": 156,
-        "winRate": 48,
-        "netR": -28.87,
+        "closed": 312,
+        "wins": 146,
+        "losses": 166,
+        "winRate": 46.8,
+        "netR": -32.87,
         "costAdjusted": true,
         "basis": "gap-aware-v1: displayed proposal levels, future OHLC gap-aware exit, round-trip costs; historical legacy outcomes excluded"
       },
@@ -5185,8 +5185,8 @@
       "status": "STALE"
     },
     "SE": {
-      "dataAsOf": "2026-12-23",
-      "expected": "2026-12-23",
+      "dataAsOf": "2026-12-28",
+      "expected": "2026-12-28",
       "current": true,
       "status": "CURRENT"
     }
