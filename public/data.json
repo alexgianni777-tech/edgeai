@@ -1,9 +1,9 @@
 {
   "pipelineVersion": 2,
-  "generatedAt": "2026-12-29T17:30:07.592Z",
+  "generatedAt": "2026-12-29T20:27:28.605Z",
   "demo": false,
   "strategyScope": "OMXS30_ONLY",
-  "scopeAsOf": "2026-12-28",
+  "scopeAsOf": "2026-12-29",
   "scopeDecisionDate": "2026-12-29",
   "temporaryIndexExceptions": [],
   "markets": {
@@ -3031,14 +3031,14 @@
     "SE": {
       "label": "Sweden",
       "currency": "kr",
-      "dataAsOf": "2026-12-28",
+      "dataAsOf": "2026-12-29",
       "indexSnapshot": {
         "symbol": "^OMX",
         "source": "YAHOO_FINANCE",
         "priceType": "COMPLETED_DAILY_CLOSE",
-        "asOf": "2026-12-28",
-        "close": 3377.1,
-        "fetchedAt": "2026-12-29T17:30:07.591Z"
+        "asOf": "2026-12-29",
+        "close": 3380.52,
+        "fetchedAt": "2026-12-29T20:27:28.604Z"
       },
       "edge": {
         "expectancyR": 0,
@@ -4839,24 +4839,24 @@
       "psychology": {
         "source": "PRICE_BREADTH_PROXY",
         "status": "OK",
-        "asOf": "2026-12-28",
-        "score": 77,
+        "asOf": "2026-12-29",
+        "score": 75,
         "label": "EXTREME_GREED",
         "components": {
-          "momentum20": 65,
+          "momentum20": 60,
           "drawdown63": 100,
-          "volatility": 52,
-          "breadth200": 70,
-          "breadth20": 73,
+          "volatility": 54,
+          "breadth200": 73,
+          "breadth20": 63,
           "trend": 100
         },
         "breadthSample": 30,
         "metrics": {
-          "indexReturn20Pct": 3.87,
+          "indexReturn20Pct": 2.51,
           "indexDrawdown63Pct": 0,
-          "volatilityRatio": 0.91,
-          "breadthAbove200Pct": 70,
-          "breadthPositive20Pct": 73.3
+          "volatilityRatio": 0.85,
+          "breadthAbove200Pct": 73.3,
+          "breadthPositive20Pct": 63.3
         },
         "interpretation": "Heuristisk marknadspositionering, inte CNN-index eller bevisad köp-/säljsignal."
       },
@@ -4865,7 +4865,7 @@
         "short": [],
         "basis": "research-watchlist",
         "scoreMeaning": "Heuristisk prioritet, ej sannolikhet eller verifierad alpha",
-        "asOf": "2026-12-28",
+        "asOf": "2026-12-29",
         "conflicts": []
       },
       "psychologyStudy": {
@@ -4965,7 +4965,7 @@
       "marketTrendV2": {
         "version": 1,
         "status": "OK",
-        "asOf": "2026-12-28",
+        "asOf": "2026-12-29",
         "source": "COMPLETED_DAILY_OHLC_BREADTH",
         "indexSymbol": "^OMX",
         "regime": "BULLISH",
@@ -4975,18 +4975,18 @@
           "UPTREND_AND_POSITIVE_BREADTH"
         ],
         "metrics": {
-          "close": 3377.1,
-          "sma20": 3314.71,
-          "sma50": 3287.6,
-          "sma200": 3197.37,
-          "return5Pct": 4.06,
-          "return20Pct": 3.87,
-          "breadthAbove50Pct": 76.7,
-          "breadthAbove200Pct": 70,
+          "close": 3380.52,
+          "sma20": 3318.86,
+          "sma50": 3289.27,
+          "sma200": 3199.18,
+          "return5Pct": 2.99,
+          "return20Pct": 2.51,
+          "breadthAbove50Pct": 83.3,
+          "breadthAbove200Pct": 73.3,
           "breadthSample": 30,
           "breadthExpected": 30,
-          "realizedVol20Pct": 13,
-          "realizedVolRatio20v60": 0.78
+          "realizedVol20Pct": 12.2,
+          "realizedVolRatio20v60": 0.72
         },
         "tradeApproved": false,
         "validatedAlpha": false,
@@ -4996,7 +4996,7 @@
         "on": true,
         "label": "risk-on",
         "basis": "index vs 200-day average",
-        "breadth": 70
+        "breadth": 73
       },
       "risk": null,
       "validation": {
@@ -5046,15 +5046,15 @@
         },
         {
           "name": "The Big Short — broader weak-stock rally short",
-          "n": 129,
+          "n": 132,
           "excluded": 1,
-          "netR": 8.14
+          "netR": 6.03
         },
         {
           "name": "Breakout — fresh N-day high",
-          "n": 17,
+          "n": 19,
           "excluded": 0,
-          "netR": -21.07
+          "netR": -17.61
         },
         {
           "name": "Bollinger reversion in uptrend",
@@ -5064,9 +5064,9 @@
         },
         {
           "name": "Trend pullback to 20EMA · RSI reset",
-          "n": 49,
+          "n": 50,
           "excluded": 5,
-          "netR": -5.13
+          "netR": -3.49
         },
         {
           "name": "Momentum flag — leader breakout",
@@ -5077,7 +5077,7 @@
       ],
       "weeklyStudy": {
         "version": 1,
-        "asOf": "2026-12-28",
+        "asOf": "2026-12-29",
         "status": "RESEARCH_ONLY",
         "rejected": 0,
         "breakout": {
@@ -5154,52 +5154,52 @@
       "setups": [],
       "trackRecord": [
         {
-          "ticker": "ABB.ST",
-          "setup": "Burry filter — weak-stock rally short",
-          "r": -0.52
+          "ticker": "TELIA.ST",
+          "setup": "Breakout — fresh N-day high",
+          "r": 1.76
+        },
+        {
+          "ticker": "VOLV-B.ST",
+          "setup": "Breakout — fresh N-day high",
+          "r": 1.7
+        },
+        {
+          "ticker": "EVO.ST",
+          "setup": "Trend pullback to 20EMA · RSI reset",
+          "r": 1.64
+        },
+        {
+          "ticker": "ALFA.ST",
+          "setup": "The Big Short — broader weak-stock rally short",
+          "r": -0.63
         },
         {
           "ticker": "ATCO-A.ST",
-          "setup": "Burry filter — weak-stock rally short",
-          "r": -0.75
-        },
-        {
-          "ticker": "EPI-A.ST",
-          "setup": "Burry filter — weak-stock rally short",
-          "r": -0.34
-        },
-        {
-          "ticker": "NDA-SE.ST",
-          "setup": "Burry filter — weak-stock rally short",
-          "r": -0.06
+          "setup": "The Big Short — broader weak-stock rally short",
+          "r": -0.79
         },
         {
           "ticker": "SAND.ST",
-          "setup": "Burry filter — weak-stock rally short",
-          "r": -0.49
-        },
-        {
-          "ticker": "SEB-A.ST",
-          "setup": "Burry filter — weak-stock rally short",
-          "r": 0.27
+          "setup": "The Big Short — broader weak-stock rally short",
+          "r": -0.69
         },
         {
           "ticker": "ABB.ST",
-          "setup": "The Big Short — broader weak-stock rally short",
+          "setup": "Burry filter — weak-stock rally short",
           "r": -0.52
         },
         {
           "ticker": "ATCO-A.ST",
-          "setup": "The Big Short — broader weak-stock rally short",
+          "setup": "Burry filter — weak-stock rally short",
           "r": -0.75
         }
       ],
       "trackRecordSummary": {
-        "closed": 312,
-        "wins": 146,
-        "losses": 166,
-        "winRate": 46.8,
-        "netR": -32.87,
+        "closed": 318,
+        "wins": 149,
+        "losses": 169,
+        "winRate": 46.9,
+        "netR": -29.88,
         "costAdjusted": true,
         "basis": "gap-aware-v1: displayed proposal levels, future OHLC gap-aware exit, round-trip costs; historical legacy outcomes excluded"
       },
@@ -5216,8 +5216,8 @@
       "status": "STALE"
     },
     "SE": {
-      "dataAsOf": "2026-12-28",
-      "expected": "2026-12-28",
+      "dataAsOf": "2026-12-29",
+      "expected": "2026-12-29",
       "current": true,
       "status": "CURRENT"
     }

@@ -23966,9 +23966,10 @@
     "maxBars": 20,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-11-27T19:09:41.945Z",
-    "r": null
+    "r": 1.76,
+    "closedAt": "Tue Dec 29 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "VOLV-B.ST|Breakout — fresh N-day high|2026-11-27",
@@ -23986,9 +23987,10 @@
     "maxBars": 20,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-11-27T19:09:41.945Z",
-    "r": null
+    "r": 1.7,
+    "closedAt": "Tue Dec 29 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "ALFA.ST|Burry filter — weak-stock rally short|2026-11-27",
@@ -26173,9 +26175,10 @@
     "maxBars": 15,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-04T18:18:37.743Z",
-    "r": null
+    "r": 1.64,
+    "closedAt": "Tue Dec 29 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "INDU-C.ST|Trend pullback to 20EMA · RSI reset|2026-12-04",
@@ -28086,9 +28089,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-12T12:29:40.437Z",
-    "r": null
+    "r": -0.63,
+    "closedAt": "Tue Dec 29 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "ATCO-A.ST|The Big Short — broader weak-stock rally short|2026-12-11",
@@ -28106,9 +28110,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-12T12:29:40.437Z",
-    "r": null
+    "r": -0.79,
+    "closedAt": "Tue Dec 29 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "SAND.ST|The Big Short — broader weak-stock rally short|2026-12-11",
@@ -28126,9 +28131,10 @@
     "maxBars": 10,
     "costRate": 0.003,
     "ledgerMode": "published-levels",
-    "status": "open",
+    "status": "closed",
     "loggedAt": "2026-12-12T12:29:40.437Z",
-    "r": null
+    "r": -0.69,
+    "closedAt": "Tue Dec 29 2026 08:00:00 GMT+0000 (Coordinated Universal Time)"
   },
   {
     "signalId": "SKF-B.ST|The Big Short — broader weak-stock rally short|2026-12-11",
